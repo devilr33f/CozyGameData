@@ -2,7 +2,7 @@
   {
     "id": 20001,
     "textid_activityname": 1560967724,
-    "activitydesc": null,
+    "textid_activitydesc": 683172274,
     "activityruledetail": 23,
     "tab": 1,
     "priority": 399,
@@ -17,7 +17,7 @@
   {
     "id": 80001,
     "textid_activityname": 1566508850,
-    "activitydesc": null,
+    "textid_activitydesc": 688713400,
     "activityruledetail": 40,
     "tab": 1,
     "priority": 999,
@@ -31,7 +31,7 @@
   {
     "id": 80020,
     "textid_activityname": 1566508911,
-    "activitydesc": null,
+    "textid_activitydesc": 688713461,
     "activityruledetail": 46,
     "tab": 1,
     "priority": 999,
@@ -48,7 +48,7 @@
   {
     "id": 80030,
     "textid_activityname": 1566508942,
-    "activitydesc": null,
+    "textid_activitydesc": 688713492,
     "activityruledetail": 49,
     "tab": 1,
     "priority": 998,
@@ -60,7 +60,7 @@
   {
     "id": 80036,
     "textid_activityname": 1566508948,
-    "activitydesc": null,
+    "textid_activitydesc": 688713498,
     "activityruledetail": 44,
     "tab": 1,
     "priority": 998,
@@ -73,7 +73,7 @@
   {
     "id": 80048,
     "textid_activityname": 1566508981,
-    "activitydesc": null,
+    "textid_activitydesc": 688713531,
     "activityruledetail": 52,
     "tab": 1,
     "priority": 100,
@@ -93,7 +93,7 @@
   {
     "id": 80051,
     "textid_activityname": 1566509005,
-    "activitydesc": null,
+    "textid_activitydesc": 688713555,
     "activityruledetail": 53,
     "tab": 1,
     "priority": 50,
@@ -107,7 +107,7 @@
   {
     "id": 80052,
     "textid_activityname": 1566509006,
-    "activitydesc": null,
+    "textid_activitydesc": 688713556,
     "activityruledetail": 54,
     "tab": 2,
     "priority": 399,
@@ -120,7 +120,7 @@
   {
     "id": 80053,
     "textid_activityname": 1566509007,
-    "activitydesc": null,
+    "textid_activitydesc": 688713557,
     "activityruledetail": 56,
     "tab": 2,
     "priority": 300,
@@ -135,7 +135,7 @@
   {
     "id": 80054,
     "textid_activityname": 1566509008,
-    "activitydesc": null,
+    "textid_activitydesc": 688713558,
     "activityruledetail": 57,
     "tab": 2,
     "priority": 300,
@@ -150,7 +150,7 @@
   {
     "id": 80055,
     "textid_activityname": 1566509009,
-    "activitydesc": null,
+    "textid_activitydesc": 688713559,
     "activityruledetail": 58,
     "tab": 2,
     "priority": 400,
@@ -165,7 +165,7 @@
   {
     "id": 80056,
     "textid_activityname": 1566509010,
-    "activitydesc": null,
+    "textid_activitydesc": 688713560,
     "activityruledetail": 59,
     "tab": 2,
     "priority": 400,
@@ -180,7 +180,7 @@
   {
     "id": 80057,
     "textid_activityname": 1566509011,
-    "activitydesc": null,
+    "textid_activitydesc": 688713561,
     "activityruledetail": 60,
     "tab": 2,
     "priority": 350,
@@ -195,7 +195,7 @@
   {
     "id": 80058,
     "textid_activityname": 1566509012,
-    "activitydesc": null,
+    "textid_activitydesc": 688713562,
     "activityruledetail": 61,
     "tab": 1,
     "priority": 40,
@@ -210,7 +210,7 @@
   {
     "id": 80059,
     "textid_activityname": 1566509013,
-    "activitydesc": null,
+    "textid_activitydesc": 688713563,
     "activityruledetail": 62,
     "tab": 1,
     "priority": 350,
@@ -223,7 +223,7 @@
   {
     "id": 80067,
     "textid_activityname": 1566509042,
-    "activitydesc": null,
+    "textid_activitydesc": 688713592,
     "activityruledetail": 64,
     "tab": 2,
     "priority": 398,
@@ -238,7 +238,7 @@
   {
     "id": 91001,
     "textid_activityname": 1567462162,
-    "activitydesc": null,
+    "textid_activitydesc": 689666712,
     "activityruledetail": 34,
     "tab": 1,
     "priority": 398,

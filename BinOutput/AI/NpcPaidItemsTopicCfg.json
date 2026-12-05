@@ -2302,8 +2302,8 @@
         "topics": [
           {
             "slot": 1,
-            "setId": 433,
-            "itemId": 60598
+            "setId": 0,
+            "itemId": 0
           },
           {
             "slot": 2,
@@ -4768,7 +4768,7 @@
           {
             "slot": 1,
             "setId": 0,
-            "itemId": 2052
+            "itemId": 0
           },
           {
             "slot": 2,
@@ -7233,7 +7233,7 @@
           {
             "slot": 1,
             "setId": 0,
-            "itemId": 60533
+            "itemId": 0
           },
           {
             "slot": 2,

@@ -81,7 +81,10 @@
               "PerformanceId": 601001,
               "mutexGroupId": 0,
               "triggerConfig": {
-                "$type": "miHoYo.HYG.Performance.PerformanceTriggerManager+TriggerByNpcInteract, Assembly-CSharp"
+                "$type": "miHoYo.HYG.Performance.PerformanceTriggerManager+TriggerByNpcCircleRange, Assembly-CSharp",
+                "radius": 10.0,
+                "type": 0,
+                "repeat": false
               }
             },
             "showBubble": false

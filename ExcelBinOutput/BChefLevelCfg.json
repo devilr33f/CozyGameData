@@ -5,7 +5,7 @@
     "requiredexp": 40,
     "textid_cheftitle": 464552683,
     "textid_chefunlockdesc1": 1318074831,
-    "chefunlockdesc": 0
+    "textid_chefunlockdesc": 0
   },
   {
     "id": 2,
@@ -15,7 +15,7 @@
     "advancedishprobpermyriad": 20,
     "textid_cheftitle": 464552684,
     "textid_chefunlockdesc1": 1318074832,
-    "chefunlockdesc": 735256583,
+    "textid_chefunlockdesc": 735256583,
     "unlockconditiondesc": 3405
   },
   {
@@ -26,7 +26,7 @@
     "advancedishprobpermyriad": 50,
     "textid_cheftitle": 464552685,
     "textid_chefunlockdesc1": 1318074833,
-    "chefunlockdesc": 735256584,
+    "textid_chefunlockdesc": 735256584,
     "unlockconditiondesc": 3404
   },
   {
@@ -37,7 +37,7 @@
     "advancedishprobpermyriad": 100,
     "textid_cheftitle": 464552686,
     "textid_chefunlockdesc1": 1318074834,
-    "chefunlockdesc": 735256585,
+    "textid_chefunlockdesc": 735256585,
     "unlockconditiondesc": 3406
   },
   {
@@ -48,7 +48,7 @@
     "advancedishprobpermyriad": 180,
     "textid_cheftitle": 464552687,
     "textid_chefunlockdesc1": 1318074835,
-    "chefunlockdesc": 0,
+    "textid_chefunlockdesc": 0,
     "unlockconditiondesc": 3404
   },
   {
@@ -59,7 +59,7 @@
     "advancedishprobpermyriad": 300,
     "textid_cheftitle": 464552688,
     "textid_chefunlockdesc1": 1318074836,
-    "chefunlockdesc": 735256587,
+    "textid_chefunlockdesc": 735256587,
     "unlockconditiondesc": 3405
   },
   {
@@ -70,7 +70,7 @@
     "advancedishprobpermyriad": 460,
     "textid_cheftitle": 464552689,
     "textid_chefunlockdesc1": 1318074837,
-    "chefunlockdesc": 0,
+    "textid_chefunlockdesc": 0,
     "unlockconditiondesc": 3407
   },
   {
@@ -81,7 +81,7 @@
     "advancedishprobpermyriad": 660,
     "textid_cheftitle": 464552690,
     "textid_chefunlockdesc1": 1318074838,
-    "chefunlockdesc": 0,
+    "textid_chefunlockdesc": 0,
     "unlockconditiondesc": 3404
   },
   {
@@ -92,7 +92,7 @@
     "advancedishprobpermyriad": 910,
     "textid_cheftitle": 464552691,
     "textid_chefunlockdesc1": 1318074839,
-    "chefunlockdesc": 735256590,
+    "textid_chefunlockdesc": 735256590,
     "unlockconditiondesc": 3404
   },
   {
@@ -108,7 +108,7 @@
       1
     ],
     "textid_chefunlockdesc1": 2205614145,
-    "chefunlockdesc": 0,
+    "textid_chefunlockdesc": 0,
     "unlockconditiondesc": 3407
   }
 ]

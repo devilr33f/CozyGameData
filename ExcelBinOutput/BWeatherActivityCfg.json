@@ -1,7 +1,7 @@
 [
   {
     "id": 1,
-    "gamename": 228,
+    "gamename": "SNOWDRIFT",
     "startconditiontype": 2,
     "startconditionid": "SURFACESNOW",
     "refreshtime": 1,
@@ -37,7 +37,7 @@
   },
   {
     "id": 2,
-    "gamename": 64,
+    "gamename": "SNOWBALL",
     "startconditiontype": 2,
     "startconditionid": "SURFACESNOW",
     "refreshtime": 1,
@@ -49,7 +49,7 @@
   },
   {
     "id": 3,
-    "gamename": 80,
+    "gamename": "SNOWBALL",
     "startconditiontype": 2,
     "startconditionid": "SURFACESNOW",
     "refreshtime": 1,

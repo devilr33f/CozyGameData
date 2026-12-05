@@ -2689,6 +2689,11 @@
                 "_value": 1009
               }
             }
+          },
+          {
+            "$type": "miHoYo.HYG.DataSharing.ConfigVarCheckTaskStateByTaskTag, Assembly-CSharp",
+            "_taskTag": 66,
+            "_targetState": 2
           }
         ]
       }

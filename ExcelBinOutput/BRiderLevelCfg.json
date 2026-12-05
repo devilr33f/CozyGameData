@@ -7,7 +7,7 @@
     "maxordernum": 2,
     "homeordermaxnum": 4,
     "planetfee": "1:150,2:300,3:450,4:600,5:750",
-    "spacefee": 100,
+    "spacefee": "1:200,2:400,3:600,4:800,5:1000",
     "planetextrafee": "1:10,2:10,3:10,4:10,5:10",
     "spaceextrafee": "1:10,2:20,3:30,4:40,5:50",
     "rareorderprob": "1:100,2:0,3:0,4:0,5:0"
@@ -21,7 +21,7 @@
     "maxordernum": 3,
     "homeordermaxnum": 4,
     "planetfee": "1:150,2:300,3:450,4:600,5:750",
-    "spacefee": 100,
+    "spacefee": "1:200,2:400,3:600,4:800,5:1000",
     "planetextrafee": "1:10,2:10,3:10,4:10,5:10",
     "spaceextrafee": "1:10,2:20,3:30,4:40,5:50",
     "rareorderprob": "1:100,2:0,3:0,4:0,5:0"
@@ -35,7 +35,7 @@
     "maxordernum": 3,
     "homeordermaxnum": 4,
     "planetfee": "1:150,2:300,3:450,4:600,5:750",
-    "spacefee": 100,
+    "spacefee": "1:200,2:400,3:600,4:800,5:1000",
     "planetextrafee": "1:10,2:10,3:10,4:10,5:10",
     "spaceextrafee": "1:10,2:20,3:30,4:40,5:50",
     "rareorderprob": "1:55,2:35,3:9,4:1,5:0"
@@ -51,7 +51,7 @@
     "spaceordermaxnum": 4,
     "spaceorderprob": 60,
     "planetfee": "1:150,2:300,3:450,4:600,5:750",
-    "spacefee": 100,
+    "spacefee": "1:200,2:400,3:600,4:800,5:1000",
     "planetextrafee": "1:10,2:10,3:10,4:10,5:10",
     "spaceextrafee": "1:10,2:20,3:30,4:40,5:50",
     "rareorderprob": "1:55,2:35,3:9,4:1,5:0"
@@ -67,7 +67,7 @@
     "spaceordermaxnum": 4,
     "spaceorderprob": 60,
     "planetfee": "1:150,2:300,3:450,4:600,5:750",
-    "spacefee": 100,
+    "spacefee": "1:200,2:400,3:600,4:800,5:1000",
     "planetextrafee": "1:15,2:15,3:15,4:15,5:15",
     "spaceextrafee": "1:15,2:60,3:70,4:80,5:90",
     "rareorderprob": "1:55,2:35,3:9,4:1,5:0"
@@ -83,7 +83,7 @@
     "spaceordermaxnum": 4,
     "spaceorderprob": 80,
     "planetfee": "1:150,2:300,3:450,4:600,5:750",
-    "spacefee": 124,
+    "spacefee": "1:200,2:400,3:600,4:800,5:1000",
     "planetextrafee": "1:15,2:15,3:15,4:15,5:15",
     "spaceextrafee": "1:15,2:60,3:70,4:80,5:90",
     "rareorderprob": "1:40,2:40,3:15,4:5,5:0",
@@ -105,7 +105,7 @@
     "spaceordermaxnum": 4,
     "spaceorderprob": 80,
     "planetfee": "1:150,2:300,3:450,4:600,5:750",
-    "spacefee": 104,
+    "spacefee": "1:200,2:400,3:600,4:800,5:1000",
     "planetextrafee": "1:20,2:20,3:20,4:20,5:20",
     "spaceextrafee": "1:30,2:85,3:95,4:115,5:130",
     "rareorderprob": "1:40,2:40,3:15,4:5,5:0"
@@ -121,7 +121,7 @@
     "spaceordermaxnum": 4,
     "spaceorderprob": 100,
     "planetfee": "1:150,2:300,3:450,4:600,5:750",
-    "spacefee": 128,
+    "spacefee": "1:200,2:400,3:600,4:800,5:1000",
     "planetextrafee": "1:20,2:20,3:20,4:20,5:20",
     "spaceextrafee": "1:30,2:85,3:95,4:115,5:130",
     "rareorderprob": "1:10,2:10,3:50,4:30,5:5",

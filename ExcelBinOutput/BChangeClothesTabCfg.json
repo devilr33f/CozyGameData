@@ -1,7 +1,7 @@
 [
   {
     "id": 1,
-    "name": 1158406517,
+    "textid_name": 1158406517,
     "icon": "UISprite/Load/TabIcon/Tab_Icon_Appearance_013.png",
     "sectypeid": [
       2
@@ -11,7 +11,7 @@
   },
   {
     "id": 2,
-    "name": 1158406518,
+    "textid_name": 1158406518,
     "icon": "UISprite/Load/Appearance/LayoutIcon_Appearance_Jumpsuit.png",
     "sectypeid": [
       3
@@ -21,7 +21,7 @@
   },
   {
     "id": 3,
-    "name": 1158406519,
+    "textid_name": 1158406519,
     "icon": "UISprite/Load/TabIcon/Tab_Icon_Appearance_005.png",
     "sectypeid": [
       4
@@ -31,7 +31,7 @@
   },
   {
     "id": 4,
-    "name": 1158406520,
+    "textid_name": 1158406520,
     "icon": "UISprite/Load/TabIcon/Tab_Icon_Appearance_006.png",
     "sectypeid": [
       5
@@ -41,7 +41,7 @@
   },
   {
     "id": 5,
-    "name": 1158406521,
+    "textid_name": 1158406521,
     "icon": "UISprite/Load/TabIcon/Tab_Icon_Appearance_008.png",
     "sectypeid": [
       6
@@ -51,7 +51,7 @@
   },
   {
     "id": 6,
-    "name": 1158406522,
+    "textid_name": 1158406522,
     "icon": "UISprite/Load/TabIcon/Tab_Icon_Appearance_007.png",
     "sectypeid": [
       7
@@ -61,7 +61,7 @@
   },
   {
     "id": 7,
-    "name": 1158406523,
+    "textid_name": 1158406523,
     "icon": "UISprite/Load/Appearance/LayoutIcon_Appearance_Accessories.png",
     "sectypeid": [
       1,
@@ -76,7 +76,7 @@
   },
   {
     "id": 8,
-    "name": 1158406524,
+    "textid_name": 1158406524,
     "icon": "UISprite/Load/TabIcon/Tab_Icon_Appearance_003.png",
     "sectypeid": [
       11,

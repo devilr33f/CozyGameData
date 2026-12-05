@@ -11986,12 +11986,31 @@
                 "$type": "miHoYo.HYG.SelectorCondition, Assembly-CSharp",
                 "desc": "星栖日",
                 "condition": {
-                  "$type": "miHoYo.HYG.DataSharing.ConfigVarCheckChapterState, Assembly-CSharp",
-                  "_chapterID": {
-                    "$type": "miHoYo.HYG.DataSharing.ConfigVarFixedUInt32, Assembly-CSharp",
-                    "_value": 14
-                  },
-                  "_targetState": 1
+                  "$type": "miHoYo.HYG.DataSharing.ConfigVarLogicAnd, Assembly-CSharp",
+                  "_operands": {
+                    "$type": "miHoYo.HYG.DataSharing.ConfigVarFixedBoolArray, Assembly-CSharp",
+                    "_values": {
+                      "$type": "miHoYo.HYG.DataSharing.IConfigVar`1[[System.Boolean, mscorlib]][], Assembly-CSharp",
+                      "$values": [
+                        {
+                          "$type": "miHoYo.HYG.DataSharing.ConfigVarCheckChapterState, Assembly-CSharp",
+                          "_chapterID": {
+                            "$type": "miHoYo.HYG.DataSharing.ConfigVarFixedUInt32, Assembly-CSharp",
+                            "_value": 14
+                          },
+                          "_targetState": 1
+                        },
+                        {
+                          "$type": "miHoYo.HYG.DataSharing.ConfigVarCheckTaskState, Assembly-CSharp",
+                          "_taskID": {
+                            "$type": "miHoYo.HYG.DataSharing.ConfigVarFixedUInt32, Assembly-CSharp",
+                            "_value": 140001
+                          },
+                          "_targetState": 2
+                        }
+                      ]
+                    }
+                  }
                 }
               },
               "isExclusive": true,

@@ -7,11 +7,11 @@
     "durationseconds": 20,
     "isrealtimeduration": 1,
     "tags": "冰冻",
-    "immunetotags": 88,
+    "immunetotags": "雪球",
     "stacklimit": 1,
     "addstack": 1,
     "stackexpirationpolicy": "CLEAR_ENTIRE_STACK",
-    "stackingtype": 24,
+    "stackingtype": "AGGREGATE_BY_TARGET",
     "effectidlist": [
       5
     ],
@@ -30,7 +30,7 @@
     "addstack": 1,
     "isrefreshdurationonstack": 1,
     "stackexpirationpolicy": "CLEAR_ENTIRE_STACK",
-    "stackingtype": 24,
+    "stackingtype": "AGGREGATE_BY_TARGET",
     "effectidlist": [
       4
     ],
@@ -45,12 +45,12 @@
     "durationseconds": 30,
     "isrealtimeduration": 1,
     "tags": "冰冻免疫",
-    "immunetotags": 92,
+    "immunetotags": "冰冻",
     "replacetags": "冰冻",
     "stacklimit": 1,
     "addstack": 1,
     "stackexpirationpolicy": "CLEAR_ENTIRE_STACK",
-    "stackingtype": 12,
+    "stackingtype": "AGGREGATE_BY_TARGET",
     "textid_buffdescription": 4274169968,
     "textid_buffeffectdescription": 0
   },
@@ -67,7 +67,7 @@
     "addstack": 1,
     "isrefreshdurationonstack": 1,
     "stackexpirationpolicy": "CLEAR_ENTIRE_STACK",
-    "stackingtype": 28,
+    "stackingtype": "AGGREGATE_BY_TARGET",
     "effectidlist": [
       19,
       1005
@@ -85,7 +85,7 @@
     "stacklimit": 1,
     "addstack": 1,
     "stackexpirationpolicy": "CLEAR_ENTIRE_STACK",
-    "stackingtype": 24,
+    "stackingtype": "AGGREGATE_BY_TARGET",
     "effectidlist": [
       6
     ],
@@ -100,7 +100,7 @@
     "stacklimit": 6,
     "addstack": 6,
     "stackexpirationpolicy": "REMOVE_SINGLE_STACK_AND_REFRESH",
-    "stackingtype": 108,
+    "stackingtype": "AGGREGATE_BY_TARGET",
     "effectidlist": [
       1,
       2,
@@ -120,7 +120,7 @@
     "stacklimit": 9,
     "addstack": 9,
     "stackexpirationpolicy": "REMOVE_SINGLE_STACK_AND_REFRESH",
-    "stackingtype": 108,
+    "stackingtype": "AGGREGATE_BY_TARGET",
     "effectidlist": [
       1,
       2,
@@ -140,7 +140,7 @@
     "stacklimit": 15,
     "addstack": 15,
     "stackexpirationpolicy": "REMOVE_SINGLE_STACK_AND_REFRESH",
-    "stackingtype": 108,
+    "stackingtype": "AGGREGATE_BY_TARGET",
     "effectidlist": [
       1,
       2,
@@ -160,7 +160,7 @@
     "stacklimit": 4,
     "addstack": 4,
     "stackexpirationpolicy": "REMOVE_SINGLE_STACK_AND_REFRESH",
-    "stackingtype": 104,
+    "stackingtype": "AGGREGATE_BY_TARGET",
     "effectidlist": [
       7,
       14,
@@ -179,7 +179,7 @@
     "stacklimit": 8,
     "addstack": 8,
     "stackexpirationpolicy": "REMOVE_SINGLE_STACK_AND_REFRESH",
-    "stackingtype": 104,
+    "stackingtype": "AGGREGATE_BY_TARGET",
     "effectidlist": [
       7,
       14,
@@ -198,7 +198,7 @@
     "stacklimit": 10,
     "addstack": 10,
     "stackexpirationpolicy": "REMOVE_SINGLE_STACK_AND_REFRESH",
-    "stackingtype": 104,
+    "stackingtype": "AGGREGATE_BY_TARGET",
     "effectidlist": [
       7,
       14,
@@ -219,7 +219,7 @@
     "addstack": 1,
     "isrefreshdurationonstack": 1,
     "stackexpirationpolicy": "REMOVE_SINGLE_STACK_AND_REFRESH",
-    "stackingtype": 100,
+    "stackingtype": "AGGREGATE_BY_TARGET",
     "effectidlist": [
       8,
       1001
@@ -239,7 +239,7 @@
     "addstack": 1,
     "isrefreshdurationonstack": 1,
     "stackexpirationpolicy": "REMOVE_SINGLE_STACK_AND_REFRESH",
-    "stackingtype": 100,
+    "stackingtype": "AGGREGATE_BY_TARGET",
     "effectidlist": [
       8,
       1001
@@ -259,7 +259,7 @@
     "addstack": 1,
     "isrefreshdurationonstack": 1,
     "stackexpirationpolicy": "REMOVE_SINGLE_STACK_AND_REFRESH",
-    "stackingtype": 100,
+    "stackingtype": "AGGREGATE_BY_TARGET",
     "effectidlist": [
       8,
       1001
@@ -279,7 +279,7 @@
     "addstack": 1,
     "isrefreshdurationonstack": 1,
     "stackexpirationpolicy": "REMOVE_SINGLE_STACK_AND_REFRESH",
-    "stackingtype": 96,
+    "stackingtype": "AGGREGATE_BY_TARGET",
     "effectidlist": [
       9,
       1003
@@ -299,7 +299,7 @@
     "addstack": 1,
     "isrefreshdurationonstack": 1,
     "stackexpirationpolicy": "REMOVE_SINGLE_STACK_AND_REFRESH",
-    "stackingtype": 96,
+    "stackingtype": "AGGREGATE_BY_TARGET",
     "effectidlist": [
       9,
       1003
@@ -319,7 +319,7 @@
     "addstack": 1,
     "isrefreshdurationonstack": 1,
     "stackexpirationpolicy": "REMOVE_SINGLE_STACK_AND_REFRESH",
-    "stackingtype": 96,
+    "stackingtype": "AGGREGATE_BY_TARGET",
     "effectidlist": [
       9,
       1003
@@ -339,7 +339,7 @@
     "addstack": 1,
     "isrefreshdurationonstack": 1,
     "stackexpirationpolicy": "REMOVE_SINGLE_STACK_AND_REFRESH",
-    "stackingtype": 96,
+    "stackingtype": "AGGREGATE_BY_TARGET",
     "effectidlist": [
       11,
       1002
@@ -359,7 +359,7 @@
     "addstack": 1,
     "isrefreshdurationonstack": 1,
     "stackexpirationpolicy": "REMOVE_SINGLE_STACK_AND_REFRESH",
-    "stackingtype": 96,
+    "stackingtype": "AGGREGATE_BY_TARGET",
     "effectidlist": [
       11,
       1002
@@ -379,7 +379,7 @@
     "addstack": 1,
     "isrefreshdurationonstack": 1,
     "stackexpirationpolicy": "REMOVE_SINGLE_STACK_AND_REFRESH",
-    "stackingtype": 96,
+    "stackingtype": "AGGREGATE_BY_TARGET",
     "effectidlist": [
       11,
       1002
@@ -397,7 +397,7 @@
     "stacklimit": 1,
     "addstack": 1,
     "stackexpirationpolicy": "REMOVE_SINGLE_STACK_AND_REFRESH",
-    "stackingtype": 96,
+    "stackingtype": "AGGREGATE_BY_TARGET",
     "effectidlist": [
       13,
       1004
@@ -415,7 +415,7 @@
     "stacklimit": 1,
     "addstack": 1,
     "stackexpirationpolicy": "REMOVE_SINGLE_STACK_AND_REFRESH",
-    "stackingtype": 96,
+    "stackingtype": "AGGREGATE_BY_TARGET",
     "effectidlist": [
       17,
       1004
@@ -433,7 +433,7 @@
     "stacklimit": 1,
     "addstack": 1,
     "stackexpirationpolicy": "REMOVE_SINGLE_STACK_AND_REFRESH",
-    "stackingtype": 96,
+    "stackingtype": "AGGREGATE_BY_TARGET",
     "effectidlist": [
       18,
       1004
@@ -451,7 +451,7 @@
     "stacklimit": 1,
     "addstack": 1,
     "stackexpirationpolicy": "REMOVE_SINGLE_STACK_AND_REFRESH",
-    "stackingtype": 92,
+    "stackingtype": "AGGREGATE_BY_TARGET",
     "effectidlist": [
       1004
     ],
@@ -468,7 +468,7 @@
     "stacklimit": 1,
     "addstack": 1,
     "stackexpirationpolicy": "REMOVE_SINGLE_STACK_AND_REFRESH",
-    "stackingtype": 92,
+    "stackingtype": "AGGREGATE_BY_TARGET",
     "effectidlist": [
       1004
     ],
@@ -485,7 +485,7 @@
     "stacklimit": 1,
     "addstack": 1,
     "stackexpirationpolicy": "REMOVE_SINGLE_STACK_AND_REFRESH",
-    "stackingtype": 92,
+    "stackingtype": "AGGREGATE_BY_TARGET",
     "effectidlist": [
       1004
     ],
@@ -503,7 +503,7 @@
     "stacklimit": 1,
     "addstack": 1,
     "stackexpirationpolicy": "REMOVE_SINGLE_STACK_AND_REFRESH",
-    "stackingtype": 92,
+    "stackingtype": "AGGREGATE_BY_TARGET",
     "effectidlist": [
       10
     ],
@@ -523,7 +523,7 @@
     "addstack": 1,
     "isrefreshdurationonstack": 1,
     "stackexpirationpolicy": "REMOVE_SINGLE_STACK_AND_REFRESH",
-    "stackingtype": 28,
+    "stackingtype": "AGGREGATE_BY_TARGET",
     "effectidlist": [
       1006,
       1007
@@ -542,7 +542,7 @@
     "addstack": 1,
     "isrefreshdurationonstack": 1,
     "stackexpirationpolicy": "REMOVE_SINGLE_STACK_AND_REFRESH",
-    "stackingtype": 28,
+    "stackingtype": "AGGREGATE_BY_TARGET",
     "effectidlist": [
       1008,
       1009
@@ -559,7 +559,7 @@
     "stacklimit": 1,
     "addstack": 1,
     "stackexpirationpolicy": "REMOVE_SINGLE_STACK_AND_REFRESH",
-    "stackingtype": 32,
+    "stackingtype": "AGGREGATE_BY_TARGET",
     "effectidlist": [
       15,
       16,
@@ -580,7 +580,7 @@
     "addstack": 1,
     "isrefreshdurationonstack": 1,
     "stackexpirationpolicy": "REMOVE_SINGLE_STACK_AND_REFRESH",
-    "stackingtype": 24,
+    "stackingtype": "AGGREGATE_BY_TARGET",
     "effectidlist": [
       2001
     ],
@@ -599,7 +599,7 @@
     "addstack": 1,
     "isrefreshdurationonstack": 1,
     "stackexpirationpolicy": "REMOVE_SINGLE_STACK_AND_REFRESH",
-    "stackingtype": 24,
+    "stackingtype": "AGGREGATE_BY_TARGET",
     "effectidlist": [
       2002
     ],
@@ -618,7 +618,7 @@
     "addstack": 1,
     "isrefreshdurationonstack": 1,
     "stackexpirationpolicy": "REMOVE_SINGLE_STACK_AND_REFRESH",
-    "stackingtype": 24,
+    "stackingtype": "AGGREGATE_BY_TARGET",
     "effectidlist": [
       2003
     ],
@@ -637,7 +637,7 @@
     "addstack": 1,
     "isrefreshdurationonstack": 1,
     "stackexpirationpolicy": "REMOVE_SINGLE_STACK_AND_REFRESH",
-    "stackingtype": 24,
+    "stackingtype": "AGGREGATE_BY_TARGET",
     "effectidlist": [
       2004
     ],

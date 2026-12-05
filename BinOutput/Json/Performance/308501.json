@@ -18,15 +18,27 @@
     "z": 0.0,
     "w": 0.0
   },
+  "SkipActorStandby": false,
   "overrideGraphCfg": true,
   "graphCfgId": 5,
+  "UseCustomGraphCfg": false,
+  "graphCfg": null,
   "UseFakeAvatar": false,
   "ManualHideBlackScreen": false,
+  "PostFinishBlackScreenDelay": 0.0,
+  "UseStagingDummy": false,
+  "StagingDummySceneId": 0,
+  "AppendEntityDataPath": null,
+  "DeferLoadingMaskClose": false,
   "castDic": {
     "$type": "System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Int32, mscorlib]], mscorlib"
   },
   "editorEntityCast": {
     "$type": "System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.UInt64, mscorlib]], mscorlib"
+  },
+  "decoratedCastKeys": {
+    "$type": "System.Collections.Generic.List`1[[System.String, mscorlib]], mscorlib",
+    "$values": []
   },
   "paramDic": {
     "$type": "System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Int32, mscorlib]], mscorlib"
@@ -54,6 +66,15 @@
   },
   "editorEntityCast_edit": {
     "$type": "System.Collections.Generic.List`1[[miHoYo.HYG.Performance.EditorGuidPair, Assembly-CSharp]], mscorlib",
+    "$values": []
+  },
+  "decoratedCastKeys_edit": {
+    "$type": "System.Collections.Generic.List`1[[System.String, mscorlib]], mscorlib",
+    "$values": []
+  },
+  "EnablePreviewActor": false,
+  "previewCastDic_edit": {
+    "$type": "System.Collections.Generic.List`1[[miHoYo.HYG.Performance.PreviewCastPair, Assembly-CSharp]], mscorlib",
     "$values": []
   },
   "timbreDatas_edit": {
@@ -94,9 +115,7 @@
                 "condition": {
                   "$type": "miHoYo.HYG.DataSharing.ConfigVarCheckTaskState_IgnoreConfigVar, Assembly-CSharp",
                   "_taskID": 3086,
-                  "_targetState": 1,
-                  "Override": false,
-                  "OverrideValue": false
+                  "_targetState": 1
                 }
               },
               "isExclusive": true,
@@ -118,9 +137,7 @@
                 "condition": {
                   "$type": "miHoYo.HYG.DataSharing.ConfigVarCheckTaskState_IgnoreConfigVar, Assembly-CSharp",
                   "_taskID": 3087,
-                  "_targetState": 1,
-                  "Override": false,
-                  "OverrideValue": false
+                  "_targetState": 1
                 }
               },
               "isExclusive": true,
@@ -142,9 +159,7 @@
                 "condition": {
                   "$type": "miHoYo.HYG.DataSharing.ConfigVarCheckTaskState_IgnoreConfigVar, Assembly-CSharp",
                   "_taskID": 4285,
-                  "_targetState": 1,
-                  "Override": false,
-                  "OverrideValue": false
+                  "_targetState": 1
                 }
               },
               "isExclusive": true,
@@ -166,9 +181,7 @@
                 "condition": {
                   "$type": "miHoYo.HYG.DataSharing.ConfigVarCheckTaskState_IgnoreConfigVar, Assembly-CSharp",
                   "_taskID": 4277,
-                  "_targetState": 1,
-                  "Override": false,
-                  "OverrideValue": false
+                  "_targetState": 1
                 }
               },
               "isExclusive": true,
@@ -190,9 +203,7 @@
                 "condition": {
                   "$type": "miHoYo.HYG.DataSharing.ConfigVarCheckTaskState_IgnoreConfigVar, Assembly-CSharp",
                   "_taskID": 3108,
-                  "_targetState": 1,
-                  "Override": false,
-                  "OverrideValue": false
+                  "_targetState": 1
                 }
               },
               "isExclusive": true,
@@ -214,9 +225,7 @@
                 "condition": {
                   "$type": "miHoYo.HYG.DataSharing.ConfigVarCheckTaskState_IgnoreConfigVar, Assembly-CSharp",
                   "_taskID": 4279,
-                  "_targetState": 1,
-                  "Override": false,
-                  "OverrideValue": false
+                  "_targetState": 1
                 }
               },
               "isExclusive": true,
@@ -238,9 +247,7 @@
                 "condition": {
                   "$type": "miHoYo.HYG.DataSharing.ConfigVarCheckTaskState_IgnoreConfigVar, Assembly-CSharp",
                   "_taskID": 4280,
-                  "_targetState": 1,
-                  "Override": false,
-                  "OverrideValue": false
+                  "_targetState": 1
                 }
               },
               "isExclusive": true,
@@ -463,7 +470,7 @@
           "$type": "System.Int32[], mscorlib",
           "$values": [
             -1,
-            19,
+            -1,
             -1
           ]
         },
@@ -525,7 +532,14 @@
               "textId": 0,
               "pTimelineId": "",
               "speakerKey": "Player",
+              "speakerKeys": {
+                "$type": "System.Collections.Generic.List`1[[System.String, mscorlib]], mscorlib",
+                "$values": [
+                  "Player"
+                ]
+              },
               "voiceId": "",
+              "voidOverride": 0,
               "fakeName": null,
               "fakeName_l10n": {
                 "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
@@ -549,7 +563,9 @@
               "desc": null,
               "voiceText": null,
               "expressiveDesc": null,
-              "textGuid": 39222
+              "phraseId": 0,
+              "textGuid": 39222,
+              "frameStyleId": 0
             }
           ]
         },
@@ -693,9 +709,11 @@
             "TagId": 0
           },
           "useConfigVarTime": false,
-          "loopTime": 0.0,
           "configVarTime": null,
-          "waitComplete": true
+          "loopTime": 0.0,
+          "speed": 1.0,
+          "waitComplete": true,
+          "keepAnimation": false
         },
         "infos": {
           "$type": "System.Collections.Generic.List`1[[miHoYo.HYG.Performance.StringInOdinList, Assembly-CSharp]], mscorlib",
@@ -735,9 +753,11 @@
             "TagId": 0
           },
           "useConfigVarTime": false,
-          "loopTime": 0.0,
           "configVarTime": null,
-          "waitComplete": true
+          "loopTime": 0.0,
+          "speed": 1.0,
+          "waitComplete": true,
+          "keepAnimation": false
         },
         "infos": {
           "$type": "System.Collections.Generic.List`1[[miHoYo.HYG.Performance.StringInOdinList, Assembly-CSharp]], mscorlib",
@@ -777,9 +797,11 @@
             "TagId": 0
           },
           "useConfigVarTime": false,
-          "loopTime": 0.0,
           "configVarTime": null,
-          "waitComplete": true
+          "loopTime": 0.0,
+          "speed": 1.0,
+          "waitComplete": true,
+          "keepAnimation": false
         },
         "infos": {
           "$type": "System.Collections.Generic.List`1[[miHoYo.HYG.Performance.StringInOdinList, Assembly-CSharp]], mscorlib",
@@ -819,9 +841,11 @@
             "TagId": 0
           },
           "useConfigVarTime": false,
-          "loopTime": 0.0,
           "configVarTime": null,
-          "waitComplete": true
+          "loopTime": 0.0,
+          "speed": 1.0,
+          "waitComplete": true,
+          "keepAnimation": false
         },
         "infos": {
           "$type": "System.Collections.Generic.List`1[[miHoYo.HYG.Performance.StringInOdinList, Assembly-CSharp]], mscorlib",
@@ -861,9 +885,11 @@
             "TagId": 0
           },
           "useConfigVarTime": false,
-          "loopTime": 0.0,
           "configVarTime": null,
-          "waitComplete": true
+          "loopTime": 0.0,
+          "speed": 1.0,
+          "waitComplete": true,
+          "keepAnimation": false
         },
         "infos": {
           "$type": "System.Collections.Generic.List`1[[miHoYo.HYG.Performance.StringInOdinList, Assembly-CSharp]], mscorlib",
@@ -887,7 +913,7 @@
         },
         "nodeId": 115,
         "index": 19,
-        "parentIndex": 6,
+        "parentIndex": -1,
         "Guid": "213cb6f5-ec7c-4356-98d0-9be51307d97f"
       },
       {
@@ -903,9 +929,11 @@
             "TagId": 0
           },
           "useConfigVarTime": false,
-          "loopTime": 0.0,
           "configVarTime": null,
-          "waitComplete": true
+          "loopTime": 0.0,
+          "speed": 1.0,
+          "waitComplete": true,
+          "keepAnimation": false
         },
         "infos": {
           "$type": "System.Collections.Generic.List`1[[miHoYo.HYG.Performance.StringInOdinList, Assembly-CSharp]], mscorlib",
@@ -946,9 +974,7 @@
                 "condition": {
                   "$type": "miHoYo.HYG.DataSharing.ConfigVarCheckTaskState_IgnoreConfigVar, Assembly-CSharp",
                   "_taskID": 4314,
-                  "_targetState": 2,
-                  "Override": false,
-                  "OverrideValue": false
+                  "_targetState": 2
                 }
               },
               "isExclusive": true,
@@ -1005,9 +1031,7 @@
         },
         "configVarValue": {
           "$type": "miHoYo.HYG.DataSharing.ConfigVarFixedUnmanaged`1[[System.Boolean, mscorlib]], Assembly-CSharp",
-          "_value": true,
-          "Override": false,
-          "OverrideValue": false
+          "_value": true
         },
         "_output": -1,
         "_failedOut": -1,
@@ -1020,12 +1044,14 @@
   },
   "containers": null,
   "rootIndex": 12,
-  "nodesHash": -1597226154,
+  "nodesHash": 708173702,
   "editorData": {
     "$type": "miHoYo.HYG.JsonGraph.GraphEditorData, Assembly-CSharp",
     "danglingIndexes": {
       "$type": "System.Int32[], mscorlib",
-      "$values": []
+      "$values": [
+        19
+      ]
     },
     "nodeInfos": {
       "$type": "System.Collections.Generic.List`1[[miHoYo.HYG.JsonGraph.NodeEditorData, Assembly-CSharp]], mscorlib",

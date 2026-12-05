@@ -9,7 +9,7 @@
     "star": 1,
     "siteselection": 1,
     "repairitems": "1,1636,1;1,1752,1",
-    "extraconditions": 84,
+    "extraconditions": "1,1636,1752",
     "rewardpoolid": 10052,
     "showitemeditordata": "Data/Json/Blueprint/Preview/append_entity_99999_habitat_1001.json"
   },
@@ -23,7 +23,7 @@
     "star": 2,
     "siteselection": 1,
     "repairitems": "1,花株,6",
-    "extraconditions": 104,
+    "extraconditions": "1,花株,花株,花株,花株,花株,花株",
     "spawncreature": "44103,2,0,16",
     "rewardpoolid": 10053,
     "showitemeditordata": "Data/Json/Blueprint/Preview/append_entity_99999_habitat_1002.json"
@@ -134,7 +134,7 @@
     "waterdirection": 2,
     "cancontainterraintrans": true,
     "repairitems": "1,灌木,4",
-    "extraconditions": 84,
+    "extraconditions": "2,灌木,水域",
     "rewardpoolid": 10052,
     "showitemeditordata": "Data/Json/Blueprint/Preview/append_entity_99999_habitat_2001.json"
   },
@@ -149,7 +149,7 @@
     "star": 1,
     "siteselection": 1,
     "repairitems": "1,树,1;1,灌木,3",
-    "extraconditions": 104,
+    "extraconditions": "1,灌木,树",
     "spawncreature": "44096,1,0,16",
     "rewardpoolid": 10052,
     "showitemeditordata": "Data/Json/Blueprint/Preview/append_entity_99999_habitat_2002.json"
@@ -168,7 +168,7 @@
     "waterdirection": 2,
     "cancontainterraintrans": true,
     "repairitems": "1,花株,2;1,灌木,2",
-    "extraconditions": 104,
+    "extraconditions": "2,花株,水域",
     "spawncreature": "44094,1,0,16",
     "rewardpoolid": 10052,
     "showitemeditordata": "Data/Json/Blueprint/Preview/append_entity_99999_habitat_2003.json"
@@ -386,7 +386,7 @@
     "star": 1,
     "siteselection": 1,
     "repairitems": "1,置物桌,1,2*2;1,座椅,1,2*2",
-    "extraconditions": 84,
+    "extraconditions": "1,置物桌,座椅",
     "rewardpoolid": 10052,
     "showitemeditordata": "Data/Json/Blueprint/Preview/append_entity_99999_habitat_5001.json"
   },
@@ -415,7 +415,7 @@
     "star": 1,
     "siteselection": 1,
     "repairitems": "1,栅栏,4",
-    "extraconditions": 84,
+    "extraconditions": "1,栅栏,栅栏,栅栏,栅栏",
     "rewardpoolid": 10052,
     "showitemeditordata": "Data/Json/Blueprint/Preview/append_entity_99999_habitat_5003.json"
   },
@@ -458,7 +458,7 @@
     "star": 2,
     "siteselection": 1,
     "repairitems": "1,1888,1;1,1889,1;1,1890,1",
-    "extraconditions": 84,
+    "extraconditions": "1,1888,1889,1890",
     "rewardpoolid": 10053,
     "showitemeditordata": "Data/Json/Blueprint/Preview/append_entity_99999_habitat_5008.json"
   },

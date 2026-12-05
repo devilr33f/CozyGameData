@@ -5,7 +5,7 @@
     "prefabpath": "Avatar/NPC/Small/NPC_1004Gelian",
     "newprefabpath": "Avatar/NPC2/Small/NPC_3Gelian",
     "height": 65.0,
-    "ex": "NpcSmall"
+    "avatarshapetype": "NpcSmall"
   },
   {
     "id": 5,
@@ -13,7 +13,7 @@
     "prefabpath": "Avatar/NPC/Medium/NPC_5Shasha",
     "newprefabpath": "Avatar/NPC2/Medium/NPC_5Shasha",
     "height": 95.0,
-    "ex": "NpcMedium"
+    "avatarshapetype": "NpcMedium"
   },
   {
     "id": 7,
@@ -21,7 +21,7 @@
     "prefabpath": "Avatar/NPC/Medium/NPC_7moersi",
     "newprefabpath": "Avatar/NPC2/Medium/NPC_7Mors",
     "height": 95.0,
-    "ex": "NpcMedium"
+    "avatarshapetype": "NpcMedium"
   },
   {
     "id": 11,
@@ -29,7 +29,7 @@
     "prefabpath": "Avatar/NPC2/Medium/NPC_11Manman",
     "newprefabpath": "Avatar/NPC2/Medium/NPC_11Manman",
     "height": 95.0,
-    "ex": "NpcMedium"
+    "avatarshapetype": "NpcMedium"
   },
   {
     "id": 12,
@@ -37,7 +37,7 @@
     "prefabpath": "Avatar/NPC2/Medium/NPC_12Mianduo",
     "newprefabpath": "Avatar/NPC2/Medium/NPC_12Mianduo",
     "height": 95.0,
-    "ex": "NpcMedium"
+    "avatarshapetype": "NpcMedium"
   },
   {
     "id": 14,
@@ -45,24 +45,24 @@
     "prefabpath": "Avatar/NPC/Medium/NPC_14Naluo",
     "newprefabpath": "Avatar/NPC2/Medium/NPC_14Naluo",
     "height": 95.0,
-    "ex": "NpcMedium"
+    "avatarshapetype": "NpcMedium"
   },
   {
     "id": 16,
     "textid_name": 1064075397,
     "newprefabpath": "Avatar/NPC2/Medium/NPC_16Queke",
     "height": 95.0,
-    "ex": "NpcMedium"
+    "avatarshapetype": "NpcMedium"
   },
   {
     "id": 501,
     "textid_name": 2921569942,
-    "ex": "NpcSmall"
+    "avatarshapetype": "NpcSmall"
   },
   {
     "id": 505,
     "textid_name": 2921569946,
-    "ex": "NpcSmall"
+    "avatarshapetype": "NpcSmall"
   },
   {
     "id": 1005,
@@ -70,7 +70,7 @@
     "prefabpath": "Avatar/NPC/Medium/NPC_1005Huanxue",
     "newprefabpath": "Avatar/NPC2/Medium/NPC_1005Huanxue",
     "height": 95.0,
-    "ex": "NpcMedium"
+    "avatarshapetype": "NpcMedium"
   },
   {
     "id": 1007,
@@ -78,7 +78,7 @@
     "prefabpath": "Avatar/NPC/Big/NPC_1007_Yaqing",
     "newprefabpath": "Avatar/NPC2/Big/NPC_1007Mobai",
     "height": 117.0,
-    "ex": "NpcBig"
+    "avatarshapetype": "NpcBig"
   },
   {
     "id": 1008,
@@ -86,7 +86,7 @@
     "prefabpath": "Avatar/NPC/Medium/NPC_1008Rebeier",
     "newprefabpath": "Avatar/NPC2/Medium/NPC_1008Rebeier",
     "height": 95.0,
-    "ex": "NpcMedium"
+    "avatarshapetype": "NpcMedium"
   },
   {
     "id": 1009,
@@ -94,7 +94,7 @@
     "prefabpath": "Avatar/NPC/Small/NPC_9",
     "newprefabpath": "Avatar/NPC2/Small/NPC_1009Isaki",
     "height": 65.0,
-    "ex": "NpcSmall"
+    "avatarshapetype": "NpcSmall"
   },
   {
     "id": 1010,
@@ -102,7 +102,7 @@
     "prefabpath": "Avatar/NPC/Medium/NPC_1010Yunguo",
     "newprefabpath": "Avatar/NPC2/Medium/NPC_1010Yunguo",
     "height": 95.0,
-    "ex": "NpcMedium"
+    "avatarshapetype": "NpcMedium"
   },
   {
     "id": 1011,
@@ -110,7 +110,7 @@
     "prefabpath": "Avatar/NPC/Big/NPC_1004_Suye",
     "newprefabpath": "Avatar/NPC2/Big/NPC_1011Duojielang",
     "height": 117.0,
-    "ex": "NpcBig"
+    "avatarshapetype": "NpcBig"
   },
   {
     "id": 1013,
@@ -118,42 +118,42 @@
     "prefabpath": "Avatar/NPC/Medium/NPC_1008Rebeier",
     "newprefabpath": "Avatar/NPC2/Medium/NPC_1013Safeili",
     "height": 95.0,
-    "ex": "NpcMedium"
+    "avatarshapetype": "NpcMedium"
   },
   {
     "id": 1015,
     "textid_name": 374235875,
     "newprefabpath": "Avatar/NPC2/Medium/NPC_1015Naleina",
     "height": 95.0,
-    "ex": "NpcMedium"
+    "avatarshapetype": "NpcMedium"
   },
   {
     "id": 1017,
     "textid_name": 374235877,
     "newprefabpath": "Avatar/NPC2/Medium/NPC_1017Hapeinuo",
     "height": 95.0,
-    "ex": "NpcMedium"
+    "avatarshapetype": "NpcMedium"
   },
   {
     "id": 1018,
     "textid_name": 374235878,
     "newprefabpath": "Avatar/NPC2/Small/NPC_1018Tika",
     "height": 65.0,
-    "ex": "NpcSmall"
+    "avatarshapetype": "NpcSmall"
   },
   {
     "id": 1019,
     "textid_name": 374235879,
     "newprefabpath": "Avatar/NPC2/Medium/NPC_1019Heyu",
     "height": 95.0,
-    "ex": "NpcMedium"
+    "avatarshapetype": "NpcMedium"
   },
   {
     "id": 1020,
     "textid_name": 374235901,
     "newprefabpath": "Avatar/NPC2/Small/NPC_1020Yala",
     "height": 65.0,
-    "ex": "NpcSmall"
+    "avatarshapetype": "NpcSmall"
   },
   {
     "id": 60001,
@@ -161,7 +161,7 @@
     "prefabpath": "Avatar/NPC2/Small/NPC_80003Guduomansuo",
     "newprefabpath": "Avatar/NPC2/Small/NPC_80003Guduomansuo",
     "height": 65.0,
-    "ex": "NpcSmall"
+    "avatarshapetype": "NpcSmall"
   },
   {
     "id": 60002,
@@ -169,7 +169,7 @@
     "prefabpath": "Avatar/NPC2/Small/NPC_80003Guduomansuo",
     "newprefabpath": "Avatar/NPC2/Small/NPC_80003Guduomansuo",
     "height": 65.0,
-    "ex": "NpcSmall"
+    "avatarshapetype": "NpcSmall"
   },
   {
     "id": 60003,
@@ -177,7 +177,7 @@
     "prefabpath": "Avatar/NPC2/Small/NPC_80003Guduomansuo",
     "newprefabpath": "Avatar/NPC2/Small/NPC_80003Guduomansuo",
     "height": 65.0,
-    "ex": "NpcSmall"
+    "avatarshapetype": "NpcSmall"
   },
   {
     "id": 60004,
@@ -185,7 +185,7 @@
     "prefabpath": "Avatar/NPC2/Small/NPC_80003Guduomansuo",
     "newprefabpath": "Avatar/NPC2/Small/NPC_80003Guduomansuo",
     "height": 65.0,
-    "ex": "NpcSmall"
+    "avatarshapetype": "NpcSmall"
   },
   {
     "id": 60005,
@@ -193,7 +193,7 @@
     "prefabpath": "Avatar/NPC2/Small/NPC_80003Guduomansuo",
     "newprefabpath": "Avatar/NPC2/Small/NPC_80003Guduomansuo",
     "height": 65.0,
-    "ex": "NpcSmall"
+    "avatarshapetype": "NpcSmall"
   },
   {
     "id": 60006,
@@ -201,7 +201,7 @@
     "prefabpath": "Avatar/NPC2/Small/NPC_80003Guduomansuo",
     "newprefabpath": "Avatar/NPC2/Small/NPC_80003Guduomansuo",
     "height": 65.0,
-    "ex": "NpcSmall"
+    "avatarshapetype": "NpcSmall"
   },
   {
     "id": 60007,
@@ -209,7 +209,7 @@
     "prefabpath": "Avatar/NPC2/Small/NPC_80003Guduomansuo",
     "newprefabpath": "Avatar/NPC2/Small/NPC_80003Guduomansuo",
     "height": 65.0,
-    "ex": "NpcSmall"
+    "avatarshapetype": "NpcSmall"
   },
   {
     "id": 60008,
@@ -217,7 +217,7 @@
     "prefabpath": "Avatar/NPC2/Small/NPC_80003Guduomansuo",
     "newprefabpath": "Avatar/NPC2/Small/NPC_80003Guduomansuo",
     "height": 65.0,
-    "ex": "NpcSmall"
+    "avatarshapetype": "NpcSmall"
   },
   {
     "id": 78001,
@@ -225,7 +225,7 @@
     "prefabpath": "Avatar/NPC2/BakedRabbit/NPC_80001_Baked/NPC_80001Alai",
     "newprefabpath": "Avatar/NPC2/BakedRabbit/NPC_80001_Baked/NPC_80001Alai",
     "height": 65.0,
-    "ex": "NpcSmall"
+    "avatarshapetype": "NpcSmall"
   },
   {
     "id": 78002,
@@ -233,7 +233,7 @@
     "prefabpath": "Avatar/NPC2/BakedRabbit/NPC_80002_Baked/NPC_80002Xiwei",
     "newprefabpath": "Avatar/NPC2/BakedRabbit/NPC_80002_Baked/NPC_80002Xiwei",
     "height": 65.0,
-    "ex": "NpcSmall"
+    "avatarshapetype": "NpcSmall"
   },
   {
     "id": 78004,
@@ -241,7 +241,7 @@
     "prefabpath": "Avatar/NPC2/BakedRabbit/NPC_80003_Baked/NPC_80003Guduomansuo",
     "newprefabpath": "Avatar/NPC2/BakedRabbit/NPC_80003_Baked/NPC_80003Guduomansuo",
     "height": 65.0,
-    "ex": "NpcSmall"
+    "avatarshapetype": "NpcSmall"
   },
   {
     "id": 78006,
@@ -249,7 +249,7 @@
     "prefabpath": "Avatar/NPC2/BakedRabbit/NPC_80006_Baked/NPC_80006Feile",
     "newprefabpath": "Avatar/NPC2/BakedRabbit/NPC_80006_Baked/NPC_80006Feile",
     "height": 65.0,
-    "ex": "NpcSmall"
+    "avatarshapetype": "NpcSmall"
   },
   {
     "id": 78007,
@@ -257,7 +257,7 @@
     "prefabpath": "Avatar/NPC2/BakedRabbit/NPC_78007_Baked/NPC_78007Kaite",
     "newprefabpath": "Avatar/NPC2/BakedRabbit/NPC_78007_Baked/NPC_78007Kaite",
     "height": 65.0,
-    "ex": "NpcSmall"
+    "avatarshapetype": "NpcSmall"
   },
   {
     "id": 78009,
@@ -265,7 +265,7 @@
     "prefabpath": "Avatar/NPC2/BakedRabbit/NPC_78009_Baked/NPC_78009Kaise",
     "newprefabpath": "Avatar/NPC2/BakedRabbit/NPC_78009_Baked/NPC_78009Kaise",
     "height": 65.0,
-    "ex": "NpcSmall"
+    "avatarshapetype": "NpcSmall"
   },
   {
     "id": 78010,
@@ -273,7 +273,7 @@
     "prefabpath": "Avatar/NPC2/BakedRabbit/NPC_78010_Baked/NPC_78010Melon",
     "newprefabpath": "Avatar/NPC2/BakedRabbit/NPC_78010_Baked/NPC_78010Melon",
     "height": 65.0,
-    "ex": "NpcSmall"
+    "avatarshapetype": "NpcSmall"
   },
   {
     "id": 78011,
@@ -281,7 +281,7 @@
     "prefabpath": "Avatar/NPC2/BakedRabbit/NPC_78011_Baked/NPC_78011Matteo",
     "newprefabpath": "Avatar/NPC2/BakedRabbit/NPC_78011_Baked/NPC_78011Matteo",
     "height": 65.0,
-    "ex": "NpcSmall"
+    "avatarshapetype": "NpcSmall"
   },
   {
     "id": 78012,
@@ -289,7 +289,7 @@
     "prefabpath": "Avatar/NPC2/BakedRabbit/NPC_78012_Baked/NPC_78012MaxwellNew",
     "newprefabpath": "Avatar/NPC2/BakedRabbit/NPC_78012_Baked/NPC_78012MaxwellNew",
     "height": 65.0,
-    "ex": "NpcSmall"
+    "avatarshapetype": "NpcSmall"
   },
   {
     "id": 78013,
@@ -297,12 +297,12 @@
     "prefabpath": "Avatar/NPC2/BakedRabbit/NPC_78013_Baked/NPC_78013KylieNew",
     "newprefabpath": "Avatar/NPC2/BakedRabbit/NPC_78013_Baked/NPC_78013KylieNew",
     "height": 65.0,
-    "ex": "NpcSmall"
+    "avatarshapetype": "NpcSmall"
   },
   {
     "id": 78014,
     "textid_name": 3017155954,
-    "ex": "NpcSmall"
+    "avatarshapetype": "NpcSmall"
   },
   {
     "id": 79005,
@@ -310,7 +310,7 @@
     "prefabpath": "Avatar/NPC2/BakedRabbit/NPC_79005_Baked/NPC_79005Mile",
     "newprefabpath": "Avatar/NPC2/BakedRabbit/NPC_79005_Baked/NPC_79005Mile",
     "height": 65.0,
-    "ex": "NpcSmall"
+    "avatarshapetype": "NpcSmall"
   },
   {
     "id": 80001,
@@ -318,7 +318,7 @@
     "prefabpath": "Avatar/NPC2/BakedRabbit/NPC_80001_Baked/NPC_80001Alai",
     "newprefabpath": "Avatar/NPC2/BakedRabbit/NPC_80001_Baked/NPC_80001Alai",
     "height": 65.0,
-    "ex": "NpcSmall"
+    "avatarshapetype": "NpcSmall"
   },
   {
     "id": 80002,
@@ -326,7 +326,7 @@
     "prefabpath": "Avatar/NPC2/BakedRabbit/NPC_80002_Baked/NPC_80002Xiwei",
     "newprefabpath": "Avatar/NPC2/BakedRabbit/NPC_80002_Baked/NPC_80002Xiwei",
     "height": 65.0,
-    "ex": "NpcSmall"
+    "avatarshapetype": "NpcSmall"
   },
   {
     "id": 80003,
@@ -334,7 +334,7 @@
     "prefabpath": "Avatar/NPC2/BakedRabbit/NPC_80003_Baked/NPC_80003Guduomansuo",
     "newprefabpath": "Avatar/NPC2/BakedRabbit/NPC_80003_Baked/NPC_80003Guduomansuo",
     "height": 65.0,
-    "ex": "NpcSmall"
+    "avatarshapetype": "NpcSmall"
   },
   {
     "id": 80006,
@@ -342,7 +342,7 @@
     "prefabpath": "Avatar/NPC2/BakedRabbit/NPC_80006_Baked/NPC_80006Feile",
     "newprefabpath": "Avatar/NPC2/BakedRabbit/NPC_80006_Baked/NPC_80006Feile",
     "height": 65.0,
-    "ex": "NpcSmall"
+    "avatarshapetype": "NpcSmall"
   },
   {
     "id": 80008,
@@ -350,7 +350,7 @@
     "prefabpath": "Avatar/NPC2/BakedRabbit/NPC_80008_Baked/NPC_80008Ruifu",
     "newprefabpath": "Avatar/NPC2/BakedRabbit/NPC_80008_Baked/NPC_80008Ruifu",
     "height": 95.0,
-    "ex": "NpcSmall"
+    "avatarshapetype": "NpcSmall"
   },
   {
     "id": 80010,
@@ -358,7 +358,7 @@
     "prefabpath": "Avatar/NPC2/BakedRabbit/NPC_80010_Baked/NPC_80010SuisuiNew",
     "newprefabpath": "Avatar/NPC2/BakedRabbit/NPC_80010_Baked/NPC_80010SuisuiNew",
     "height": 65.0,
-    "ex": "NpcSmall"
+    "avatarshapetype": "NpcSmall"
   },
   {
     "id": 80011,
@@ -366,7 +366,7 @@
     "prefabpath": "Avatar/NPC2/BakedRabbit/NPC_80011_Baked/NPC_80011XixiNew",
     "newprefabpath": "Avatar/NPC2/BakedRabbit/NPC_80011_Baked/NPC_80011XixiNew",
     "height": 65.0,
-    "ex": "NpcSmall"
+    "avatarshapetype": "NpcSmall"
   },
   {
     "id": 80012,
@@ -374,13 +374,13 @@
     "prefabpath": "Avatar/NPC2/BakedRabbit/NPC_80012_Baked/NPC_80012NimiaoNew",
     "newprefabpath": "Avatar/NPC2/BakedRabbit/NPC_80012_Baked/NPC_80012NimiaoNew",
     "height": 65.0,
-    "ex": "NpcSmall"
+    "avatarshapetype": "NpcSmall"
   },
   {
     "id": 90042,
     "textid_name": 3018764759,
     "height": 95.0,
-    "ex": "NpcMedium"
+    "avatarshapetype": "NpcMedium"
   },
   {
     "id": 100001,
@@ -388,6 +388,6 @@
     "prefabpath": "Avatar/GoodAvatar",
     "newprefabpath": "Avatar/GoodAvatar",
     "height": 95.0,
-    "ex": "Player"
+    "avatarshapetype": "Player"
   }
 ]

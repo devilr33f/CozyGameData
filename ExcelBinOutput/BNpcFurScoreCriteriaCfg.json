@@ -3,8 +3,8 @@
     "id": 1,
     "score_type": "NPC_HOME_SCORE_TYPE_BASE",
     "score_method": "NPC_HOME_SCORE_CRITERIA_RANK",
-    "score_category": 124,
-    "paramstr": 96,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_COZINESS",
+    "paramstr": "0:10,1:20,2:40,3:45",
     "apply_quest_id_list": [
       1,
       2,
@@ -33,8 +33,8 @@
     "id": 2,
     "score_type": "NPC_HOME_SCORE_TYPE_MULTIPLIER",
     "score_method": "NPC_HOME_SCORE_CRITERIA_TAG",
-    "score_category": 116,
-    "paramstr": 96,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_COZINESS",
+    "paramstr": "30002:1.5",
     "apply_quest_id_list": [
       1,
       2,
@@ -63,8 +63,8 @@
     "id": 3,
     "score_type": "NPC_HOME_SCORE_TYPE_MULTIPLIER",
     "score_method": "NPC_HOME_SCORE_CRITERIA_TAG",
-    "score_category": 116,
-    "paramstr": 96,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_COZINESS",
+    "paramstr": "30003:1.5",
     "apply_quest_id_list": [
       1,
       2,
@@ -93,8 +93,8 @@
     "id": 4,
     "score_type": "NPC_HOME_SCORE_TYPE_BASE",
     "score_method": "NPC_HOME_SCORE_CRITERIA_RANK",
-    "score_category": 124,
-    "paramstr": 96,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_STYLE",
+    "paramstr": "0:6,1:12,2:18,3:21",
     "apply_quest_id_list": [
       1,
       2,
@@ -123,8 +123,8 @@
     "id": 1000110001,
     "score_type": "NPC_HOME_SCORE_TYPE_MULTIPLIER",
     "score_method": "NPC_HOME_SCORE_CRITERIA_TAG",
-    "score_category": 36,
-    "paramstr": 16,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_STYLE",
+    "paramstr": "20022:1.5",
     "apply_quest_id_list": [
       11
     ]
@@ -133,8 +133,8 @@
     "id": 1000110002,
     "score_type": "NPC_HOME_SCORE_TYPE_FINE_TUNING",
     "score_method": "NPC_HOME_SCORE_CRITERIA_SUPPLEMENTARY_FURNITURE",
-    "score_category": 32,
-    "paramstr": 16,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_SUPPLEMENTARY",
+    "paramstr": "4|1:100",
     "apply_quest_id_list": [
       11
     ]
@@ -143,8 +143,8 @@
     "id": 1000110003,
     "score_type": "NPC_HOME_SCORE_TYPE_FINE_TUNING",
     "score_method": "NPC_HOME_SCORE_CRITERIA_SUPPLEMENTARY_FURNITURE",
-    "score_category": 32,
-    "paramstr": 16,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_SUPPLEMENTARY",
+    "paramstr": "5|1:100",
     "apply_quest_id_list": [
       11
     ]
@@ -153,8 +153,8 @@
     "id": 1000120001,
     "score_type": "NPC_HOME_SCORE_TYPE_MULTIPLIER",
     "score_method": "NPC_HOME_SCORE_CRITERIA_TAG",
-    "score_category": 36,
-    "paramstr": 16,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_STYLE",
+    "paramstr": "20020:1.5",
     "apply_quest_id_list": [
       9
     ]
@@ -163,8 +163,8 @@
     "id": 1000120002,
     "score_type": "NPC_HOME_SCORE_TYPE_FINE_TUNING",
     "score_method": "NPC_HOME_SCORE_CRITERIA_SUPPLEMENTARY_FURNITURE",
-    "score_category": 32,
-    "paramstr": 16,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_SUPPLEMENTARY",
+    "paramstr": "4|1:100",
     "apply_quest_id_list": [
       9
     ]
@@ -173,8 +173,8 @@
     "id": 1000120003,
     "score_type": "NPC_HOME_SCORE_TYPE_FINE_TUNING",
     "score_method": "NPC_HOME_SCORE_CRITERIA_SUPPLEMENTARY_FURNITURE",
-    "score_category": 32,
-    "paramstr": 16,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_SUPPLEMENTARY",
+    "paramstr": "5|1:100",
     "apply_quest_id_list": [
       9
     ]
@@ -183,8 +183,8 @@
     "id": 1010080001,
     "score_type": "NPC_HOME_SCORE_TYPE_MULTIPLIER",
     "score_method": "NPC_HOME_SCORE_CRITERIA_TAG",
-    "score_category": 40,
-    "paramstr": 16,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_STYLE",
+    "paramstr": "583365340:1.5",
     "apply_quest_id_list": [
       18
     ]
@@ -193,8 +193,8 @@
     "id": 1010080002,
     "score_type": "NPC_HOME_SCORE_TYPE_FINE_TUNING",
     "score_method": "NPC_HOME_SCORE_CRITERIA_SUPPLEMENTARY_FURNITURE",
-    "score_category": 32,
-    "paramstr": 16,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_SUPPLEMENTARY",
+    "paramstr": "4|1:100",
     "apply_quest_id_list": [
       18
     ]
@@ -203,8 +203,8 @@
     "id": 1010080003,
     "score_type": "NPC_HOME_SCORE_TYPE_FINE_TUNING",
     "score_method": "NPC_HOME_SCORE_CRITERIA_SUPPLEMENTARY_FURNITURE",
-    "score_category": 32,
-    "paramstr": 16,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_SUPPLEMENTARY",
+    "paramstr": "5|1:100",
     "apply_quest_id_list": [
       18
     ]
@@ -213,8 +213,8 @@
     "id": 1010090001,
     "score_type": "NPC_HOME_SCORE_TYPE_MULTIPLIER",
     "score_method": "NPC_HOME_SCORE_CRITERIA_TAG",
-    "score_category": 40,
-    "paramstr": 16,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_STYLE",
+    "paramstr": "242481332:1.5",
     "apply_quest_id_list": [
       5
     ]
@@ -223,8 +223,8 @@
     "id": 1010090002,
     "score_type": "NPC_HOME_SCORE_TYPE_FINE_TUNING",
     "score_method": "NPC_HOME_SCORE_CRITERIA_SUPPLEMENTARY_FURNITURE",
-    "score_category": 32,
-    "paramstr": 16,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_SUPPLEMENTARY",
+    "paramstr": "4|1:100",
     "apply_quest_id_list": [
       5
     ]
@@ -233,8 +233,8 @@
     "id": 1010090003,
     "score_type": "NPC_HOME_SCORE_TYPE_FINE_TUNING",
     "score_method": "NPC_HOME_SCORE_CRITERIA_SUPPLEMENTARY_FURNITURE",
-    "score_category": 32,
-    "paramstr": 16,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_SUPPLEMENTARY",
+    "paramstr": "5|1:100",
     "apply_quest_id_list": [
       5
     ]
@@ -243,8 +243,8 @@
     "id": 1010100001,
     "score_type": "NPC_HOME_SCORE_TYPE_MULTIPLIER",
     "score_method": "NPC_HOME_SCORE_CRITERIA_TAG",
-    "score_category": 40,
-    "paramstr": 16,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_STYLE",
+    "paramstr": "583365340:1.5",
     "apply_quest_id_list": [
       1
     ]
@@ -253,8 +253,8 @@
     "id": 1010100002,
     "score_type": "NPC_HOME_SCORE_TYPE_FINE_TUNING",
     "score_method": "NPC_HOME_SCORE_CRITERIA_SUPPLEMENTARY_FURNITURE",
-    "score_category": 32,
-    "paramstr": 16,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_SUPPLEMENTARY",
+    "paramstr": "4|1:100",
     "apply_quest_id_list": [
       1
     ]
@@ -263,8 +263,8 @@
     "id": 1010100003,
     "score_type": "NPC_HOME_SCORE_TYPE_FINE_TUNING",
     "score_method": "NPC_HOME_SCORE_CRITERIA_SUPPLEMENTARY_FURNITURE",
-    "score_category": 32,
-    "paramstr": 16,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_SUPPLEMENTARY",
+    "paramstr": "5|1:100",
     "apply_quest_id_list": [
       1
     ]
@@ -273,8 +273,8 @@
     "id": 1010110001,
     "score_type": "NPC_HOME_SCORE_TYPE_MULTIPLIER",
     "score_method": "NPC_HOME_SCORE_CRITERIA_TAG",
-    "score_category": 36,
-    "paramstr": 16,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_STYLE",
+    "paramstr": "20027:1.5",
     "apply_quest_id_list": [
       7
     ]
@@ -283,8 +283,8 @@
     "id": 1010110002,
     "score_type": "NPC_HOME_SCORE_TYPE_FINE_TUNING",
     "score_method": "NPC_HOME_SCORE_CRITERIA_SUPPLEMENTARY_FURNITURE",
-    "score_category": 32,
-    "paramstr": 16,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_SUPPLEMENTARY",
+    "paramstr": "4|1:100",
     "apply_quest_id_list": [
       7
     ]
@@ -293,8 +293,8 @@
     "id": 1010110003,
     "score_type": "NPC_HOME_SCORE_TYPE_FINE_TUNING",
     "score_method": "NPC_HOME_SCORE_CRITERIA_SUPPLEMENTARY_FURNITURE",
-    "score_category": 32,
-    "paramstr": 16,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_SUPPLEMENTARY",
+    "paramstr": "5|1:100",
     "apply_quest_id_list": [
       7
     ]
@@ -303,8 +303,8 @@
     "id": 1010130001,
     "score_type": "NPC_HOME_SCORE_TYPE_MULTIPLIER",
     "score_method": "NPC_HOME_SCORE_CRITERIA_TAG",
-    "score_category": 36,
-    "paramstr": 16,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_STYLE",
+    "paramstr": "20027:1.5",
     "apply_quest_id_list": [
       13
     ]
@@ -313,8 +313,8 @@
     "id": 1010130002,
     "score_type": "NPC_HOME_SCORE_TYPE_FINE_TUNING",
     "score_method": "NPC_HOME_SCORE_CRITERIA_SUPPLEMENTARY_FURNITURE",
-    "score_category": 32,
-    "paramstr": 16,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_SUPPLEMENTARY",
+    "paramstr": "4|1:100",
     "apply_quest_id_list": [
       13
     ]
@@ -323,8 +323,8 @@
     "id": 1010130003,
     "score_type": "NPC_HOME_SCORE_TYPE_FINE_TUNING",
     "score_method": "NPC_HOME_SCORE_CRITERIA_SUPPLEMENTARY_FURNITURE",
-    "score_category": 32,
-    "paramstr": 16,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_SUPPLEMENTARY",
+    "paramstr": "5|1:100",
     "apply_quest_id_list": [
       13
     ]
@@ -333,8 +333,8 @@
     "id": 1010170001,
     "score_type": "NPC_HOME_SCORE_TYPE_MULTIPLIER",
     "score_method": "NPC_HOME_SCORE_CRITERIA_TAG",
-    "score_category": 36,
-    "paramstr": 16,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_STYLE",
+    "paramstr": "20029:1.5",
     "apply_quest_id_list": [
       19
     ]
@@ -343,8 +343,8 @@
     "id": 1010170002,
     "score_type": "NPC_HOME_SCORE_TYPE_FINE_TUNING",
     "score_method": "NPC_HOME_SCORE_CRITERIA_SUPPLEMENTARY_FURNITURE",
-    "score_category": 32,
-    "paramstr": 16,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_SUPPLEMENTARY",
+    "paramstr": "4|1:100",
     "apply_quest_id_list": [
       19
     ]
@@ -353,8 +353,8 @@
     "id": 1010170003,
     "score_type": "NPC_HOME_SCORE_TYPE_FINE_TUNING",
     "score_method": "NPC_HOME_SCORE_CRITERIA_SUPPLEMENTARY_FURNITURE",
-    "score_category": 32,
-    "paramstr": 16,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_SUPPLEMENTARY",
+    "paramstr": "5|1:100",
     "apply_quest_id_list": [
       19
     ]
@@ -363,8 +363,8 @@
     "id": 1010180001,
     "score_type": "NPC_HOME_SCORE_TYPE_MULTIPLIER",
     "score_method": "NPC_HOME_SCORE_CRITERIA_TAG",
-    "score_category": 36,
-    "paramstr": 16,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_STYLE",
+    "paramstr": "20029:1.5",
     "apply_quest_id_list": [
       20
     ]
@@ -373,8 +373,8 @@
     "id": 1010180002,
     "score_type": "NPC_HOME_SCORE_TYPE_FINE_TUNING",
     "score_method": "NPC_HOME_SCORE_CRITERIA_SUPPLEMENTARY_FURNITURE",
-    "score_category": 32,
-    "paramstr": 16,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_SUPPLEMENTARY",
+    "paramstr": "4|1:100",
     "apply_quest_id_list": [
       20
     ]
@@ -383,8 +383,8 @@
     "id": 1010180003,
     "score_type": "NPC_HOME_SCORE_TYPE_FINE_TUNING",
     "score_method": "NPC_HOME_SCORE_CRITERIA_SUPPLEMENTARY_FURNITURE",
-    "score_category": 32,
-    "paramstr": 16,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_SUPPLEMENTARY",
+    "paramstr": "5|1:100",
     "apply_quest_id_list": [
       20
     ]
@@ -393,8 +393,8 @@
     "id": 1010190001,
     "score_type": "NPC_HOME_SCORE_TYPE_MULTIPLIER",
     "score_method": "NPC_HOME_SCORE_CRITERIA_TAG",
-    "score_category": 36,
-    "paramstr": 16,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_STYLE",
+    "paramstr": "20024:1.5",
     "apply_quest_id_list": [
       22
     ]
@@ -403,8 +403,8 @@
     "id": 1010190002,
     "score_type": "NPC_HOME_SCORE_TYPE_FINE_TUNING",
     "score_method": "NPC_HOME_SCORE_CRITERIA_SUPPLEMENTARY_FURNITURE",
-    "score_category": 32,
-    "paramstr": 16,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_SUPPLEMENTARY",
+    "paramstr": "4|1:100",
     "apply_quest_id_list": [
       22
     ]
@@ -413,8 +413,8 @@
     "id": 1010190003,
     "score_type": "NPC_HOME_SCORE_TYPE_FINE_TUNING",
     "score_method": "NPC_HOME_SCORE_CRITERIA_SUPPLEMENTARY_FURNITURE",
-    "score_category": 32,
-    "paramstr": 16,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_SUPPLEMENTARY",
+    "paramstr": "5|1:100",
     "apply_quest_id_list": [
       22
     ]
@@ -423,8 +423,8 @@
     "id": 2000110001,
     "score_type": "NPC_HOME_SCORE_TYPE_MULTIPLIER",
     "score_method": "NPC_HOME_SCORE_CRITERIA_TAG",
-    "score_category": 36,
-    "paramstr": 16,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_STYLE",
+    "paramstr": "20022:1.5",
     "apply_quest_id_list": [
       12
     ]
@@ -433,8 +433,8 @@
     "id": 2000110002,
     "score_type": "NPC_HOME_SCORE_TYPE_MULTIPLIER",
     "score_method": "NPC_HOME_SCORE_CRITERIA_TAG",
-    "score_category": 36,
-    "paramstr": 16,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_STYLE",
+    "paramstr": "20029:1.5",
     "apply_quest_id_list": [
       12
     ]
@@ -443,8 +443,8 @@
     "id": 2000110003,
     "score_type": "NPC_HOME_SCORE_TYPE_FINE_TUNING",
     "score_method": "NPC_HOME_SCORE_CRITERIA_SUPPLEMENTARY_FURNITURE",
-    "score_category": 32,
-    "paramstr": 16,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_SUPPLEMENTARY",
+    "paramstr": "8|1:150",
     "apply_quest_id_list": [
       12
     ]
@@ -453,8 +453,8 @@
     "id": 2000110004,
     "score_type": "NPC_HOME_SCORE_TYPE_FINE_TUNING",
     "score_method": "NPC_HOME_SCORE_CRITERIA_SUPPLEMENTARY_FURNITURE",
-    "score_category": 40,
-    "paramstr": 16,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_SUPPLEMENTARY",
+    "paramstr": "9|1:100,2:150",
     "apply_quest_id_list": [
       12
     ]
@@ -463,8 +463,8 @@
     "id": 2000110005,
     "score_type": "NPC_HOME_SCORE_TYPE_FINE_TUNING",
     "score_method": "NPC_HOME_SCORE_CRITERIA_SUPPLEMENTARY_FURNITURE",
-    "score_category": 32,
-    "paramstr": 16,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_SUPPLEMENTARY",
+    "paramstr": "10|1:100",
     "apply_quest_id_list": [
       12
     ]
@@ -473,8 +473,8 @@
     "id": 2000110006,
     "score_type": "NPC_HOME_SCORE_TYPE_FINE_TUNING",
     "score_method": "NPC_HOME_SCORE_CRITERIA_SUPPLEMENTARY_FURNITURE",
-    "score_category": 32,
-    "paramstr": 16,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_SUPPLEMENTARY",
+    "paramstr": "11|1:100",
     "apply_quest_id_list": [
       12
     ]
@@ -483,8 +483,8 @@
     "id": 2000110007,
     "score_type": "NPC_HOME_SCORE_TYPE_FINE_TUNING",
     "score_method": "NPC_HOME_SCORE_CRITERIA_SUPPLEMENTARY_FURNITURE",
-    "score_category": 32,
-    "paramstr": 16,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_SUPPLEMENTARY",
+    "paramstr": "12|1:100",
     "apply_quest_id_list": [
       12
     ]
@@ -493,8 +493,8 @@
     "id": 2000120001,
     "score_type": "NPC_HOME_SCORE_TYPE_MULTIPLIER",
     "score_method": "NPC_HOME_SCORE_CRITERIA_TAG",
-    "score_category": 36,
-    "paramstr": 16,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_STYLE",
+    "paramstr": "20020:1.5",
     "apply_quest_id_list": [
       10
     ]
@@ -503,8 +503,8 @@
     "id": 2000120002,
     "score_type": "NPC_HOME_SCORE_TYPE_MULTIPLIER",
     "score_method": "NPC_HOME_SCORE_CRITERIA_TAG",
-    "score_category": 40,
-    "paramstr": 16,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_STYLE",
+    "paramstr": "165917288:1.5",
     "apply_quest_id_list": [
       10
     ]
@@ -513,8 +513,8 @@
     "id": 2000120003,
     "score_type": "NPC_HOME_SCORE_TYPE_FINE_TUNING",
     "score_method": "NPC_HOME_SCORE_CRITERIA_SUPPLEMENTARY_FURNITURE",
-    "score_category": 32,
-    "paramstr": 16,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_SUPPLEMENTARY",
+    "paramstr": "9|1:100",
     "apply_quest_id_list": [
       10
     ]
@@ -523,8 +523,8 @@
     "id": 2000120004,
     "score_type": "NPC_HOME_SCORE_TYPE_FINE_TUNING",
     "score_method": "NPC_HOME_SCORE_CRITERIA_SUPPLEMENTARY_FURNITURE",
-    "score_category": 32,
-    "paramstr": 16,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_SUPPLEMENTARY",
+    "paramstr": "10|1:100",
     "apply_quest_id_list": [
       10
     ]
@@ -533,8 +533,8 @@
     "id": 2000120005,
     "score_type": "NPC_HOME_SCORE_TYPE_FINE_TUNING",
     "score_method": "NPC_HOME_SCORE_CRITERIA_SUPPLEMENTARY_FURNITURE",
-    "score_category": 32,
-    "paramstr": 16,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_SUPPLEMENTARY",
+    "paramstr": "12|1:100",
     "apply_quest_id_list": [
       10
     ]
@@ -543,8 +543,8 @@
     "id": 2000120006,
     "score_type": "NPC_HOME_SCORE_TYPE_FINE_TUNING",
     "score_method": "NPC_HOME_SCORE_CRITERIA_SUPPLEMENTARY_FURNITURE",
-    "score_category": 32,
-    "paramstr": 16,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_SUPPLEMENTARY",
+    "paramstr": "13|1:100",
     "apply_quest_id_list": [
       10
     ]
@@ -553,8 +553,8 @@
     "id": 2000120007,
     "score_type": "NPC_HOME_SCORE_TYPE_FINE_TUNING",
     "score_method": "NPC_HOME_SCORE_CRITERIA_SUPPLEMENTARY_FURNITURE",
-    "score_category": 32,
-    "paramstr": 16,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_SUPPLEMENTARY",
+    "paramstr": "14|1:200",
     "apply_quest_id_list": [
       10
     ]
@@ -563,8 +563,8 @@
     "id": 2010080001,
     "score_type": "NPC_HOME_SCORE_TYPE_MULTIPLIER",
     "score_method": "NPC_HOME_SCORE_CRITERIA_TAG",
-    "score_category": 40,
-    "paramstr": 16,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_STYLE",
+    "paramstr": "583365340:1.5",
     "apply_quest_id_list": [
       15
     ]
@@ -573,8 +573,8 @@
     "id": 2010080002,
     "score_type": "NPC_HOME_SCORE_TYPE_MULTIPLIER",
     "score_method": "NPC_HOME_SCORE_CRITERIA_TAG",
-    "score_category": 40,
-    "paramstr": 16,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_STYLE",
+    "paramstr": "1322850354:1.5",
     "apply_quest_id_list": [
       15
     ]
@@ -583,8 +583,8 @@
     "id": 2010080003,
     "score_type": "NPC_HOME_SCORE_TYPE_FINE_TUNING",
     "score_method": "NPC_HOME_SCORE_CRITERIA_SUPPLEMENTARY_FURNITURE",
-    "score_category": 32,
-    "paramstr": 16,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_SUPPLEMENTARY",
+    "paramstr": "8|1:100",
     "apply_quest_id_list": [
       15
     ]
@@ -593,8 +593,8 @@
     "id": 2010080004,
     "score_type": "NPC_HOME_SCORE_TYPE_FINE_TUNING",
     "score_method": "NPC_HOME_SCORE_CRITERIA_SUPPLEMENTARY_FURNITURE",
-    "score_category": 32,
-    "paramstr": 16,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_SUPPLEMENTARY",
+    "paramstr": "11|1:100",
     "apply_quest_id_list": [
       15
     ]
@@ -603,8 +603,8 @@
     "id": 2010080005,
     "score_type": "NPC_HOME_SCORE_TYPE_FINE_TUNING",
     "score_method": "NPC_HOME_SCORE_CRITERIA_SUPPLEMENTARY_FURNITURE",
-    "score_category": 40,
-    "paramstr": 16,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_SUPPLEMENTARY",
+    "paramstr": "12|1:50,2:100",
     "apply_quest_id_list": [
       15
     ]
@@ -613,8 +613,8 @@
     "id": 2010080006,
     "score_type": "NPC_HOME_SCORE_TYPE_FINE_TUNING",
     "score_method": "NPC_HOME_SCORE_CRITERIA_SUPPLEMENTARY_FURNITURE",
-    "score_category": 32,
-    "paramstr": 16,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_SUPPLEMENTARY",
+    "paramstr": "13|1:200",
     "apply_quest_id_list": [
       15
     ]
@@ -623,8 +623,8 @@
     "id": 2010080007,
     "score_type": "NPC_HOME_SCORE_TYPE_FINE_TUNING",
     "score_method": "NPC_HOME_SCORE_CRITERIA_SUPPLEMENTARY_FURNITURE",
-    "score_category": 32,
-    "paramstr": 16,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_SUPPLEMENTARY",
+    "paramstr": "14|1:100",
     "apply_quest_id_list": [
       15
     ]
@@ -633,8 +633,8 @@
     "id": 2010090001,
     "score_type": "NPC_HOME_SCORE_TYPE_MULTIPLIER",
     "score_method": "NPC_HOME_SCORE_CRITERIA_TAG",
-    "score_category": 40,
-    "paramstr": 16,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_STYLE",
+    "paramstr": "242481332:1.5",
     "apply_quest_id_list": [
       6
     ]
@@ -643,8 +643,8 @@
     "id": 2010090002,
     "score_type": "NPC_HOME_SCORE_TYPE_MULTIPLIER",
     "score_method": "NPC_HOME_SCORE_CRITERIA_TAG",
-    "score_category": 36,
-    "paramstr": 16,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_STYLE",
+    "paramstr": "20029:1.5",
     "apply_quest_id_list": [
       6
     ]
@@ -653,8 +653,8 @@
     "id": 2010090003,
     "score_type": "NPC_HOME_SCORE_TYPE_FINE_TUNING",
     "score_method": "NPC_HOME_SCORE_CRITERIA_SUPPLEMENTARY_FURNITURE",
-    "score_category": 32,
-    "paramstr": 16,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_SUPPLEMENTARY",
+    "paramstr": "8|1:100",
     "apply_quest_id_list": [
       6
     ]
@@ -663,8 +663,8 @@
     "id": 2010090004,
     "score_type": "NPC_HOME_SCORE_TYPE_FINE_TUNING",
     "score_method": "NPC_HOME_SCORE_CRITERIA_SUPPLEMENTARY_FURNITURE",
-    "score_category": 32,
-    "paramstr": 16,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_SUPPLEMENTARY",
+    "paramstr": "10|1:100",
     "apply_quest_id_list": [
       6
     ]
@@ -673,8 +673,8 @@
     "id": 2010090005,
     "score_type": "NPC_HOME_SCORE_TYPE_FINE_TUNING",
     "score_method": "NPC_HOME_SCORE_CRITERIA_SUPPLEMENTARY_FURNITURE",
-    "score_category": 32,
-    "paramstr": 16,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_SUPPLEMENTARY",
+    "paramstr": "12|1:100",
     "apply_quest_id_list": [
       6
     ]
@@ -683,8 +683,8 @@
     "id": 2010090006,
     "score_type": "NPC_HOME_SCORE_TYPE_FINE_TUNING",
     "score_method": "NPC_HOME_SCORE_CRITERIA_SUPPLEMENTARY_FURNITURE",
-    "score_category": 40,
-    "paramstr": 16,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_SUPPLEMENTARY",
+    "paramstr": "13|1:100,2:150",
     "apply_quest_id_list": [
       6
     ]
@@ -693,8 +693,8 @@
     "id": 2010090007,
     "score_type": "NPC_HOME_SCORE_TYPE_FINE_TUNING",
     "score_method": "NPC_HOME_SCORE_CRITERIA_SUPPLEMENTARY_FURNITURE",
-    "score_category": 32,
-    "paramstr": 16,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_SUPPLEMENTARY",
+    "paramstr": "14|1:150",
     "apply_quest_id_list": [
       6
     ]
@@ -703,8 +703,8 @@
     "id": 2010100001,
     "score_type": "NPC_HOME_SCORE_TYPE_MULTIPLIER",
     "score_method": "NPC_HOME_SCORE_CRITERIA_TAG",
-    "score_category": 40,
-    "paramstr": 16,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_STYLE",
+    "paramstr": "583365340:1.5",
     "apply_quest_id_list": [
       2
     ]
@@ -713,8 +713,8 @@
     "id": 2010100002,
     "score_type": "NPC_HOME_SCORE_TYPE_MULTIPLIER",
     "score_method": "NPC_HOME_SCORE_CRITERIA_TAG",
-    "score_category": 40,
-    "paramstr": 16,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_STYLE",
+    "paramstr": "721186218:1.5",
     "apply_quest_id_list": [
       2
     ]
@@ -723,8 +723,8 @@
     "id": 2010100003,
     "score_type": "NPC_HOME_SCORE_TYPE_FINE_TUNING",
     "score_method": "NPC_HOME_SCORE_CRITERIA_SUPPLEMENTARY_FURNITURE",
-    "score_category": 36,
-    "paramstr": 16,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_SUPPLEMENTARY",
+    "paramstr": "7|1:50,2:100",
     "apply_quest_id_list": [
       2
     ]
@@ -733,8 +733,8 @@
     "id": 2010100004,
     "score_type": "NPC_HOME_SCORE_TYPE_FINE_TUNING",
     "score_method": "NPC_HOME_SCORE_CRITERIA_SUPPLEMENTARY_FURNITURE",
-    "score_category": 32,
-    "paramstr": 16,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_SUPPLEMENTARY",
+    "paramstr": "8|1:100",
     "apply_quest_id_list": [
       2
     ]
@@ -743,8 +743,8 @@
     "id": 2010100005,
     "score_type": "NPC_HOME_SCORE_TYPE_FINE_TUNING",
     "score_method": "NPC_HOME_SCORE_CRITERIA_SUPPLEMENTARY_FURNITURE",
-    "score_category": 32,
-    "paramstr": 16,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_SUPPLEMENTARY",
+    "paramstr": "10|1:100",
     "apply_quest_id_list": [
       2
     ]
@@ -753,8 +753,8 @@
     "id": 2010100006,
     "score_type": "NPC_HOME_SCORE_TYPE_FINE_TUNING",
     "score_method": "NPC_HOME_SCORE_CRITERIA_SUPPLEMENTARY_FURNITURE",
-    "score_category": 32,
-    "paramstr": 16,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_SUPPLEMENTARY",
+    "paramstr": "11|1:100",
     "apply_quest_id_list": [
       2
     ]
@@ -763,8 +763,8 @@
     "id": 2010100007,
     "score_type": "NPC_HOME_SCORE_TYPE_FINE_TUNING",
     "score_method": "NPC_HOME_SCORE_CRITERIA_SUPPLEMENTARY_FURNITURE",
-    "score_category": 32,
-    "paramstr": 16,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_SUPPLEMENTARY",
+    "paramstr": "12|1:200",
     "apply_quest_id_list": [
       2
     ]
@@ -773,8 +773,8 @@
     "id": 2010110001,
     "score_type": "NPC_HOME_SCORE_TYPE_MULTIPLIER",
     "score_method": "NPC_HOME_SCORE_CRITERIA_TAG",
-    "score_category": 36,
-    "paramstr": 16,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_STYLE",
+    "paramstr": "20016:1.5",
     "apply_quest_id_list": [
       8
     ]
@@ -783,8 +783,8 @@
     "id": 2010110002,
     "score_type": "NPC_HOME_SCORE_TYPE_MULTIPLIER",
     "score_method": "NPC_HOME_SCORE_CRITERIA_TAG",
-    "score_category": 36,
-    "paramstr": 16,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_STYLE",
+    "paramstr": "20027:1.5",
     "apply_quest_id_list": [
       8
     ]
@@ -793,8 +793,8 @@
     "id": 2010110003,
     "score_type": "NPC_HOME_SCORE_TYPE_FINE_TUNING",
     "score_method": "NPC_HOME_SCORE_CRITERIA_SUPPLEMENTARY_FURNITURE",
-    "score_category": 32,
-    "paramstr": 16,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_SUPPLEMENTARY",
+    "paramstr": "8|1:150",
     "apply_quest_id_list": [
       8
     ]
@@ -803,8 +803,8 @@
     "id": 2010110004,
     "score_type": "NPC_HOME_SCORE_TYPE_FINE_TUNING",
     "score_method": "NPC_HOME_SCORE_CRITERIA_SUPPLEMENTARY_FURNITURE",
-    "score_category": 32,
-    "paramstr": 16,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_SUPPLEMENTARY",
+    "paramstr": "10|1:100",
     "apply_quest_id_list": [
       8
     ]
@@ -813,8 +813,8 @@
     "id": 2010110005,
     "score_type": "NPC_HOME_SCORE_TYPE_FINE_TUNING",
     "score_method": "NPC_HOME_SCORE_CRITERIA_SUPPLEMENTARY_FURNITURE",
-    "score_category": 40,
-    "paramstr": 16,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_SUPPLEMENTARY",
+    "paramstr": "11|1:100,2:150",
     "apply_quest_id_list": [
       8
     ]
@@ -823,8 +823,8 @@
     "id": 2010110006,
     "score_type": "NPC_HOME_SCORE_TYPE_FINE_TUNING",
     "score_method": "NPC_HOME_SCORE_CRITERIA_SUPPLEMENTARY_FURNITURE",
-    "score_category": 32,
-    "paramstr": 16,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_SUPPLEMENTARY",
+    "paramstr": "12|1:100",
     "apply_quest_id_list": [
       8
     ]
@@ -833,8 +833,8 @@
     "id": 2010110007,
     "score_type": "NPC_HOME_SCORE_TYPE_FINE_TUNING",
     "score_method": "NPC_HOME_SCORE_CRITERIA_SUPPLEMENTARY_FURNITURE",
-    "score_category": 32,
-    "paramstr": 16,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_SUPPLEMENTARY",
+    "paramstr": "14|1:100",
     "apply_quest_id_list": [
       8
     ]
@@ -843,8 +843,8 @@
     "id": 2010130001,
     "score_type": "NPC_HOME_SCORE_TYPE_MULTIPLIER",
     "score_method": "NPC_HOME_SCORE_CRITERIA_TAG",
-    "score_category": 40,
-    "paramstr": 16,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_STYLE",
+    "paramstr": "1571314128:1.5",
     "apply_quest_id_list": [
       14
     ]
@@ -853,8 +853,8 @@
     "id": 2010130002,
     "score_type": "NPC_HOME_SCORE_TYPE_MULTIPLIER",
     "score_method": "NPC_HOME_SCORE_CRITERIA_TAG",
-    "score_category": 36,
-    "paramstr": 16,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_STYLE",
+    "paramstr": "20027:1.5",
     "apply_quest_id_list": [
       14
     ]
@@ -863,8 +863,8 @@
     "id": 2010130003,
     "score_type": "NPC_HOME_SCORE_TYPE_FINE_TUNING",
     "score_method": "NPC_HOME_SCORE_CRITERIA_SUPPLEMENTARY_FURNITURE",
-    "score_category": 32,
-    "paramstr": 16,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_SUPPLEMENTARY",
+    "paramstr": "9|1:100",
     "apply_quest_id_list": [
       14
     ]
@@ -873,8 +873,8 @@
     "id": 2010130004,
     "score_type": "NPC_HOME_SCORE_TYPE_FINE_TUNING",
     "score_method": "NPC_HOME_SCORE_CRITERIA_SUPPLEMENTARY_FURNITURE",
-    "score_category": 40,
-    "paramstr": 16,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_SUPPLEMENTARY",
+    "paramstr": "10|1:100,2:150",
     "apply_quest_id_list": [
       14
     ]
@@ -883,8 +883,8 @@
     "id": 2010130005,
     "score_type": "NPC_HOME_SCORE_TYPE_FINE_TUNING",
     "score_method": "NPC_HOME_SCORE_CRITERIA_SUPPLEMENTARY_FURNITURE",
-    "score_category": 32,
-    "paramstr": 16,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_SUPPLEMENTARY",
+    "paramstr": "12|1:150",
     "apply_quest_id_list": [
       14
     ]
@@ -893,8 +893,8 @@
     "id": 2010130006,
     "score_type": "NPC_HOME_SCORE_TYPE_FINE_TUNING",
     "score_method": "NPC_HOME_SCORE_CRITERIA_SUPPLEMENTARY_FURNITURE",
-    "score_category": 32,
-    "paramstr": 16,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_SUPPLEMENTARY",
+    "paramstr": "13|1:100",
     "apply_quest_id_list": [
       14
     ]
@@ -903,8 +903,8 @@
     "id": 2010130007,
     "score_type": "NPC_HOME_SCORE_TYPE_FINE_TUNING",
     "score_method": "NPC_HOME_SCORE_CRITERIA_SUPPLEMENTARY_FURNITURE",
-    "score_category": 32,
-    "paramstr": 16,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_SUPPLEMENTARY",
+    "paramstr": "14|1:100",
     "apply_quest_id_list": [
       14
     ]
@@ -913,8 +913,8 @@
     "id": 2010150001,
     "score_type": "NPC_HOME_SCORE_TYPE_MULTIPLIER",
     "score_method": "NPC_HOME_SCORE_CRITERIA_TAG",
-    "score_category": 36,
-    "paramstr": 16,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_STYLE",
+    "paramstr": "20020:1.5",
     "apply_quest_id_list": [
       16
     ]
@@ -923,8 +923,8 @@
     "id": 2010150002,
     "score_type": "NPC_HOME_SCORE_TYPE_MULTIPLIER",
     "score_method": "NPC_HOME_SCORE_CRITERIA_TAG",
-    "score_category": 36,
-    "paramstr": 16,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_STYLE",
+    "paramstr": "20034:1.5",
     "apply_quest_id_list": [
       16
     ]
@@ -933,8 +933,8 @@
     "id": 2010150003,
     "score_type": "NPC_HOME_SCORE_TYPE_FINE_TUNING",
     "score_method": "NPC_HOME_SCORE_CRITERIA_SUPPLEMENTARY_FURNITURE",
-    "score_category": 32,
-    "paramstr": 16,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_SUPPLEMENTARY",
+    "paramstr": "8|1:100",
     "apply_quest_id_list": [
       16
     ]
@@ -943,8 +943,8 @@
     "id": 2010150004,
     "score_type": "NPC_HOME_SCORE_TYPE_FINE_TUNING",
     "score_method": "NPC_HOME_SCORE_CRITERIA_SUPPLEMENTARY_FURNITURE",
-    "score_category": 32,
-    "paramstr": 16,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_SUPPLEMENTARY",
+    "paramstr": "9|1:100",
     "apply_quest_id_list": [
       16
     ]
@@ -953,8 +953,8 @@
     "id": 2010150005,
     "score_type": "NPC_HOME_SCORE_TYPE_FINE_TUNING",
     "score_method": "NPC_HOME_SCORE_CRITERIA_SUPPLEMENTARY_FURNITURE",
-    "score_category": 32,
-    "paramstr": 16,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_SUPPLEMENTARY",
+    "paramstr": "10|1:200",
     "apply_quest_id_list": [
       16
     ]
@@ -963,8 +963,8 @@
     "id": 2010150006,
     "score_type": "NPC_HOME_SCORE_TYPE_FINE_TUNING",
     "score_method": "NPC_HOME_SCORE_CRITERIA_SUPPLEMENTARY_FURNITURE",
-    "score_category": 40,
-    "paramstr": 16,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_SUPPLEMENTARY",
+    "paramstr": "11|1:50,2:100",
     "apply_quest_id_list": [
       16
     ]
@@ -973,8 +973,8 @@
     "id": 2010150007,
     "score_type": "NPC_HOME_SCORE_TYPE_FINE_TUNING",
     "score_method": "NPC_HOME_SCORE_CRITERIA_SUPPLEMENTARY_FURNITURE",
-    "score_category": 32,
-    "paramstr": 16,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_SUPPLEMENTARY",
+    "paramstr": "13|1:100",
     "apply_quest_id_list": [
       16
     ]
@@ -983,8 +983,8 @@
     "id": 2010170001,
     "score_type": "NPC_HOME_SCORE_TYPE_MULTIPLIER",
     "score_method": "NPC_HOME_SCORE_CRITERIA_TAG",
-    "score_category": 36,
-    "paramstr": 16,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_STYLE",
+    "paramstr": "20025:1.5",
     "apply_quest_id_list": [
       17
     ]
@@ -993,8 +993,8 @@
     "id": 2010170002,
     "score_type": "NPC_HOME_SCORE_TYPE_MULTIPLIER",
     "score_method": "NPC_HOME_SCORE_CRITERIA_TAG",
-    "score_category": 36,
-    "paramstr": 16,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_STYLE",
+    "paramstr": "20029:1.5",
     "apply_quest_id_list": [
       17
     ]
@@ -1003,8 +1003,8 @@
     "id": 2010170003,
     "score_type": "NPC_HOME_SCORE_TYPE_FINE_TUNING",
     "score_method": "NPC_HOME_SCORE_CRITERIA_SUPPLEMENTARY_FURNITURE",
-    "score_category": 32,
-    "paramstr": 16,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_SUPPLEMENTARY",
+    "paramstr": "8|1:100",
     "apply_quest_id_list": [
       17
     ]
@@ -1013,8 +1013,8 @@
     "id": 2010170004,
     "score_type": "NPC_HOME_SCORE_TYPE_FINE_TUNING",
     "score_method": "NPC_HOME_SCORE_CRITERIA_SUPPLEMENTARY_FURNITURE",
-    "score_category": 32,
-    "paramstr": 16,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_SUPPLEMENTARY",
+    "paramstr": "9|1:200",
     "apply_quest_id_list": [
       17
     ]
@@ -1023,8 +1023,8 @@
     "id": 2010170005,
     "score_type": "NPC_HOME_SCORE_TYPE_FINE_TUNING",
     "score_method": "NPC_HOME_SCORE_CRITERIA_SUPPLEMENTARY_FURNITURE",
-    "score_category": 40,
-    "paramstr": 16,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_SUPPLEMENTARY",
+    "paramstr": "10|1:50,2:100",
     "apply_quest_id_list": [
       17
     ]
@@ -1033,8 +1033,8 @@
     "id": 2010170006,
     "score_type": "NPC_HOME_SCORE_TYPE_FINE_TUNING",
     "score_method": "NPC_HOME_SCORE_CRITERIA_SUPPLEMENTARY_FURNITURE",
-    "score_category": 32,
-    "paramstr": 16,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_SUPPLEMENTARY",
+    "paramstr": "11|1:100",
     "apply_quest_id_list": [
       17
     ]
@@ -1043,8 +1043,8 @@
     "id": 2010170007,
     "score_type": "NPC_HOME_SCORE_TYPE_FINE_TUNING",
     "score_method": "NPC_HOME_SCORE_CRITERIA_SUPPLEMENTARY_FURNITURE",
-    "score_category": 32,
-    "paramstr": 16,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_SUPPLEMENTARY",
+    "paramstr": "12|1:100",
     "apply_quest_id_list": [
       17
     ]
@@ -1053,8 +1053,8 @@
     "id": 2010180001,
     "score_type": "NPC_HOME_SCORE_TYPE_MULTIPLIER",
     "score_method": "NPC_HOME_SCORE_CRITERIA_TAG",
-    "score_category": 40,
-    "paramstr": 16,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_STYLE",
+    "paramstr": "583365340:1.5",
     "apply_quest_id_list": [
       21
     ]
@@ -1063,8 +1063,8 @@
     "id": 2010180002,
     "score_type": "NPC_HOME_SCORE_TYPE_MULTIPLIER",
     "score_method": "NPC_HOME_SCORE_CRITERIA_TAG",
-    "score_category": 36,
-    "paramstr": 16,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_STYLE",
+    "paramstr": "20029:1.5",
     "apply_quest_id_list": [
       21
     ]
@@ -1073,8 +1073,8 @@
     "id": 2010180003,
     "score_type": "NPC_HOME_SCORE_TYPE_FINE_TUNING",
     "score_method": "NPC_HOME_SCORE_CRITERIA_SUPPLEMENTARY_FURNITURE",
-    "score_category": 32,
-    "paramstr": 16,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_SUPPLEMENTARY",
+    "paramstr": "8|1:100",
     "apply_quest_id_list": [
       21
     ]
@@ -1083,8 +1083,8 @@
     "id": 2010180004,
     "score_type": "NPC_HOME_SCORE_TYPE_FINE_TUNING",
     "score_method": "NPC_HOME_SCORE_CRITERIA_SUPPLEMENTARY_FURNITURE",
-    "score_category": 40,
-    "paramstr": 16,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_SUPPLEMENTARY",
+    "paramstr": "9|1:100,2:150",
     "apply_quest_id_list": [
       21
     ]
@@ -1093,8 +1093,8 @@
     "id": 2010180005,
     "score_type": "NPC_HOME_SCORE_TYPE_FINE_TUNING",
     "score_method": "NPC_HOME_SCORE_CRITERIA_SUPPLEMENTARY_FURNITURE",
-    "score_category": 32,
-    "paramstr": 16,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_SUPPLEMENTARY",
+    "paramstr": "10|1:100",
     "apply_quest_id_list": [
       21
     ]
@@ -1103,8 +1103,8 @@
     "id": 2010180006,
     "score_type": "NPC_HOME_SCORE_TYPE_FINE_TUNING",
     "score_method": "NPC_HOME_SCORE_CRITERIA_SUPPLEMENTARY_FURNITURE",
-    "score_category": 32,
-    "paramstr": 16,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_SUPPLEMENTARY",
+    "paramstr": "11|1:150",
     "apply_quest_id_list": [
       21
     ]
@@ -1113,8 +1113,8 @@
     "id": 2010180007,
     "score_type": "NPC_HOME_SCORE_TYPE_FINE_TUNING",
     "score_method": "NPC_HOME_SCORE_CRITERIA_SUPPLEMENTARY_FURNITURE",
-    "score_category": 32,
-    "paramstr": 16,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_SUPPLEMENTARY",
+    "paramstr": "12|1:100",
     "apply_quest_id_list": [
       21
     ]
@@ -1123,8 +1123,8 @@
     "id": 2010190001,
     "score_type": "NPC_HOME_SCORE_TYPE_MULTIPLIER",
     "score_method": "NPC_HOME_SCORE_CRITERIA_TAG",
-    "score_category": 36,
-    "paramstr": 16,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_STYLE",
+    "paramstr": "20024:1.5",
     "apply_quest_id_list": [
       23
     ]
@@ -1133,8 +1133,8 @@
     "id": 2010190002,
     "score_type": "NPC_HOME_SCORE_TYPE_MULTIPLIER",
     "score_method": "NPC_HOME_SCORE_CRITERIA_TAG",
-    "score_category": 36,
-    "paramstr": 16,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_STYLE",
+    "paramstr": "20029:1.5",
     "apply_quest_id_list": [
       23
     ]
@@ -1143,8 +1143,8 @@
     "id": 2010190003,
     "score_type": "NPC_HOME_SCORE_TYPE_FINE_TUNING",
     "score_method": "NPC_HOME_SCORE_CRITERIA_SUPPLEMENTARY_FURNITURE",
-    "score_category": 32,
-    "paramstr": 16,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_SUPPLEMENTARY",
+    "paramstr": "8|1:100",
     "apply_quest_id_list": [
       23
     ]
@@ -1153,8 +1153,8 @@
     "id": 2010190004,
     "score_type": "NPC_HOME_SCORE_TYPE_FINE_TUNING",
     "score_method": "NPC_HOME_SCORE_CRITERIA_SUPPLEMENTARY_FURNITURE",
-    "score_category": 40,
-    "paramstr": 16,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_SUPPLEMENTARY",
+    "paramstr": "9|1:100,2:150",
     "apply_quest_id_list": [
       23
     ]
@@ -1163,8 +1163,8 @@
     "id": 2010190005,
     "score_type": "NPC_HOME_SCORE_TYPE_FINE_TUNING",
     "score_method": "NPC_HOME_SCORE_CRITERIA_SUPPLEMENTARY_FURNITURE",
-    "score_category": 32,
-    "paramstr": 16,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_SUPPLEMENTARY",
+    "paramstr": "10|1:100",
     "apply_quest_id_list": [
       23
     ]
@@ -1173,8 +1173,8 @@
     "id": 2010190006,
     "score_type": "NPC_HOME_SCORE_TYPE_FINE_TUNING",
     "score_method": "NPC_HOME_SCORE_CRITERIA_SUPPLEMENTARY_FURNITURE",
-    "score_category": 32,
-    "paramstr": 16,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_SUPPLEMENTARY",
+    "paramstr": "11|1:100",
     "apply_quest_id_list": [
       23
     ]
@@ -1183,8 +1183,8 @@
     "id": 2010190007,
     "score_type": "NPC_HOME_SCORE_TYPE_FINE_TUNING",
     "score_method": "NPC_HOME_SCORE_CRITERIA_SUPPLEMENTARY_FURNITURE",
-    "score_category": 32,
-    "paramstr": 16,
+    "score_category": "NPC_HOME_SCORE_CATEGORY_SUPPLEMENTARY",
+    "paramstr": "12|1:150",
     "apply_quest_id_list": [
       23
     ]

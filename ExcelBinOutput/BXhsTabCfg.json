@@ -2,13 +2,13 @@
   {
     "id": 1,
     "type": 1,
-    "name": 1800591978,
+    "textid_name": 1800591978,
     "rank": 1
   },
   {
     "id": 2,
     "type": 2,
-    "name": 1800591979,
+    "textid_name": 1800591979,
     "rank": 2
   },
   {
@@ -17,7 +17,7 @@
     "categoryids": [
       1
     ],
-    "name": 1800591980,
+    "textid_name": 1800591980,
     "rank": 100
   },
   {
@@ -26,14 +26,14 @@
     "categoryids": [
       2
     ],
-    "name": 1800591981,
+    "textid_name": 1800591981,
     "rank": 101
   },
   {
     "id": 5,
     "type": 4,
-    "name": 1800591982,
-    "icon": 16,
+    "textid_name": 1800591982,
+    "icon": "UISprite/Load/LittleCorner/Icon_LittleCorner_EventTab_1004.png",
     "rank": 10,
     "activityid": 80020,
     "tagid": 20
@@ -41,8 +41,8 @@
   {
     "id": 6,
     "type": 4,
-    "name": 1800591983,
-    "icon": 16,
+    "textid_name": 1800591983,
+    "icon": "UISprite/Load/LittleCorner/Icon_LittleCorner_EventTab_1002.png",
     "rank": 12,
     "activityid": 80036,
     "tagid": 21
@@ -50,8 +50,8 @@
   {
     "id": 7,
     "type": 4,
-    "name": 1800591984,
-    "icon": 16,
+    "textid_name": 1800591984,
+    "icon": "UISprite/Load/LittleCorner/Icon_LittleCorner_EventTab_1003.png",
     "rank": 11,
     "activityid": 80001,
     "tagid": 22

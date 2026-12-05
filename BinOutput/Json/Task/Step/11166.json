@@ -46,9 +46,9 @@
             "isNot": false,
             "thresh": 0,
             "isNeedInit": false,
-            "forceBacktrackOnRegister": false,
+            "forceBacktrackOnRegister": true,
             "taskStage": {
-              "taskId": 8172,
+              "taskId": 8160,
               "stepId": 0,
               "onlyInSelfWorld": false
             },

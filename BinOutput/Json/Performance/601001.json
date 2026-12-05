@@ -22,7 +22,29 @@
   "overrideGraphCfg": true,
   "graphCfgId": 3,
   "UseCustomGraphCfg": false,
-  "graphCfg": null,
+  "graphCfg": {
+    "$type": "miHoYo.HYG.Performance.GraphCfg, Assembly-CSharp",
+    "name": null,
+    "desc": null,
+    "statusRule": 0,
+    "useFakeAvatarOnPostureBlocked": false,
+    "situationRule": 0,
+    "muteDialogCamera": false,
+    "lookatRule": 0,
+    "playerUnequipTool": true,
+    "otherActorUnequipTool": true,
+    "otherActorFixedTools": {
+      "$type": "System.Collections.Generic.Dictionary`2[[System.UInt32, mscorlib],[System.UInt32, mscorlib]], mscorlib"
+    },
+    "IgnorePTCheck": false,
+    "HideEntityTags": {
+      "$type": "miHoYo.HYG.GameplayTags.TagContainerConfig, Assembly-CSharp",
+      "_tagIds": {
+        "$type": "System.Collections.Generic.List`1[[System.UInt32, mscorlib]], mscorlib",
+        "$values": []
+      }
+    }
+  },
   "UseFakeAvatar": false,
   "ManualHideBlackScreen": false,
   "PostFinishBlackScreenDelay": 0.0,
@@ -93,6 +115,11 @@
     "$type": "System.Collections.Generic.List`1[[System.String, mscorlib]], mscorlib",
     "$values": []
   },
+  "EnablePreviewActor": false,
+  "previewCastDic_edit": {
+    "$type": "System.Collections.Generic.List`1[[miHoYo.HYG.Performance.PreviewCastPair, Assembly-CSharp]], mscorlib",
+    "$values": []
+  },
   "timbreDatas_edit": {
     "$type": "System.Collections.Generic.List`1[[miHoYo.HYG.Performance.TimbreDataPair, Assembly-CSharp]], mscorlib",
     "$values": []
@@ -111,7 +138,7 @@
   },
   "selectItem_count": 0,
   "textNodeMaxIndex": 5,
-  "nodeMaxIndex": 18,
+  "nodeMaxIndex": 19,
   "testGMGroup": "",
   "desc": null,
   "NewNodesPlaceholder": {
@@ -132,6 +159,12 @@
               "textId": 0,
               "pTimelineId": "",
               "speakerKey": "莫白",
+              "speakerKeys": {
+                "$type": "System.Collections.Generic.List`1[[System.String, mscorlib]], mscorlib",
+                "$values": [
+                  "莫白"
+                ]
+              },
               "voiceId": "",
               "voidOverride": 0,
               "fakeName": null,
@@ -166,6 +199,12 @@
               "textId": 0,
               "pTimelineId": "",
               "speakerKey": "莫白",
+              "speakerKeys": {
+                "$type": "System.Collections.Generic.List`1[[System.String, mscorlib]], mscorlib",
+                "$values": [
+                  "莫白"
+                ]
+              },
               "voiceId": "",
               "voidOverride": 0,
               "fakeName": null,
@@ -200,6 +239,12 @@
               "textId": 0,
               "pTimelineId": "",
               "speakerKey": "莫白",
+              "speakerKeys": {
+                "$type": "System.Collections.Generic.List`1[[System.String, mscorlib]], mscorlib",
+                "$values": [
+                  "莫白"
+                ]
+              },
               "voiceId": "",
               "voidOverride": 0,
               "fakeName": null,
@@ -234,6 +279,12 @@
               "textId": 0,
               "pTimelineId": "",
               "speakerKey": "莫白",
+              "speakerKeys": {
+                "$type": "System.Collections.Generic.List`1[[System.String, mscorlib]], mscorlib",
+                "$values": [
+                  "莫白"
+                ]
+              },
               "voiceId": "",
               "voidOverride": 0,
               "fakeName": null,
@@ -268,6 +319,12 @@
               "textId": 0,
               "pTimelineId": "",
               "speakerKey": "莫白",
+              "speakerKeys": {
+                "$type": "System.Collections.Generic.List`1[[System.String, mscorlib]], mscorlib",
+                "$values": [
+                  "莫白"
+                ]
+              },
               "voiceId": "",
               "voidOverride": 0,
               "fakeName": null,
@@ -302,6 +359,12 @@
               "textId": 0,
               "pTimelineId": "",
               "speakerKey": "莫白",
+              "speakerKeys": {
+                "$type": "System.Collections.Generic.List`1[[System.String, mscorlib]], mscorlib",
+                "$values": [
+                  "莫白"
+                ]
+              },
               "voiceId": "",
               "voidOverride": 0,
               "fakeName": null,
@@ -336,6 +399,12 @@
               "textId": 0,
               "pTimelineId": "",
               "speakerKey": "莫白",
+              "speakerKeys": {
+                "$type": "System.Collections.Generic.List`1[[System.String, mscorlib]], mscorlib",
+                "$values": [
+                  "莫白"
+                ]
+              },
               "voiceId": "",
               "voidOverride": 0,
               "fakeName": null,
@@ -432,6 +501,7 @@
         "useConfigVarId": false,
         "configId": 50130,
         "configVarId": null,
+        "actorKey": "",
         "editorGuid": 11534382,
         "useDefaultEIC": false,
         "useDropType": false,
@@ -575,7 +645,7 @@
         },
         "nodeId": 15,
         "index": 5,
-        "parentIndex": -1,
+        "parentIndex": 9,
         "Guid": "92f6eb8f-2ff5-4188-8a9f-8e63abe21240"
       },
       {
@@ -583,6 +653,7 @@
         "useConfigVarId": false,
         "configId": 50131,
         "configVarId": null,
+        "actorKey": "",
         "editorGuid": 11534382,
         "useDefaultEIC": false,
         "useDropType": false,
@@ -613,6 +684,7 @@
         "useConfigVarId": false,
         "configId": 50132,
         "configVarId": null,
+        "actorKey": "",
         "editorGuid": 11534382,
         "useDefaultEIC": false,
         "useDropType": false,
@@ -646,12 +718,56 @@
         "index": 8,
         "parentIndex": 3,
         "Guid": "d2ebc04b-fdeb-4ff2-8d8e-57c1fdf48ea9"
+      },
+      {
+        "$type": "miHoYo.HYG.Performance.CfgPerformAction, Assembly-CSharp",
+        "action": {
+          "$type": "miHoYo.HYG.Performance.PlayATL, Assembly-CSharp",
+          "actorName": "Player",
+          "getAtlNameByConfigVar": false,
+          "dynamicAtlName": null,
+          "atlName": "PerformItem_LucaInteract",
+          "atlTag": {
+            "$type": "miHoYo.HYG.GameplayTags.GameplayTag, Assembly-CSharp",
+            "TagId": 0
+          },
+          "useConfigVarTime": false,
+          "configVarTime": null,
+          "loopTime": 0.0,
+          "speed": 1.0,
+          "waitComplete": true,
+          "keepAnimation": false
+        },
+        "infos": {
+          "$type": "System.Collections.Generic.List`1[[miHoYo.HYG.Performance.StringInOdinList, Assembly-CSharp]], mscorlib",
+          "$values": [
+            {
+              "$type": "miHoYo.HYG.Performance.StringInOdinList, Assembly-CSharp",
+              "content": "播放成功"
+            },
+            {
+              "$type": "miHoYo.HYG.Performance.StringInOdinList, Assembly-CSharp",
+              "content": "播放失败"
+            }
+          ]
+        },
+        "_branches": {
+          "$type": "System.Int32[], mscorlib",
+          "$values": [
+            5,
+            5
+          ]
+        },
+        "nodeId": 19,
+        "index": 9,
+        "parentIndex": -1,
+        "Guid": "83da5b2e-06b6-4575-9c3e-a50b30ac4b1e"
       }
     ]
   },
   "containers": null,
-  "rootIndex": 5,
-  "nodesHash": 832244585,
+  "rootIndex": 9,
+  "nodesHash": 13243535,
   "editorData": {
     "$type": "miHoYo.HYG.JsonGraph.GraphEditorData, Assembly-CSharp",
     "danglingIndexes": {
@@ -757,6 +873,17 @@
           },
           "guid": "d2ebc04b-fdeb-4ff2-8d8e-57c1fdf48ea9",
           "comment": null,
+          "locked": false,
+          "collapse": false
+        },
+        {
+          "$type": "miHoYo.HYG.JsonGraph.NodeEditorData, Assembly-CSharp",
+          "pos": {
+            "x": -3136.0,
+            "y": -560.0
+          },
+          "guid": "83da5b2e-06b6-4575-9c3e-a50b30ac4b1e",
+          "comment": "",
           "locked": false,
           "collapse": false
         }

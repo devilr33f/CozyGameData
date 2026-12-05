@@ -183,7 +183,7 @@
         "_outputs": {
           "$type": "System.Int32[], mscorlib",
           "$values": [
-            37
+            38
           ]
         },
         "index": 6,
@@ -564,7 +564,7 @@
             }
           ]
         },
-        "_missOutput": 22,
+        "_missOutput": 39,
         "_outputs": {
           "$type": "System.Int32[], mscorlib",
           "$values": [
@@ -637,7 +637,7 @@
           ]
         },
         "index": 22,
-        "parentIndex": 21,
+        "parentIndex": 39,
         "Guid": "fceedb24-dd1f-442f-aa82-19dacde2b6ff"
       },
       {
@@ -761,7 +761,7 @@
           ]
         },
         "index": 29,
-        "parentIndex": 19,
+        "parentIndex": 39,
         "Guid": "5691ebc4-6fbc-4a94-8cd7-65d2ea645c19"
       },
       {
@@ -994,14 +994,61 @@
           ]
         },
         "index": 37,
-        "parentIndex": 6,
+        "parentIndex": 38,
         "Guid": "db1b9ec1-3f34-45d1-90f4-17f83d07bebe"
+      },
+      {
+        "$type": "miHoYo.HYG.LevelFlow.CfgClientCustomAction, Assembly-CSharp",
+        "action": {
+          "$type": "miHoYo.HYG.LevelFlow.SetFlowBlackboardBool, Assembly-CSharp",
+          "key": "NeedPrepareCleanup",
+          "value": true
+        },
+        "infos": {
+          "$type": "System.Collections.Generic.List`1[[System.String, mscorlib]], mscorlib",
+          "$values": [
+            "默认"
+          ]
+        },
+        "_outputs": {
+          "$type": "System.Int32[], mscorlib",
+          "$values": [
+            37
+          ]
+        },
+        "index": 38,
+        "parentIndex": 6,
+        "Guid": "da7feebf-ebc5-4d97-9e6e-dadb40ee7006"
+      },
+      {
+        "$type": "miHoYo.HYG.LevelFlow.CfgClientCustomAction, Assembly-CSharp",
+        "action": {
+          "$type": "miHoYo.HYG.LevelFlow.BranchOnFlowBlackboardBool, Assembly-CSharp",
+          "key": "NeedPrepareCleanup"
+        },
+        "infos": {
+          "$type": "System.Collections.Generic.List`1[[System.String, mscorlib]], mscorlib",
+          "$values": [
+            "true",
+            "false"
+          ]
+        },
+        "_outputs": {
+          "$type": "System.Int32[], mscorlib",
+          "$values": [
+            29,
+            22
+          ]
+        },
+        "index": 39,
+        "parentIndex": 19,
+        "Guid": "f2870580-64f4-4a67-87b3-7f45190171d0"
       }
     ]
   },
   "containers": null,
   "rootIndex": 0,
-  "nodesHash": 920938117,
+  "nodesHash": 1782480162,
   "editorData": {
     "$type": "miHoYo.HYG.JsonGraph.GraphEditorData, Assembly-CSharp",
     "danglingIndexes": {
@@ -1072,7 +1119,7 @@
         {
           "$type": "miHoYo.HYG.JsonGraph.NodeEditorData, Assembly-CSharp",
           "pos": {
-            "x": -1728.0,
+            "x": -1840.0,
             "y": -32.0
           },
           "guid": "4fbc003e-df6b-4a0f-aa7c-095818a3fab4",
@@ -1083,8 +1130,8 @@
         {
           "$type": "miHoYo.HYG.JsonGraph.NodeEditorData, Assembly-CSharp",
           "pos": {
-            "x": -1136.0,
-            "y": 384.0
+            "x": -1440.0,
+            "y": 96.0
           },
           "guid": "77bd9acc-11bb-4b83-b0a8-548637693b36",
           "comment": "",
@@ -1424,11 +1471,33 @@
         {
           "$type": "miHoYo.HYG.JsonGraph.NodeEditorData, Assembly-CSharp",
           "pos": {
-            "x": -704.0,
+            "x": -624.0,
             "y": 432.0
           },
           "guid": "db1b9ec1-3f34-45d1-90f4-17f83d07bebe",
           "comment": null,
+          "locked": false,
+          "collapse": false
+        },
+        {
+          "$type": "miHoYo.HYG.JsonGraph.NodeEditorData, Assembly-CSharp",
+          "pos": {
+            "x": -1024.0,
+            "y": 256.0
+          },
+          "guid": "da7feebf-ebc5-4d97-9e6e-dadb40ee7006",
+          "comment": "OpenBlank后记NeedPrepareCleanup",
+          "locked": false,
+          "collapse": false
+        },
+        {
+          "$type": "miHoYo.HYG.JsonGraph.NodeEditorData, Assembly-CSharp",
+          "pos": {
+            "x": -2608.0,
+            "y": 1552.0
+          },
+          "guid": "f2870580-64f4-4a67-87b3-7f45190171d0",
+          "comment": "Interrupt miss保底:NeedPrepareCleanup",
           "locked": false,
           "collapse": false
         }

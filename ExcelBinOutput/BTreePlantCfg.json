@@ -53,7 +53,7 @@
     "id": 50235,
     "name": "栀子花丛",
     "growingid": 50236,
-    "seasonmodecheck": 4
+    "seasonmodecheck": "Spring,Summer"
   },
   {
     "id": 50260,
@@ -99,7 +99,7 @@
     "id": 50274,
     "name": "杜鹃花丛",
     "growingid": 50275,
-    "seasonmodecheck": 4
+    "seasonmodecheck": "Spring"
   },
   {
     "id": 50276,
@@ -350,7 +350,7 @@
     "id": 51006,
     "name": "沙漠玫瑰丛",
     "growingid": 51007,
-    "seasonmodecheck": 4
+    "seasonmodecheck": "Autumn"
   },
   {
     "id": 51009,
@@ -366,7 +366,7 @@
     "id": 51011,
     "name": "鹤望兰丛",
     "growingid": 51012,
-    "seasonmodecheck": 4
+    "seasonmodecheck": "Winter"
   },
   {
     "id": 51014,
@@ -382,7 +382,7 @@
     "id": 51016,
     "name": "南天竹丛",
     "growingid": 51017,
-    "seasonmodecheck": 4
+    "seasonmodecheck": "Winter"
   },
   {
     "id": 53000,

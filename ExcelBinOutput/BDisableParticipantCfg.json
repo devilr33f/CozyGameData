@@ -2,7 +2,7 @@
   {
     "id": 1,
     "worldincidentname": "小型演唱会",
-    "participantname": 24,
+    "participantname": "歌手",
     "disablelist": [
       1005,
       1008,
@@ -12,7 +12,7 @@
   {
     "id": 2,
     "worldincidentname": "小型演唱会",
-    "participantname": 28,
+    "participantname": "听众",
     "disablelist": [
       1010,
       11,
@@ -23,7 +23,7 @@
   {
     "id": 3,
     "worldincidentname": "一起跑步运动",
-    "participantname": 36,
+    "participantname": "领导者",
     "disablelist": [
       12,
       1005,
@@ -36,7 +36,7 @@
   {
     "id": 4,
     "worldincidentname": "一起跑步运动",
-    "participantname": 40,
+    "participantname": "跟随者",
     "disablelist": [
       11,
       1005,
@@ -50,7 +50,7 @@
   {
     "id": 5,
     "worldincidentname": "练习抓蝴蝶",
-    "participantname": 44,
+    "participantname": "领导者",
     "disablelist": [
       12,
       1005,
@@ -65,7 +65,7 @@
   {
     "id": 6,
     "worldincidentname": "练习抓蝴蝶",
-    "participantname": 32,
+    "participantname": "跟随者",
     "disablelist": [
       11,
       1005,
@@ -77,7 +77,7 @@
   {
     "id": 7,
     "worldincidentname": "一起拍照",
-    "participantname": 40,
+    "participantname": "摄影师",
     "disablelist": [
       11,
       1008,
@@ -91,7 +91,7 @@
   {
     "id": 8,
     "worldincidentname": "一起拍照",
-    "participantname": 24,
+    "participantname": "模特",
     "disablelist": [
       1005,
       1008,

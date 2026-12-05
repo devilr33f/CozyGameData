@@ -1,7 +1,7 @@
 [
   {
     "cookrecipeid": 30161,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3347149218,
     "category": 1,
     "itemid": 30161,
     "IsSecret": "NORMAL",
@@ -15,14 +15,14 @@
     "proficiencylimit": 2,
     "useaddproficiency": 1,
     "cookaddproficiency": 1,
-    "_ex": 1,
+    "isnondynamicprice": 1,
     "greatsuccessbasepermyriad": 500,
     "greatsuccesscondimentpermyriad": 500,
     "greatsuccessrightcondimentpermyriad": 3000
   },
   {
     "cookrecipeid": 30169,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3347149226,
     "category": 1,
     "itemid": 30169,
     "IsSecret": "NORMAL",
@@ -36,11 +36,11 @@
     "proficiencylimit": 2,
     "useaddproficiency": 1,
     "cookaddproficiency": 1,
-    "_ex": 1
+    "isnondynamicprice": 1
   },
   {
     "cookrecipeid": 30219,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3347150032,
     "category": 1,
     "itemid": 30219,
     "IsSecret": "NORMAL",
@@ -54,11 +54,11 @@
     "proficiencylimit": 2,
     "useaddproficiency": 1,
     "cookaddproficiency": 1,
-    "_ex": 1
+    "isnondynamicprice": 1
   },
   {
     "cookrecipeid": 30220,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3347150054,
     "category": 1,
     "itemid": 30220,
     "IsSecret": "NORMAL",
@@ -73,11 +73,11 @@
     "proficiencylimit": 2,
     "useaddproficiency": 1,
     "cookaddproficiency": 1,
-    "_ex": 1
+    "isnondynamicprice": 1
   },
   {
     "cookrecipeid": 30221,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3347150055,
     "category": 1,
     "itemid": 30221,
     "IsSecret": "NORMAL",
@@ -92,11 +92,11 @@
     "proficiencylimit": 2,
     "useaddproficiency": 1,
     "cookaddproficiency": 1,
-    "_ex": 1
+    "isnondynamicprice": 1
   },
   {
     "cookrecipeid": 30222,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3347150056,
     "category": 1,
     "itemid": 30222,
     "IsSecret": "NORMAL",
@@ -111,11 +111,11 @@
     "proficiencylimit": 2,
     "useaddproficiency": 1,
     "cookaddproficiency": 1,
-    "_ex": 1
+    "isnondynamicprice": 1
   },
   {
     "cookrecipeid": 30223,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3347150057,
     "category": 1,
     "itemid": 30223,
     "IsSecret": "NORMAL",
@@ -130,11 +130,11 @@
     "proficiencylimit": 2,
     "useaddproficiency": 1,
     "cookaddproficiency": 1,
-    "_ex": 1
+    "isnondynamicprice": 1
   },
   {
     "cookrecipeid": 30260,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3347150178,
     "category": 1,
     "itemid": 30260,
     "IsSecret": "NORMAL",
@@ -148,14 +148,14 @@
     "proficiencylimit": 2,
     "useaddproficiency": 1,
     "cookaddproficiency": 1,
-    "_ex": 1,
+    "isnondynamicprice": 1,
     "greatsuccessbasepermyriad": 500,
     "greatsuccesscondimentpermyriad": 500,
     "greatsuccessrightcondimentpermyriad": 3000
   },
   {
     "cookrecipeid": 30261,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3347150179,
     "category": 1,
     "itemid": 30261,
     "IsSecret": "NORMAL",
@@ -170,11 +170,11 @@
     "proficiencylimit": 2,
     "useaddproficiency": 1,
     "cookaddproficiency": 1,
-    "_ex": 1
+    "isnondynamicprice": 1
   },
   {
     "cookrecipeid": 30262,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3347150180,
     "category": 1,
     "itemid": 30262,
     "IsSecret": "NORMAL",
@@ -189,11 +189,11 @@
     "proficiencylimit": 2,
     "useaddproficiency": 1,
     "cookaddproficiency": 1,
-    "_ex": 1
+    "isnondynamicprice": 1
   },
   {
     "cookrecipeid": 30263,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3347150181,
     "category": 1,
     "itemid": 30263,
     "IsSecret": "NORMAL",
@@ -208,11 +208,11 @@
     "proficiencylimit": 2,
     "useaddproficiency": 1,
     "cookaddproficiency": 1,
-    "_ex": 1
+    "isnondynamicprice": 1
   },
   {
     "cookrecipeid": 30264,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3347150182,
     "category": 1,
     "itemid": 30264,
     "IsSecret": "NORMAL",
@@ -227,11 +227,11 @@
     "proficiencylimit": 2,
     "useaddproficiency": 1,
     "cookaddproficiency": 1,
-    "_ex": 1
+    "isnondynamicprice": 1
   },
   {
     "cookrecipeid": 30265,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3347150183,
     "category": 1,
     "itemid": 30265,
     "IsSecret": "NORMAL",
@@ -245,14 +245,14 @@
     "proficiencylimit": 2,
     "useaddproficiency": 1,
     "cookaddproficiency": 1,
-    "_ex": 1,
+    "isnondynamicprice": 1,
     "greatsuccessbasepermyriad": 500,
     "greatsuccesscondimentpermyriad": 500,
     "greatsuccessrightcondimentpermyriad": 3000
   },
   {
     "cookrecipeid": 30266,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3347150184,
     "category": 1,
     "itemid": 30266,
     "IsSecret": "NORMAL",
@@ -266,14 +266,14 @@
     "proficiencylimit": 2,
     "useaddproficiency": 1,
     "cookaddproficiency": 1,
-    "_ex": 1,
+    "isnondynamicprice": 1,
     "greatsuccessbasepermyriad": 500,
     "greatsuccesscondimentpermyriad": 500,
     "greatsuccessrightcondimentpermyriad": 3000
   },
   {
     "cookrecipeid": 30267,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3347150185,
     "category": 1,
     "itemid": 30267,
     "IsSecret": "NORMAL",
@@ -284,14 +284,14 @@
     "proficiencylimit": 2,
     "useaddproficiency": 1,
     "cookaddproficiency": 1,
-    "_ex": 1,
+    "isnondynamicprice": 1,
     "greatsuccessbasepermyriad": 500,
     "greatsuccesscondimentpermyriad": 500,
     "greatsuccessrightcondimentpermyriad": 3000
   },
   {
     "cookrecipeid": 120007,
-    "cookrecipename": null,
+    "textid_cookrecipename": 626963861,
     "category": 1,
     "itemid": 120007,
     "IsSecret": "NORMAL",
@@ -305,11 +305,11 @@
     "proficiencylimit": 2,
     "useaddproficiency": 1,
     "cookaddproficiency": 1,
-    "_ex": 1
+    "isnondynamicprice": 1
   },
   {
     "cookrecipeid": 120008,
-    "cookrecipename": null,
+    "textid_cookrecipename": 626963862,
     "category": 1,
     "itemid": 120008,
     "IsSecret": "NORMAL",
@@ -324,11 +324,11 @@
     "proficiencylimit": 2,
     "useaddproficiency": 1,
     "cookaddproficiency": 1,
-    "_ex": 1
+    "isnondynamicprice": 1
   },
   {
     "cookrecipeid": 120009,
-    "cookrecipename": null,
+    "textid_cookrecipename": 626963863,
     "category": 1,
     "itemid": 120009,
     "IsSecret": "NORMAL",
@@ -343,11 +343,11 @@
     "proficiencylimit": 2,
     "useaddproficiency": 1,
     "cookaddproficiency": 1,
-    "_ex": 1
+    "isnondynamicprice": 1
   },
   {
     "cookrecipeid": 120010,
-    "cookrecipename": null,
+    "textid_cookrecipename": 626963885,
     "category": 1,
     "itemid": 120010,
     "IsSecret": "NORMAL",
@@ -362,11 +362,11 @@
     "proficiencylimit": 2,
     "useaddproficiency": 1,
     "cookaddproficiency": 1,
-    "_ex": 1
+    "isnondynamicprice": 1
   },
   {
     "cookrecipeid": 120011,
-    "cookrecipename": null,
+    "textid_cookrecipename": 626963886,
     "category": 1,
     "itemid": 120011,
     "IsSecret": "NORMAL",
@@ -381,11 +381,11 @@
     "proficiencylimit": 2,
     "useaddproficiency": 1,
     "cookaddproficiency": 1,
-    "_ex": 1
+    "isnondynamicprice": 1
   },
   {
     "cookrecipeid": 120053,
-    "cookrecipename": null,
+    "textid_cookrecipename": 626964012,
     "category": 1,
     "itemid": 120053,
     "IsSecret": "NORMAL",
@@ -399,14 +399,14 @@
     "proficiencylimit": 2,
     "useaddproficiency": 1,
     "cookaddproficiency": 1,
-    "_ex": 1,
+    "isnondynamicprice": 1,
     "greatsuccessbasepermyriad": 500,
     "greatsuccesscondimentpermyriad": 500,
     "greatsuccessrightcondimentpermyriad": 3000
   },
   {
     "cookrecipeid": 120054,
-    "cookrecipename": null,
+    "textid_cookrecipename": 626964013,
     "category": 1,
     "itemid": 120054,
     "IsSecret": "NORMAL",
@@ -421,11 +421,11 @@
     "proficiencylimit": 2,
     "useaddproficiency": 1,
     "cookaddproficiency": 1,
-    "_ex": 1
+    "isnondynamicprice": 1
   },
   {
     "cookrecipeid": 120055,
-    "cookrecipename": null,
+    "textid_cookrecipename": 626964014,
     "category": 1,
     "itemid": 120055,
     "IsSecret": "NORMAL",
@@ -440,11 +440,11 @@
     "proficiencylimit": 2,
     "useaddproficiency": 1,
     "cookaddproficiency": 1,
-    "_ex": 1
+    "isnondynamicprice": 1
   },
   {
     "cookrecipeid": 120056,
-    "cookrecipename": null,
+    "textid_cookrecipename": 626964015,
     "category": 1,
     "itemid": 120056,
     "IsSecret": "NORMAL",
@@ -459,11 +459,11 @@
     "proficiencylimit": 2,
     "useaddproficiency": 1,
     "cookaddproficiency": 1,
-    "_ex": 1
+    "isnondynamicprice": 1
   },
   {
     "cookrecipeid": 120057,
-    "cookrecipename": null,
+    "textid_cookrecipename": 626964016,
     "category": 1,
     "itemid": 120057,
     "IsSecret": "NORMAL",
@@ -478,11 +478,11 @@
     "proficiencylimit": 2,
     "useaddproficiency": 1,
     "cookaddproficiency": 1,
-    "_ex": 1
+    "isnondynamicprice": 1
   },
   {
     "cookrecipeid": 120109,
-    "cookrecipename": null,
+    "textid_cookrecipename": 626964824,
     "category": 1,
     "itemid": 120109,
     "IsSecret": "NORMAL",
@@ -496,14 +496,14 @@
     "proficiencylimit": 2,
     "useaddproficiency": 1,
     "cookaddproficiency": 1,
-    "_ex": 1,
+    "isnondynamicprice": 1,
     "greatsuccessbasepermyriad": 500,
     "greatsuccesscondimentpermyriad": 500,
     "greatsuccessrightcondimentpermyriad": 3000
   },
   {
     "cookrecipeid": 120110,
-    "cookrecipename": null,
+    "textid_cookrecipename": 626964846,
     "category": 1,
     "itemid": 120110,
     "IsSecret": "NORMAL",
@@ -518,11 +518,11 @@
     "proficiencylimit": 2,
     "useaddproficiency": 1,
     "cookaddproficiency": 1,
-    "_ex": 1
+    "isnondynamicprice": 1
   },
   {
     "cookrecipeid": 120111,
-    "cookrecipename": null,
+    "textid_cookrecipename": 626964847,
     "category": 1,
     "itemid": 120111,
     "IsSecret": "NORMAL",
@@ -537,11 +537,11 @@
     "proficiencylimit": 2,
     "useaddproficiency": 1,
     "cookaddproficiency": 1,
-    "_ex": 1
+    "isnondynamicprice": 1
   },
   {
     "cookrecipeid": 120112,
-    "cookrecipename": null,
+    "textid_cookrecipename": 626964848,
     "category": 1,
     "itemid": 120112,
     "IsSecret": "NORMAL",
@@ -556,11 +556,11 @@
     "proficiencylimit": 2,
     "useaddproficiency": 1,
     "cookaddproficiency": 1,
-    "_ex": 1
+    "isnondynamicprice": 1
   },
   {
     "cookrecipeid": 120113,
-    "cookrecipename": null,
+    "textid_cookrecipename": 626964849,
     "category": 1,
     "itemid": 120113,
     "IsSecret": "NORMAL",
@@ -575,11 +575,11 @@
     "proficiencylimit": 2,
     "useaddproficiency": 1,
     "cookaddproficiency": 1,
-    "_ex": 1
+    "isnondynamicprice": 1
   },
   {
     "cookrecipeid": 120179,
-    "cookrecipename": null,
+    "textid_cookrecipename": 626965041,
     "category": 1,
     "itemid": 120179,
     "IsSecret": "NORMAL",
@@ -593,14 +593,14 @@
     "proficiencylimit": 2,
     "useaddproficiency": 1,
     "cookaddproficiency": 1,
-    "_ex": 1,
+    "isnondynamicprice": 1,
     "greatsuccessbasepermyriad": 500,
     "greatsuccesscondimentpermyriad": 500,
     "greatsuccessrightcondimentpermyriad": 3000
   },
   {
     "cookrecipeid": 120180,
-    "cookrecipename": null,
+    "textid_cookrecipename": 626965063,
     "category": 1,
     "itemid": 120180,
     "IsSecret": "NORMAL",
@@ -615,11 +615,11 @@
     "proficiencylimit": 2,
     "useaddproficiency": 1,
     "cookaddproficiency": 1,
-    "_ex": 1
+    "isnondynamicprice": 1
   },
   {
     "cookrecipeid": 120181,
-    "cookrecipename": null,
+    "textid_cookrecipename": 626965064,
     "category": 1,
     "itemid": 120181,
     "IsSecret": "NORMAL",
@@ -634,11 +634,11 @@
     "proficiencylimit": 2,
     "useaddproficiency": 1,
     "cookaddproficiency": 1,
-    "_ex": 1
+    "isnondynamicprice": 1
   },
   {
     "cookrecipeid": 120182,
-    "cookrecipename": null,
+    "textid_cookrecipename": 626965065,
     "category": 1,
     "itemid": 120182,
     "IsSecret": "NORMAL",
@@ -653,11 +653,11 @@
     "proficiencylimit": 2,
     "useaddproficiency": 1,
     "cookaddproficiency": 1,
-    "_ex": 1
+    "isnondynamicprice": 1
   },
   {
     "cookrecipeid": 120183,
-    "cookrecipename": null,
+    "textid_cookrecipename": 626965066,
     "category": 1,
     "itemid": 120183,
     "IsSecret": "NORMAL",
@@ -672,11 +672,11 @@
     "proficiencylimit": 2,
     "useaddproficiency": 1,
     "cookaddproficiency": 1,
-    "_ex": 1
+    "isnondynamicprice": 1
   },
   {
     "cookrecipeid": 120207,
-    "cookrecipename": null,
+    "textid_cookrecipename": 626965783,
     "category": 1,
     "itemid": 120207,
     "IsSecret": "NORMAL",
@@ -690,14 +690,14 @@
     "proficiencylimit": 2,
     "useaddproficiency": 1,
     "cookaddproficiency": 1,
-    "_ex": 1,
+    "isnondynamicprice": 1,
     "greatsuccessbasepermyriad": 500,
     "greatsuccesscondimentpermyriad": 500,
     "greatsuccessrightcondimentpermyriad": 3000
   },
   {
     "cookrecipeid": 120208,
-    "cookrecipename": null,
+    "textid_cookrecipename": 626965784,
     "category": 1,
     "itemid": 120208,
     "IsSecret": "NORMAL",
@@ -712,11 +712,11 @@
     "proficiencylimit": 2,
     "useaddproficiency": 1,
     "cookaddproficiency": 1,
-    "_ex": 1
+    "isnondynamicprice": 1
   },
   {
     "cookrecipeid": 120209,
-    "cookrecipename": null,
+    "textid_cookrecipename": 626965785,
     "category": 1,
     "itemid": 120209,
     "IsSecret": "NORMAL",
@@ -731,11 +731,11 @@
     "proficiencylimit": 2,
     "useaddproficiency": 1,
     "cookaddproficiency": 1,
-    "_ex": 1
+    "isnondynamicprice": 1
   },
   {
     "cookrecipeid": 120210,
-    "cookrecipename": null,
+    "textid_cookrecipename": 626965807,
     "category": 1,
     "itemid": 120210,
     "IsSecret": "NORMAL",
@@ -750,11 +750,11 @@
     "proficiencylimit": 2,
     "useaddproficiency": 1,
     "cookaddproficiency": 1,
-    "_ex": 1
+    "isnondynamicprice": 1
   },
   {
     "cookrecipeid": 120211,
-    "cookrecipename": null,
+    "textid_cookrecipename": 626965808,
     "category": 1,
     "itemid": 120211,
     "IsSecret": "NORMAL",
@@ -769,11 +769,11 @@
     "proficiencylimit": 2,
     "useaddproficiency": 1,
     "cookaddproficiency": 1,
-    "_ex": 1
+    "isnondynamicprice": 1
   },
   {
     "cookrecipeid": 121001,
-    "cookrecipename": null,
+    "textid_cookrecipename": 626993646,
     "category": 1,
     "itemid": 121001,
     "IsSecret": "NORMAL",
@@ -788,11 +788,11 @@
     "proficiencylimit": 2,
     "useaddproficiency": 1,
     "cookaddproficiency": 1,
-    "_ex": 1
+    "isnondynamicprice": 1
   },
   {
     "cookrecipeid": 121002,
-    "cookrecipename": null,
+    "textid_cookrecipename": 626993647,
     "category": 1,
     "itemid": 121002,
     "IsSecret": "NORMAL",
@@ -807,11 +807,11 @@
     "proficiencylimit": 2,
     "useaddproficiency": 1,
     "cookaddproficiency": 1,
-    "_ex": 1
+    "isnondynamicprice": 1
   },
   {
     "cookrecipeid": 121003,
-    "cookrecipename": null,
+    "textid_cookrecipename": 626993648,
     "category": 1,
     "itemid": 121003,
     "IsSecret": "NORMAL",
@@ -826,11 +826,11 @@
     "proficiencylimit": 2,
     "useaddproficiency": 1,
     "cookaddproficiency": 1,
-    "_ex": 1
+    "isnondynamicprice": 1
   },
   {
     "cookrecipeid": 121004,
-    "cookrecipename": null,
+    "textid_cookrecipename": 626993649,
     "category": 1,
     "itemid": 121004,
     "IsSecret": "NORMAL",
@@ -845,11 +845,11 @@
     "proficiencylimit": 2,
     "useaddproficiency": 1,
     "cookaddproficiency": 1,
-    "_ex": 1
+    "isnondynamicprice": 1
   },
   {
     "cookrecipeid": 121013,
-    "cookrecipename": null,
+    "textid_cookrecipename": 626993679,
     "category": 1,
     "itemid": 121013,
     "IsSecret": "NORMAL",
@@ -864,11 +864,11 @@
     "proficiencylimit": 2,
     "useaddproficiency": 1,
     "cookaddproficiency": 1,
-    "_ex": 1
+    "isnondynamicprice": 1
   },
   {
     "cookrecipeid": 121014,
-    "cookrecipename": null,
+    "textid_cookrecipename": 626993680,
     "category": 1,
     "itemid": 121014,
     "IsSecret": "NORMAL",
@@ -883,11 +883,11 @@
     "proficiencylimit": 2,
     "useaddproficiency": 1,
     "cookaddproficiency": 1,
-    "_ex": 1
+    "isnondynamicprice": 1
   },
   {
     "cookrecipeid": 121015,
-    "cookrecipename": null,
+    "textid_cookrecipename": 626993681,
     "category": 1,
     "itemid": 121015,
     "IsSecret": "NORMAL",
@@ -902,11 +902,11 @@
     "proficiencylimit": 2,
     "useaddproficiency": 1,
     "cookaddproficiency": 1,
-    "_ex": 1
+    "isnondynamicprice": 1
   },
   {
     "cookrecipeid": 121016,
-    "cookrecipename": null,
+    "textid_cookrecipename": 626993682,
     "category": 1,
     "itemid": 121016,
     "IsSecret": "NORMAL",
@@ -921,11 +921,11 @@
     "proficiencylimit": 2,
     "useaddproficiency": 1,
     "cookaddproficiency": 1,
-    "_ex": 1
+    "isnondynamicprice": 1
   },
   {
     "cookrecipeid": 121029,
-    "cookrecipename": null,
+    "textid_cookrecipename": 626993716,
     "category": 1,
     "itemid": 121029,
     "IsSecret": "NORMAL",
@@ -940,11 +940,11 @@
     "proficiencylimit": 2,
     "useaddproficiency": 1,
     "cookaddproficiency": 1,
-    "_ex": 1
+    "isnondynamicprice": 1
   },
   {
     "cookrecipeid": 121030,
-    "cookrecipename": null,
+    "textid_cookrecipename": 626993738,
     "category": 1,
     "itemid": 121030,
     "IsSecret": "NORMAL",
@@ -959,11 +959,11 @@
     "proficiencylimit": 2,
     "useaddproficiency": 1,
     "cookaddproficiency": 1,
-    "_ex": 1
+    "isnondynamicprice": 1
   },
   {
     "cookrecipeid": 121031,
-    "cookrecipename": null,
+    "textid_cookrecipename": 626993739,
     "category": 1,
     "itemid": 121031,
     "IsSecret": "NORMAL",
@@ -978,11 +978,11 @@
     "proficiencylimit": 2,
     "useaddproficiency": 1,
     "cookaddproficiency": 1,
-    "_ex": 1
+    "isnondynamicprice": 1
   },
   {
     "cookrecipeid": 121032,
-    "cookrecipename": null,
+    "textid_cookrecipename": 626993740,
     "category": 1,
     "itemid": 121032,
     "IsSecret": "NORMAL",
@@ -997,11 +997,11 @@
     "proficiencylimit": 2,
     "useaddproficiency": 1,
     "cookaddproficiency": 1,
-    "_ex": 1
+    "isnondynamicprice": 1
   },
   {
     "cookrecipeid": 121049,
-    "cookrecipename": null,
+    "textid_cookrecipename": 626993778,
     "category": 1,
     "itemid": 121049,
     "IsSecret": "NORMAL",
@@ -1016,11 +1016,11 @@
     "proficiencylimit": 2,
     "useaddproficiency": 1,
     "cookaddproficiency": 1,
-    "_ex": 1
+    "isnondynamicprice": 1
   },
   {
     "cookrecipeid": 121050,
-    "cookrecipename": null,
+    "textid_cookrecipename": 626993800,
     "category": 1,
     "itemid": 121050,
     "IsSecret": "NORMAL",
@@ -1035,11 +1035,11 @@
     "proficiencylimit": 2,
     "useaddproficiency": 1,
     "cookaddproficiency": 1,
-    "_ex": 1
+    "isnondynamicprice": 1
   },
   {
     "cookrecipeid": 121051,
-    "cookrecipename": null,
+    "textid_cookrecipename": 626993801,
     "category": 1,
     "itemid": 121051,
     "IsSecret": "NORMAL",
@@ -1054,11 +1054,11 @@
     "proficiencylimit": 2,
     "useaddproficiency": 1,
     "cookaddproficiency": 1,
-    "_ex": 1
+    "isnondynamicprice": 1
   },
   {
     "cookrecipeid": 121052,
-    "cookrecipename": null,
+    "textid_cookrecipename": 626993802,
     "category": 1,
     "itemid": 121052,
     "IsSecret": "NORMAL",
@@ -1073,11 +1073,11 @@
     "proficiencylimit": 2,
     "useaddproficiency": 1,
     "cookaddproficiency": 1,
-    "_ex": 1
+    "isnondynamicprice": 1
   },
   {
     "cookrecipeid": 121053,
-    "cookrecipename": null,
+    "textid_cookrecipename": 626993803,
     "category": 1,
     "itemid": 121053,
     "IsSecret": "NORMAL",
@@ -1092,11 +1092,11 @@
     "proficiencylimit": 2,
     "useaddproficiency": 1,
     "cookaddproficiency": 1,
-    "_ex": 1
+    "isnondynamicprice": 1
   },
   {
     "cookrecipeid": 121054,
-    "cookrecipename": null,
+    "textid_cookrecipename": 626993804,
     "category": 1,
     "itemid": 121054,
     "IsSecret": "NORMAL",
@@ -1111,11 +1111,11 @@
     "proficiencylimit": 2,
     "useaddproficiency": 1,
     "cookaddproficiency": 1,
-    "_ex": 1
+    "isnondynamicprice": 1
   },
   {
     "cookrecipeid": 121055,
-    "cookrecipename": null,
+    "textid_cookrecipename": 626993805,
     "category": 1,
     "itemid": 121055,
     "IsSecret": "NORMAL",
@@ -1130,11 +1130,11 @@
     "proficiencylimit": 2,
     "useaddproficiency": 1,
     "cookaddproficiency": 1,
-    "_ex": 1
+    "isnondynamicprice": 1
   },
   {
     "cookrecipeid": 121056,
-    "cookrecipename": null,
+    "textid_cookrecipename": 626993806,
     "category": 1,
     "itemid": 121056,
     "IsSecret": "NORMAL",
@@ -1149,11 +1149,11 @@
     "proficiencylimit": 2,
     "useaddproficiency": 1,
     "cookaddproficiency": 1,
-    "_ex": 1
+    "isnondynamicprice": 1
   },
   {
     "cookrecipeid": 121061,
-    "cookrecipename": null,
+    "textid_cookrecipename": 626993832,
     "category": 1,
     "itemid": 121061,
     "IsSecret": "NORMAL",
@@ -1168,11 +1168,11 @@
     "proficiencylimit": 2,
     "useaddproficiency": 1,
     "cookaddproficiency": 1,
-    "_ex": 1
+    "isnondynamicprice": 1
   },
   {
     "cookrecipeid": 121062,
-    "cookrecipename": null,
+    "textid_cookrecipename": 626993833,
     "category": 1,
     "itemid": 121062,
     "IsSecret": "NORMAL",
@@ -1187,11 +1187,11 @@
     "proficiencylimit": 2,
     "useaddproficiency": 1,
     "cookaddproficiency": 1,
-    "_ex": 1
+    "isnondynamicprice": 1
   },
   {
     "cookrecipeid": 121063,
-    "cookrecipename": null,
+    "textid_cookrecipename": 626993834,
     "category": 1,
     "itemid": 121063,
     "IsSecret": "NORMAL",
@@ -1206,11 +1206,11 @@
     "proficiencylimit": 2,
     "useaddproficiency": 1,
     "cookaddproficiency": 1,
-    "_ex": 1
+    "isnondynamicprice": 1
   },
   {
     "cookrecipeid": 121064,
-    "cookrecipename": null,
+    "textid_cookrecipename": 626993835,
     "category": 1,
     "itemid": 121064,
     "IsSecret": "NORMAL",
@@ -1225,11 +1225,11 @@
     "proficiencylimit": 2,
     "useaddproficiency": 1,
     "cookaddproficiency": 1,
-    "_ex": 1
+    "isnondynamicprice": 1
   },
   {
     "cookrecipeid": 121065,
-    "cookrecipename": null,
+    "textid_cookrecipename": 626993836,
     "category": 1,
     "itemid": 121065,
     "IsSecret": "NORMAL",
@@ -1244,11 +1244,11 @@
     "proficiencylimit": 2,
     "useaddproficiency": 1,
     "cookaddproficiency": 1,
-    "_ex": 1
+    "isnondynamicprice": 1
   },
   {
     "cookrecipeid": 121066,
-    "cookrecipename": null,
+    "textid_cookrecipename": 626993837,
     "category": 1,
     "itemid": 121066,
     "IsSecret": "NORMAL",
@@ -1263,11 +1263,11 @@
     "proficiencylimit": 2,
     "useaddproficiency": 1,
     "cookaddproficiency": 1,
-    "_ex": 1
+    "isnondynamicprice": 1
   },
   {
     "cookrecipeid": 121067,
-    "cookrecipename": null,
+    "textid_cookrecipename": 626993838,
     "category": 1,
     "itemid": 121067,
     "IsSecret": "NORMAL",
@@ -1282,11 +1282,11 @@
     "proficiencylimit": 2,
     "useaddproficiency": 1,
     "cookaddproficiency": 1,
-    "_ex": 1
+    "isnondynamicprice": 1
   },
   {
     "cookrecipeid": 121068,
-    "cookrecipename": null,
+    "textid_cookrecipename": 626993839,
     "category": 1,
     "itemid": 121068,
     "IsSecret": "NORMAL",
@@ -1301,11 +1301,11 @@
     "proficiencylimit": 2,
     "useaddproficiency": 1,
     "cookaddproficiency": 1,
-    "_ex": 1
+    "isnondynamicprice": 1
   },
   {
     "cookrecipeid": 2040002,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3089949803,
     "category": 1,
     "itemid": 2040002,
     "defaultstar": 1,
@@ -1318,14 +1318,14 @@
     "rottime": 1209600,
     "dailyproficiencylimit": 100,
     "proficiencylimit": 2,
-    "_ex": 1,
+    "isnondynamicprice": 1,
     "greatsuccessbasepermyriad": 500,
     "greatsuccesscondimentpermyriad": 500,
     "greatsuccessrightcondimentpermyriad": 3000
   },
   {
     "cookrecipeid": 2110024,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115808455,
     "category": 1,
     "cookrecipetogether": 2111024,
     "itemid": 2010024,
@@ -1356,7 +1356,7 @@
   },
   {
     "cookrecipeid": 2110025,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115808456,
     "category": 2,
     "cookrecipetogether": 2111025,
     "itemid": 2010025,
@@ -1392,7 +1392,7 @@
   },
   {
     "cookrecipeid": 2110026,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115808457,
     "category": 1,
     "cookrecipetogether": 2111026,
     "itemid": 2010026,
@@ -1424,7 +1424,7 @@
   },
   {
     "cookrecipeid": 2110027,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115808458,
     "category": 1,
     "cookrecipetogether": 2111027,
     "itemid": 2010027,
@@ -1456,7 +1456,7 @@
   },
   {
     "cookrecipeid": 2110028,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115808459,
     "category": 1,
     "cookrecipetogether": 2111028,
     "itemid": 2010028,
@@ -1488,7 +1488,7 @@
   },
   {
     "cookrecipeid": 2110029,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115808460,
     "category": 1,
     "cookrecipetogether": 2111029,
     "itemid": 2010029,
@@ -1523,7 +1523,7 @@
   },
   {
     "cookrecipeid": 2110030,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115808482,
     "category": 1,
     "cookrecipetogether": 2111030,
     "itemid": 2010030,
@@ -1558,7 +1558,7 @@
   },
   {
     "cookrecipeid": 2110031,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115808483,
     "category": 3,
     "cookrecipetogether": 2111031,
     "itemid": 2010031,
@@ -1596,7 +1596,7 @@
   },
   {
     "cookrecipeid": 2110032,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115808484,
     "category": 1,
     "cookrecipetogether": 2111032,
     "itemid": 2010032,
@@ -1631,7 +1631,7 @@
   },
   {
     "cookrecipeid": 2110033,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115808485,
     "category": 2,
     "cookrecipetogether": 2111033,
     "itemid": 2010033,
@@ -1665,7 +1665,7 @@
   },
   {
     "cookrecipeid": 2110034,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115808486,
     "category": 1,
     "cookrecipetogether": 2111034,
     "itemid": 2010034,
@@ -1697,7 +1697,7 @@
   },
   {
     "cookrecipeid": 2110035,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115808487,
     "category": 2,
     "cookrecipetogether": 2111035,
     "itemid": 2010035,
@@ -1733,7 +1733,7 @@
   },
   {
     "cookrecipeid": 2110036,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115808488,
     "category": 1,
     "cookrecipetogether": 2111036,
     "itemid": 2010036,
@@ -1765,7 +1765,7 @@
   },
   {
     "cookrecipeid": 2110037,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115808489,
     "category": 1,
     "cookrecipetogether": 2111037,
     "itemid": 2010037,
@@ -1797,7 +1797,7 @@
   },
   {
     "cookrecipeid": 2110038,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115808490,
     "category": 3,
     "cookrecipetogether": 2111038,
     "itemid": 2010038,
@@ -1835,7 +1835,7 @@
   },
   {
     "cookrecipeid": 2110039,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115808491,
     "category": 1,
     "cookrecipetogether": 2111039,
     "itemid": 2010039,
@@ -1867,7 +1867,7 @@
   },
   {
     "cookrecipeid": 2110040,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115808513,
     "category": 2,
     "cookrecipetogether": 2111040,
     "itemid": 2010040,
@@ -1903,7 +1903,7 @@
   },
   {
     "cookrecipeid": 2110041,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115808514,
     "category": 1,
     "cookrecipetogether": 2111041,
     "itemid": 2010041,
@@ -1935,7 +1935,7 @@
   },
   {
     "cookrecipeid": 2110042,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115808515,
     "category": 1,
     "cookrecipetogether": 2111042,
     "itemid": 2010042,
@@ -1967,7 +1967,7 @@
   },
   {
     "cookrecipeid": 2110043,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115808516,
     "category": 2,
     "cookrecipetogether": 2111043,
     "itemid": 2010043,
@@ -2003,7 +2003,7 @@
   },
   {
     "cookrecipeid": 2110044,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115808517,
     "category": 3,
     "cookrecipetogether": 2111044,
     "itemid": 2010044,
@@ -2043,7 +2043,7 @@
   },
   {
     "cookrecipeid": 2110045,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115808518,
     "category": 2,
     "cookrecipetogether": 2111045,
     "itemid": 2010045,
@@ -2079,7 +2079,7 @@
   },
   {
     "cookrecipeid": 2110046,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115808519,
     "category": 1,
     "cookrecipetogether": 2111046,
     "itemid": 2010046,
@@ -2111,7 +2111,7 @@
   },
   {
     "cookrecipeid": 2110047,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115808520,
     "category": 2,
     "cookrecipetogether": 2111047,
     "itemid": 2010047,
@@ -2147,7 +2147,7 @@
   },
   {
     "cookrecipeid": 2110048,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115808521,
     "category": 2,
     "cookrecipetogether": 2111048,
     "itemid": 2010048,
@@ -2183,7 +2183,7 @@
   },
   {
     "cookrecipeid": 2110049,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115808522,
     "category": 1,
     "cookrecipetogether": 2111049,
     "itemid": 2010049,
@@ -2217,7 +2217,7 @@
   },
   {
     "cookrecipeid": 2110050,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115808544,
     "category": 3,
     "cookrecipetogether": 2111050,
     "itemid": 2010050,
@@ -2253,7 +2253,7 @@
   },
   {
     "cookrecipeid": 2110051,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115808545,
     "category": 3,
     "cookrecipetogether": 2111051,
     "itemid": 2010051,
@@ -2291,7 +2291,7 @@
   },
   {
     "cookrecipeid": 2110052,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115808546,
     "category": 2,
     "cookrecipetogether": 2111052,
     "itemid": 2010052,
@@ -2327,7 +2327,7 @@
   },
   {
     "cookrecipeid": 2110053,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115808547,
     "category": 2,
     "cookrecipetogether": 2111053,
     "itemid": 2010053,
@@ -2363,7 +2363,7 @@
   },
   {
     "cookrecipeid": 2110054,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115808548,
     "category": 2,
     "cookrecipetogether": 2111054,
     "itemid": 2010054,
@@ -2399,7 +2399,7 @@
   },
   {
     "cookrecipeid": 2110055,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115808549,
     "category": 2,
     "cookrecipetogether": 2111055,
     "itemid": 2010055,
@@ -2435,7 +2435,7 @@
   },
   {
     "cookrecipeid": 2110056,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115808550,
     "category": 4,
     "cookrecipetogether": 2111056,
     "itemid": 2010056,
@@ -2471,7 +2471,7 @@
   },
   {
     "cookrecipeid": 2110057,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115808551,
     "category": 4,
     "cookrecipetogether": 2111057,
     "itemid": 2010057,
@@ -2507,7 +2507,7 @@
   },
   {
     "cookrecipeid": 2110058,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115808552,
     "category": 4,
     "cookrecipetogether": 2111058,
     "itemid": 2010058,
@@ -2543,7 +2543,7 @@
   },
   {
     "cookrecipeid": 2110059,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115808553,
     "category": 4,
     "cookrecipetogether": 2111059,
     "itemid": 2010059,
@@ -2581,7 +2581,7 @@
   },
   {
     "cookrecipeid": 2110060,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115808575,
     "category": 4,
     "cookrecipetogether": 2111060,
     "itemid": 2010060,
@@ -2618,7 +2618,7 @@
   },
   {
     "cookrecipeid": 2110061,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115808576,
     "category": 2,
     "cookrecipetogether": 2111061,
     "itemid": 2010061,
@@ -2654,7 +2654,7 @@
   },
   {
     "cookrecipeid": 2110062,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115808577,
     "category": 3,
     "cookrecipetogether": 2111062,
     "itemid": 2010062,
@@ -2692,7 +2692,7 @@
   },
   {
     "cookrecipeid": 2110063,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115808578,
     "category": 3,
     "cookrecipetogether": 2111063,
     "itemid": 2010063,
@@ -2731,7 +2731,7 @@
   },
   {
     "cookrecipeid": 2110064,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115808579,
     "category": 1,
     "itemid": 2010064,
     "defaultstar": 1,
@@ -2760,7 +2760,7 @@
   },
   {
     "cookrecipeid": 2110065,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115808580,
     "category": 1,
     "itemid": 2010065,
     "defaultstar": 1,
@@ -2790,7 +2790,7 @@
   },
   {
     "cookrecipeid": 2110066,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115808581,
     "category": 1,
     "itemid": 2010066,
     "buffidlist": "1000501",
@@ -2822,7 +2822,7 @@
   },
   {
     "cookrecipeid": 2110067,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115808582,
     "category": 1,
     "itemid": 2010067,
     "buffidlist": "1000402",
@@ -2854,7 +2854,7 @@
   },
   {
     "cookrecipeid": 2110068,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115808583,
     "category": 4,
     "cookrecipetogether": 2111068,
     "itemid": 2010068,
@@ -2890,7 +2890,7 @@
   },
   {
     "cookrecipeid": 2110069,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115808584,
     "category": 4,
     "cookrecipetogether": 2111069,
     "itemid": 2010069,
@@ -2922,7 +2922,7 @@
   },
   {
     "cookrecipeid": 2110070,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115808606,
     "category": 4,
     "cookrecipetogether": 2111070,
     "itemid": 2010070,
@@ -2954,7 +2954,7 @@
   },
   {
     "cookrecipeid": 2110071,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115808607,
     "category": 4,
     "cookrecipetogether": 2111071,
     "itemid": 2010071,
@@ -2986,7 +2986,7 @@
   },
   {
     "cookrecipeid": 2110072,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115808608,
     "category": 4,
     "cookrecipetogether": 2111072,
     "itemid": 2010072,
@@ -3018,7 +3018,7 @@
   },
   {
     "cookrecipeid": 2110073,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115808609,
     "category": 4,
     "cookrecipetogether": 2111073,
     "itemid": 2010073,
@@ -3050,7 +3050,7 @@
   },
   {
     "cookrecipeid": 2110074,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115808610,
     "category": 1,
     "itemid": 2010074,
     "buffidlist": "1000301",
@@ -3084,7 +3084,7 @@
   },
   {
     "cookrecipeid": 2110075,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115808611,
     "category": 4,
     "itemid": 2010075,
     "buffidlist": "1000201",
@@ -3121,7 +3121,7 @@
   },
   {
     "cookrecipeid": 2110076,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115808612,
     "category": 1,
     "itemid": 2010076,
     "defaultstar": 1,
@@ -3152,7 +3152,7 @@
   },
   {
     "cookrecipeid": 2110077,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115808613,
     "category": 1,
     "cookrecipetogether": 2111077,
     "itemid": 2010077,
@@ -3186,7 +3186,7 @@
   },
   {
     "cookrecipeid": 2110078,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115808614,
     "category": 2,
     "cookrecipetogether": 2111078,
     "itemid": 2010078,
@@ -3222,7 +3222,7 @@
   },
   {
     "cookrecipeid": 2110079,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115808615,
     "category": 2,
     "itemid": 2010079,
     "buffidlist": "1000201",
@@ -3257,7 +3257,7 @@
   },
   {
     "cookrecipeid": 2110080,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115808637,
     "category": 2,
     "itemid": 2010080,
     "buffidlist": "1000604",
@@ -3294,7 +3294,7 @@
   },
   {
     "cookrecipeid": 2110081,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115808638,
     "category": 3,
     "itemid": 2010081,
     "buffidlist": "1000402",
@@ -3331,7 +3331,7 @@
   },
   {
     "cookrecipeid": 2110082,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115808639,
     "category": 3,
     "itemid": 2010082,
     "buffidlist": "1000303",
@@ -3368,7 +3368,7 @@
   },
   {
     "cookrecipeid": 2110083,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115808640,
     "category": 3,
     "itemid": 2010083,
     "buffidlist": "1000003",
@@ -3405,7 +3405,7 @@
   },
   {
     "cookrecipeid": 2110084,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115808641,
     "category": 3,
     "cookrecipetogether": 2111084,
     "itemid": 2010084,
@@ -3443,7 +3443,7 @@
   },
   {
     "cookrecipeid": 2110085,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115808642,
     "category": 3,
     "itemid": 2010085,
     "buffidlist": "1000503",
@@ -3480,7 +3480,7 @@
   },
   {
     "cookrecipeid": 2110086,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115808643,
     "category": 3,
     "itemid": 2010086,
     "buffidlist": "1000203",
@@ -3517,7 +3517,7 @@
   },
   {
     "cookrecipeid": 2110087,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115808644,
     "category": 3,
     "itemid": 2010087,
     "buffidlist": "1000403",
@@ -3554,7 +3554,7 @@
   },
   {
     "cookrecipeid": 2110088,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115808645,
     "category": 3,
     "itemid": 2010088,
     "buffidlist": "1000203",
@@ -3591,7 +3591,7 @@
   },
   {
     "cookrecipeid": 2110089,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115808646,
     "category": 3,
     "itemid": 2010089,
     "buffidlist": "1000403",
@@ -3628,7 +3628,7 @@
   },
   {
     "cookrecipeid": 2110090,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115808668,
     "category": 2,
     "itemid": 2010090,
     "buffidlist": "1000301",
@@ -3663,7 +3663,7 @@
   },
   {
     "cookrecipeid": 2110091,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115808669,
     "category": 1,
     "itemid": 2010091,
     "defaultstar": 1,
@@ -3694,7 +3694,7 @@
   },
   {
     "cookrecipeid": 2110092,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115808670,
     "category": 2,
     "itemid": 2010092,
     "buffidlist": "1000201",
@@ -3729,7 +3729,7 @@
   },
   {
     "cookrecipeid": 2110093,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115808671,
     "category": 1,
     "itemid": 2010093,
     "defaultstar": 1,
@@ -3759,7 +3759,7 @@
   },
   {
     "cookrecipeid": 2110094,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115808672,
     "category": 1,
     "itemid": 2010094,
     "defaultstar": 1,
@@ -3789,7 +3789,7 @@
   },
   {
     "cookrecipeid": 2110095,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115808673,
     "category": 2,
     "itemid": 2010095,
     "buffidlist": "1000301",
@@ -3824,7 +3824,7 @@
   },
   {
     "cookrecipeid": 2110096,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115808674,
     "category": 1,
     "itemid": 2010096,
     "defaultstar": 1,
@@ -3855,7 +3855,7 @@
   },
   {
     "cookrecipeid": 2110097,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115808675,
     "category": 4,
     "cookrecipetogether": 2111097,
     "itemid": 2010097,
@@ -3891,7 +3891,7 @@
   },
   {
     "cookrecipeid": 2110098,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115808676,
     "category": 4,
     "cookrecipetogether": 2111098,
     "itemid": 2010098,
@@ -3927,7 +3927,7 @@
   },
   {
     "cookrecipeid": 2110099,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115808677,
     "category": 4,
     "cookrecipetogether": 2111099,
     "itemid": 2010099,
@@ -3963,7 +3963,7 @@
   },
   {
     "cookrecipeid": 2110100,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115809350,
     "category": 1,
     "itemid": 2010100,
     "defaultstar": 1,
@@ -3994,7 +3994,7 @@
   },
   {
     "cookrecipeid": 2110101,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115809351,
     "category": 2,
     "itemid": 2010101,
     "buffidlist": "1000604",
@@ -4031,7 +4031,7 @@
   },
   {
     "cookrecipeid": 2110102,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115809352,
     "category": 1,
     "itemid": 2010102,
     "defaultstar": 1,
@@ -4062,7 +4062,7 @@
   },
   {
     "cookrecipeid": 2110103,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115809353,
     "category": 1,
     "itemid": 2010103,
     "defaultstar": 1,
@@ -4093,7 +4093,7 @@
   },
   {
     "cookrecipeid": 2110104,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115809354,
     "category": 1,
     "itemid": 2010104,
     "buffidlist": "1000301",
@@ -4126,7 +4126,7 @@
   },
   {
     "cookrecipeid": 2110105,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115809355,
     "category": 2,
     "itemid": 2010105,
     "defaultstar": 1,
@@ -4159,7 +4159,7 @@
   },
   {
     "cookrecipeid": 2110106,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115809356,
     "category": 2,
     "itemid": 2010106,
     "buffidlist": "1000201",
@@ -4194,7 +4194,7 @@
   },
   {
     "cookrecipeid": 2110107,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115809357,
     "category": 2,
     "itemid": 2010107,
     "defaultstar": 1,
@@ -4228,7 +4228,7 @@
   },
   {
     "cookrecipeid": 2110108,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115809358,
     "category": 1,
     "itemid": 2010108,
     "defaultstar": 1,
@@ -4259,7 +4259,7 @@
   },
   {
     "cookrecipeid": 2110109,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115809359,
     "category": 2,
     "itemid": 2010109,
     "defaultstar": 1,
@@ -4292,7 +4292,7 @@
   },
   {
     "cookrecipeid": 2110110,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115809381,
     "category": 4,
     "itemid": 2010110,
     "buffidlist": "1000302",
@@ -4327,7 +4327,7 @@
   },
   {
     "cookrecipeid": 2110111,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115809382,
     "category": 2,
     "itemid": 2010111,
     "defaultstar": 1,
@@ -4360,7 +4360,7 @@
   },
   {
     "cookrecipeid": 2110112,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115809383,
     "category": 1,
     "itemid": 2010112,
     "defaultstar": 1,
@@ -4391,7 +4391,7 @@
   },
   {
     "cookrecipeid": 2110113,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115809384,
     "category": 2,
     "itemid": 2010113,
     "buffidlist": "1000201",
@@ -4426,7 +4426,7 @@
   },
   {
     "cookrecipeid": 2110114,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115809385,
     "category": 1,
     "itemid": 2010114,
     "defaultstar": 1,
@@ -4457,7 +4457,7 @@
   },
   {
     "cookrecipeid": 2110115,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115809386,
     "category": 2,
     "itemid": 2010115,
     "buffidlist": "1000604",
@@ -4494,7 +4494,7 @@
   },
   {
     "cookrecipeid": 2110116,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115809387,
     "category": 3,
     "cookrecipetogether": 2111116,
     "itemid": 2010116,
@@ -4532,7 +4532,7 @@
   },
   {
     "cookrecipeid": 2110117,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115809388,
     "category": 3,
     "itemid": 2010117,
     "buffidlist": "1000302",
@@ -4569,7 +4569,7 @@
   },
   {
     "cookrecipeid": 2110118,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115809389,
     "category": 3,
     "itemid": 2010118,
     "defaultstar": 1,
@@ -4604,7 +4604,7 @@
   },
   {
     "cookrecipeid": 2110119,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115809390,
     "category": 2,
     "itemid": 2010119,
     "defaultstar": 1,
@@ -4637,7 +4637,7 @@
   },
   {
     "cookrecipeid": 2110300,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115811272,
     "category": 1,
     "itemid": 2010300,
     "buffidlist": "1000501",
@@ -4670,7 +4670,7 @@
   },
   {
     "cookrecipeid": 2110301,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115811273,
     "category": 2,
     "itemid": 2010301,
     "buffidlist": "1000501",
@@ -4705,7 +4705,7 @@
   },
   {
     "cookrecipeid": 2110302,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115811274,
     "category": 1,
     "itemid": 2010302,
     "defaultstar": 1,
@@ -4736,7 +4736,7 @@
   },
   {
     "cookrecipeid": 2110303,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115811275,
     "category": 2,
     "itemid": 2010303,
     "buffidlist": "1000501",
@@ -4772,7 +4772,7 @@
   },
   {
     "cookrecipeid": 2110304,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115811276,
     "category": 1,
     "itemid": 2010304,
     "defaultstar": 1,
@@ -4803,7 +4803,7 @@
   },
   {
     "cookrecipeid": 2110305,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115811277,
     "category": 1,
     "itemid": 2010305,
     "defaultstar": 1,
@@ -4834,7 +4834,7 @@
   },
   {
     "cookrecipeid": 2110306,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115811278,
     "category": 3,
     "itemid": 2010306,
     "buffidlist": "1000402",
@@ -4869,7 +4869,7 @@
   },
   {
     "cookrecipeid": 2110307,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115811279,
     "category": 2,
     "itemid": 2010307,
     "buffidlist": "1000401",
@@ -4904,7 +4904,7 @@
   },
   {
     "cookrecipeid": 2110308,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115811280,
     "category": 2,
     "itemid": 2010308,
     "buffidlist": "1000302",
@@ -4939,7 +4939,7 @@
   },
   {
     "cookrecipeid": 2110309,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115811281,
     "category": 1,
     "itemid": 2010309,
     "buffidlist": "1000401",
@@ -4972,7 +4972,7 @@
   },
   {
     "cookrecipeid": 2110310,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115811303,
     "category": 2,
     "itemid": 2010310,
     "buffidlist": "1000403",
@@ -5007,7 +5007,7 @@
   },
   {
     "cookrecipeid": 2110311,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115811304,
     "category": 1,
     "itemid": 2010311,
     "defaultstar": 1,
@@ -5037,7 +5037,7 @@
   },
   {
     "cookrecipeid": 2110312,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115811305,
     "category": 2,
     "itemid": 2010312,
     "buffidlist": "1000604",
@@ -5075,7 +5075,7 @@
   },
   {
     "cookrecipeid": 2110313,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115811306,
     "category": 3,
     "itemid": 2010313,
     "buffidlist": "1000202",
@@ -5112,7 +5112,7 @@
   },
   {
     "cookrecipeid": 2110314,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115811307,
     "category": 2,
     "itemid": 2010314,
     "defaultstar": 1,
@@ -5145,7 +5145,7 @@
   },
   {
     "cookrecipeid": 2110315,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115811308,
     "category": 1,
     "itemid": 2010315,
     "defaultstar": 1,
@@ -5176,7 +5176,7 @@
   },
   {
     "cookrecipeid": 2110316,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115811309,
     "category": 2,
     "itemid": 2010316,
     "buffidlist": "1000604",
@@ -5214,7 +5214,7 @@
   },
   {
     "cookrecipeid": 2110317,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115811310,
     "category": 2,
     "itemid": 2010317,
     "buffidlist": "1000301",
@@ -5250,7 +5250,7 @@
   },
   {
     "cookrecipeid": 2110318,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115811311,
     "category": 1,
     "itemid": 2010318,
     "buffidlist": "1000001",
@@ -5284,7 +5284,7 @@
   },
   {
     "cookrecipeid": 2110319,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115811312,
     "category": 3,
     "itemid": 2010319,
     "buffidlist": "1000202",
@@ -5321,7 +5321,7 @@
   },
   {
     "cookrecipeid": 2110320,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115811334,
     "category": 3,
     "itemid": 2010320,
     "buffidlist": "1000302",
@@ -5358,7 +5358,7 @@
   },
   {
     "cookrecipeid": 2110321,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115811335,
     "category": 4,
     "itemid": 2010321,
     "buffidlist": "1000502",
@@ -5393,7 +5393,7 @@
   },
   {
     "cookrecipeid": 2110322,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115811336,
     "category": 4,
     "itemid": 2010322,
     "buffidlist": "1000605",
@@ -5430,7 +5430,7 @@
   },
   {
     "cookrecipeid": 2110323,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115811337,
     "category": 4,
     "itemid": 2010323,
     "buffidlist": "1000605",
@@ -5467,7 +5467,7 @@
   },
   {
     "cookrecipeid": 2110324,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115811338,
     "category": 1,
     "itemid": 2010324,
     "defaultstar": 1,
@@ -5498,7 +5498,7 @@
   },
   {
     "cookrecipeid": 2110325,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115811339,
     "category": 2,
     "itemid": 2010325,
     "defaultstar": 1,
@@ -5531,7 +5531,7 @@
   },
   {
     "cookrecipeid": 2110326,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115811340,
     "category": 4,
     "itemid": 2010326,
     "buffidlist": "1000201",
@@ -5566,7 +5566,7 @@
   },
   {
     "cookrecipeid": 2110327,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115811341,
     "category": 2,
     "itemid": 2010327,
     "buffidlist": "1000301",
@@ -5601,7 +5601,7 @@
   },
   {
     "cookrecipeid": 2110328,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115811342,
     "category": 3,
     "itemid": 2010328,
     "buffidlist": "1000003",
@@ -5637,7 +5637,7 @@
   },
   {
     "cookrecipeid": 2110329,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115811343,
     "category": 3,
     "itemid": 2010329,
     "buffidlist": "1000203",
@@ -5674,7 +5674,7 @@
   },
   {
     "cookrecipeid": 2110330,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115811365,
     "category": 3,
     "itemid": 2010330,
     "buffidlist": "1000203",
@@ -5711,7 +5711,7 @@
   },
   {
     "cookrecipeid": 2110331,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115811366,
     "category": 3,
     "itemid": 2010331,
     "buffidlist": "1000203",
@@ -5748,7 +5748,7 @@
   },
   {
     "cookrecipeid": 2110332,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115811367,
     "category": 3,
     "itemid": 2010332,
     "buffidlist": "1000203",
@@ -5785,7 +5785,7 @@
   },
   {
     "cookrecipeid": 2110333,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115811368,
     "category": 3,
     "itemid": 2010333,
     "buffidlist": "1000403",
@@ -5822,7 +5822,7 @@
   },
   {
     "cookrecipeid": 2110334,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115811369,
     "category": 3,
     "itemid": 2010334,
     "buffidlist": "1000003",
@@ -5858,7 +5858,7 @@
   },
   {
     "cookrecipeid": 2110335,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115811370,
     "category": 2,
     "itemid": 2010335,
     "defaultstar": 1,
@@ -5890,7 +5890,7 @@
   },
   {
     "cookrecipeid": 2110336,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115811371,
     "category": 2,
     "itemid": 2010336,
     "buffidlist": "1000301",
@@ -5924,7 +5924,7 @@
   },
   {
     "cookrecipeid": 2110337,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115811372,
     "category": 4,
     "itemid": 2010337,
     "defaultstar": 1,
@@ -5958,7 +5958,7 @@
   },
   {
     "cookrecipeid": 2110338,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115811373,
     "category": 4,
     "itemid": 2010338,
     "defaultstar": 1,
@@ -5992,7 +5992,7 @@
   },
   {
     "cookrecipeid": 2110339,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115811374,
     "category": 4,
     "itemid": 2010339,
     "defaultstar": 1,
@@ -6026,7 +6026,7 @@
   },
   {
     "cookrecipeid": 2110340,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115811396,
     "category": 4,
     "itemid": 2010340,
     "defaultstar": 1,
@@ -6058,7 +6058,7 @@
   },
   {
     "cookrecipeid": 2110341,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115811397,
     "category": 4,
     "itemid": 2010341,
     "defaultstar": 1,
@@ -6089,7 +6089,7 @@
   },
   {
     "cookrecipeid": 2110500,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115813194,
     "category": 2,
     "itemid": 2010500,
     "buffidlist": "1000302",
@@ -6124,7 +6124,7 @@
   },
   {
     "cookrecipeid": 2110501,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115813195,
     "category": 1,
     "itemid": 2010501,
     "buffidlist": "1000401",
@@ -6157,7 +6157,7 @@
   },
   {
     "cookrecipeid": 2110502,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115813196,
     "category": 2,
     "itemid": 2010502,
     "buffidlist": "1000402",
@@ -6192,7 +6192,7 @@
   },
   {
     "cookrecipeid": 2110503,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115813197,
     "category": 1,
     "itemid": 2010503,
     "buffidlist": "1000201",
@@ -6225,7 +6225,7 @@
   },
   {
     "cookrecipeid": 2110504,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115813198,
     "category": 1,
     "itemid": 2010504,
     "buffidlist": "1000301",
@@ -6258,7 +6258,7 @@
   },
   {
     "cookrecipeid": 2110505,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115813199,
     "category": 1,
     "itemid": 2010505,
     "defaultstar": 1,
@@ -6289,7 +6289,7 @@
   },
   {
     "cookrecipeid": 2110506,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115813200,
     "category": 3,
     "itemid": 2010506,
     "buffidlist": "1000001",
@@ -6326,7 +6326,7 @@
   },
   {
     "cookrecipeid": 2110507,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115813201,
     "category": 1,
     "itemid": 2010507,
     "defaultstar": 1,
@@ -6357,7 +6357,7 @@
   },
   {
     "cookrecipeid": 2110508,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3115813202,
     "category": 3,
     "itemid": 2010508,
     "buffidlist": "1000303",
@@ -6394,7 +6394,7 @@
   },
   {
     "cookrecipeid": 2140000,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3118578952,
     "category": 1,
     "itemid": 2040000,
     "defaultstar": 1,
@@ -6407,14 +6407,14 @@
     "rottime": 259200,
     "dailyproficiencylimit": 100,
     "proficiencylimit": 2,
-    "_ex": 1,
+    "isnondynamicprice": 1,
     "greatsuccessbasepermyriad": 500,
     "greatsuccesscondimentpermyriad": 500,
     "greatsuccessrightcondimentpermyriad": 3000
   },
   {
     "cookrecipeid": 2140001,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3118578953,
     "category": 1,
     "itemid": 2040001,
     "buffidlist": "1010001",
@@ -6435,7 +6435,7 @@
   },
   {
     "cookrecipeid": 2140003,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3118578955,
     "category": 1,
     "itemid": 2040003,
     "buffidlist": "1010001",
@@ -6456,7 +6456,7 @@
   },
   {
     "cookrecipeid": 2140004,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3118578956,
     "category": 1,
     "itemid": 2040004,
     "buffidlist": "1010001",
@@ -6477,7 +6477,7 @@
   },
   {
     "cookrecipeid": 2140010,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3118578983,
     "category": 1,
     "itemid": 2040010,
     "defaultstar": 1,
@@ -6506,7 +6506,7 @@
   },
   {
     "cookrecipeid": 2140011,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3118578984,
     "category": 1,
     "itemid": 2040011,
     "buffidlist": "1000001",
@@ -6538,7 +6538,7 @@
   },
   {
     "cookrecipeid": 2140012,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3118578985,
     "category": 1,
     "itemid": 2040012,
     "buffidlist": "1000202",
@@ -6570,7 +6570,7 @@
   },
   {
     "cookrecipeid": 2140013,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3118578986,
     "category": 1,
     "itemid": 2040013,
     "defaultstar": 1,
@@ -6599,7 +6599,7 @@
   },
   {
     "cookrecipeid": 2140014,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3118578987,
     "category": 1,
     "itemid": 2040014,
     "buffidlist": "1000501",
@@ -6631,7 +6631,7 @@
   },
   {
     "cookrecipeid": 2140015,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3118578988,
     "category": 1,
     "itemid": 2040015,
     "buffidlist": "1000302",
@@ -6663,7 +6663,7 @@
   },
   {
     "cookrecipeid": 2140020,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3118579014,
     "category": 1,
     "itemid": 2040020,
     "defaultstar": 1,
@@ -6677,14 +6677,14 @@
     "rottime": 259200,
     "dailyproficiencylimit": 100,
     "proficiencylimit": 2,
-    "_ex": 1,
+    "isnondynamicprice": 1,
     "greatsuccessbasepermyriad": 500,
     "greatsuccesscondimentpermyriad": 500,
     "greatsuccessrightcondimentpermyriad": 3000
   },
   {
     "cookrecipeid": 2140021,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3118579015,
     "category": 1,
     "itemid": 2040021,
     "defaultstar": 1,
@@ -6698,14 +6698,14 @@
     "rottime": 259200,
     "dailyproficiencylimit": 100,
     "proficiencylimit": 2,
-    "_ex": 1,
+    "isnondynamicprice": 1,
     "greatsuccessbasepermyriad": 500,
     "greatsuccesscondimentpermyriad": 500,
     "greatsuccessrightcondimentpermyriad": 3000
   },
   {
     "cookrecipeid": 2140022,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3118579016,
     "category": 1,
     "itemid": 2040022,
     "defaultstar": 1,
@@ -6719,14 +6719,14 @@
     "rottime": 259200,
     "dailyproficiencylimit": 100,
     "proficiencylimit": 2,
-    "_ex": 1,
+    "isnondynamicprice": 1,
     "greatsuccessbasepermyriad": 500,
     "greatsuccesscondimentpermyriad": 500,
     "greatsuccessrightcondimentpermyriad": 3000
   },
   {
     "cookrecipeid": 2140023,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3118579017,
     "category": 1,
     "itemid": 2040023,
     "defaultstar": 1,
@@ -6740,14 +6740,14 @@
     "rottime": 259200,
     "dailyproficiencylimit": 100,
     "proficiencylimit": 2,
-    "_ex": 1,
+    "isnondynamicprice": 1,
     "greatsuccessbasepermyriad": 500,
     "greatsuccesscondimentpermyriad": 500,
     "greatsuccessrightcondimentpermyriad": 3000
   },
   {
     "cookrecipeid": 2140024,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3118579018,
     "category": 1,
     "itemid": 2040024,
     "defaultstar": 1,
@@ -6761,14 +6761,14 @@
     "rottime": 259200,
     "dailyproficiencylimit": 100,
     "proficiencylimit": 2,
-    "_ex": 1,
+    "isnondynamicprice": 1,
     "greatsuccessbasepermyriad": 500,
     "greatsuccesscondimentpermyriad": 500,
     "greatsuccessrightcondimentpermyriad": 3000
   },
   {
     "cookrecipeid": 2140025,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3118579019,
     "category": 1,
     "itemid": 2040025,
     "defaultstar": 1,
@@ -6782,14 +6782,14 @@
     "rottime": 259200,
     "dailyproficiencylimit": 100,
     "proficiencylimit": 2,
-    "_ex": 1,
+    "isnondynamicprice": 1,
     "greatsuccessbasepermyriad": 500,
     "greatsuccesscondimentpermyriad": 500,
     "greatsuccessrightcondimentpermyriad": 3000
   },
   {
     "cookrecipeid": 2140026,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3118579020,
     "category": 1,
     "itemid": 2040026,
     "defaultstar": 1,
@@ -6803,14 +6803,14 @@
     "rottime": 259200,
     "dailyproficiencylimit": 100,
     "proficiencylimit": 2,
-    "_ex": 1,
+    "isnondynamicprice": 1,
     "greatsuccessbasepermyriad": 500,
     "greatsuccesscondimentpermyriad": 500,
     "greatsuccessrightcondimentpermyriad": 3000
   },
   {
     "cookrecipeid": 2140027,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3118579021,
     "category": 1,
     "itemid": 2040027,
     "defaultstar": 1,
@@ -6824,14 +6824,14 @@
     "rottime": 259200,
     "dailyproficiencylimit": 100,
     "proficiencylimit": 2,
-    "_ex": 1,
+    "isnondynamicprice": 1,
     "greatsuccessbasepermyriad": 500,
     "greatsuccesscondimentpermyriad": 500,
     "greatsuccessrightcondimentpermyriad": 3000
   },
   {
     "cookrecipeid": 2140101,
-    "cookrecipename": null,
+    "textid_cookrecipename": 3118579914,
     "category": 4,
     "itemid": 2040101,
     "buffidlist": "1000001",

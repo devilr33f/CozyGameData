@@ -1,7 +1,7 @@
 [
   {
     "id": 1,
-    "marktype": 20,
+    "marktype": "SCENE_ENTITY_MARK_GADGET",
     "sceneid": 2,
     "idlist": [
       1101
@@ -9,7 +9,7 @@
   },
   {
     "id": 2,
-    "marktype": 20,
+    "marktype": "SCENE_ENTITY_MARK_GADGET",
     "sceneid": 2,
     "idlist": [
       1450
@@ -17,7 +17,7 @@
   },
   {
     "id": 3,
-    "marktype": 20,
+    "marktype": "SCENE_ENTITY_MARK_NPC",
     "sceneid": 2,
     "idlist": [
       5
@@ -25,7 +25,7 @@
   },
   {
     "id": 4,
-    "marktype": 20,
+    "marktype": "SCENE_ENTITY_MARK_GADGET",
     "sceneid": 10021,
     "idlist": [
       10213
@@ -33,7 +33,7 @@
   },
   {
     "id": 5,
-    "marktype": 20,
+    "marktype": "SCENE_ENTITY_MARK_GADGET",
     "sceneid": 2,
     "idlist": [
       26001
@@ -41,7 +41,7 @@
   },
   {
     "id": 6,
-    "marktype": 20,
+    "marktype": "SCENE_ENTITY_MARK_GADGET",
     "sceneid": 2,
     "idlist": [
       26000

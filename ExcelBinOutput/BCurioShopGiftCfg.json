@@ -1,7 +1,7 @@
 [
   {
     "id": 160006,
-    "name": 40,
+    "name": "染色剂（test）",
     "type": [
       3
     ],
@@ -14,7 +14,7 @@
   },
   {
     "id": 160007,
-    "name": 36,
+    "name": "嘭嘭杏鲍菇",
     "type": [
       1
     ],
@@ -26,7 +26,7 @@
   },
   {
     "id": 160008,
-    "name": 48,
+    "name": "眠眠童谣礼盒",
     "type": [
       3,
       7
@@ -41,7 +41,7 @@
   },
   {
     "id": 160009,
-    "name": 48,
+    "name": "眠眠牧歌礼盒",
     "type": [
       3,
       7
@@ -56,19 +56,19 @@
   },
   {
     "id": 160011,
-    "name": 60,
+    "name": "种星月卡",
     "type": [
       3,
       5
     ],
     "tag": 1,
-    "goodsid": 12,
+    "goodsid": "monthcardtier1800",
     "index": 1,
     "monthcardtag": 1
   },
   {
     "id": 160015,
-    "name": 40,
+    "name": "奇迹足迹礼盒",
     "type": [
       3
     ],
@@ -81,36 +81,36 @@
   },
   {
     "id": 170001,
-    "name": 72,
+    "name": "T0抽卡券FTC",
     "type": [
       6
     ],
     "tag": 3,
-    "goodsid": 24,
+    "goodsid": "curioseawhistletier800",
     "index": 5,
     "ftcisshow": "us",
     "showtype": 1
   },
   {
     "id": 170002,
-    "name": 68,
+    "name": "T1抽卡券FTC",
     "type": [
       6
     ],
     "tag": 3,
-    "goodsid": 24,
+    "goodsid": "seawhistletier600",
     "index": 2,
     "ftcisshow": "us",
     "showtype": 1
   },
   {
     "id": 170003,
-    "name": 72,
+    "name": "染发剂FTC",
     "type": [
       3
     ],
     "tag": 2,
-    "goodsid": 28,
+    "goodsid": "spellbubbletier1800",
     "index": 1,
     "unlockopenstateconfigid": 156,
     "ftcisshow": "us",
@@ -118,29 +118,29 @@
   },
   {
     "id": 170004,
-    "name": 72,
+    "name": "T0抽卡券FTC*10连",
     "type": [
       6
     ],
     "tag": 3,
-    "goodsid": 20,
+    "goodsid": "curioseawhistlegifttier8000",
     "index": 4,
     "ftcisshow": "us"
   },
   {
     "id": 170005,
-    "name": 68,
+    "name": "T1抽卡券FTC*10连",
     "type": [
       6
     ],
     "tag": 3,
-    "goodsid": 20,
+    "goodsid": "seawhistlegifttier6000",
     "index": 1,
     "ftcisshow": "us"
   },
   {
     "id": 170006,
-    "name": 36,
+    "name": "奇物海哨*1",
     "type": [
       6
     ],
@@ -152,7 +152,7 @@
   },
   {
     "id": 170007,
-    "name": 36,
+    "name": "小海哨*1",
     "type": [
       6
     ],
@@ -164,7 +164,7 @@
   },
   {
     "id": 170008,
-    "name": 44,
+    "name": "「奇物海哨」 x5",
     "type": [
       6
     ],
@@ -178,7 +178,7 @@
   },
   {
     "id": 170009,
-    "name": 44,
+    "name": "「奇物海哨」 x5",
     "type": [
       6
     ],
@@ -192,7 +192,7 @@
   },
   {
     "id": 200030,
-    "name": 44,
+    "name": "「奇物海哨」 x5",
     "type": [
       6
     ],
@@ -206,7 +206,7 @@
   },
   {
     "id": 200031,
-    "name": 44,
+    "name": "「奇物海哨」 x5",
     "type": [
       6
     ],

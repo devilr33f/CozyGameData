@@ -28,23 +28,23 @@
   },
   {
     "pageid": 5,
-    "pageactiontag": 4
+    "pageactiontag": "ATLState_Avatar_Reaction_Think"
   },
   {
     "pageid": 3,
-    "pageactiontag": 4
+    "pageactiontag": "ATLState_Avatar_Default_NpcStar_Sit"
   },
   {
     "pageid": 2,
-    "pageactiontag": 4
+    "pageactiontag": "ATLState_Avatar_Default_NpcStar_Read"
   },
   {
     "pageid": 1,
-    "pageactiontag": 4
+    "pageactiontag": "ATLState_Avatar_Reaction_Smile"
   },
   {
     "pageid": 10,
-    "pageactiontag": 4
+    "pageactiontag": "ATLState_Avatar_Default_NpcStar_SitRead"
   },
   {
     "npcid": 11,

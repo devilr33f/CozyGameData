@@ -1023,7 +1023,8 @@
       {
         "$type": "miHoYo.HYG.Performance.CfgPerformAction, Assembly-CSharp",
         "action": {
-          "$type": "miHoYo.HYG.Performance.NpcFirstMeetGetReward, Assembly-CSharp"
+          "$type": "miHoYo.HYG.Performance.NpcFirstMeetGetReward, Assembly-CSharp",
+          "npcFixedId": 0
         },
         "infos": {
           "$type": "System.Collections.Generic.List`1[[miHoYo.HYG.Performance.StringInOdinList, Assembly-CSharp]], mscorlib",
@@ -1492,7 +1493,7 @@
           "$type": "System.Int32[], mscorlib",
           "$values": [
             27,
-            -1
+            27
           ]
         },
         "nodeId": 68,
@@ -2244,7 +2245,7 @@
   },
   "containers": null,
   "rootIndex": 20,
-  "nodesHash": 430175951,
+  "nodesHash": -1202024706,
   "editorData": {
     "$type": "miHoYo.HYG.JsonGraph.GraphEditorData, Assembly-CSharp",
     "danglingIndexes": {

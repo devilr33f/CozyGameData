@@ -2,7 +2,7 @@
   {
     "id": 1,
     "priority": 1,
-    "activeconditionstr": 104,
+    "activeconditionstr": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 5003 } } } ] } }",
     "deactiveconditionstr": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"conditionImpossible\": { } } } ] } }",
     "changelist": [
       90001
@@ -12,7 +12,7 @@
   {
     "id": 2,
     "priority": 1,
-    "activeconditionstr": 260,
+    "activeconditionstr": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"npcSpecialActivityEnabled\": { \"npcCfgId\": 1018, \"activityId\": 3 } } }, { \"leaf\": { \"isNot\": true, \"npcWeedingBoxHasGrass\": { \"npcCfgId\": 1018 } } } ] } }",
     "deactiveconditionstr": "{ \"childList\": { \"operator\": \"LOGIC_OPERATOR_OR\", \"nodeList\": [ { \"leaf\": { \"isNot\": true, \"npcSpecialActivityEnabled\": { \"npcCfgId\": 1018, \"activityId\": 3 } } }, { \"leaf\": { \"npcWeedingBoxHasGrass\": { \"npcCfgId\": 1018 } } } ] } }",
     "changelist": [
       40003,
@@ -22,7 +22,7 @@
   {
     "id": 3,
     "priority": 1,
-    "activeconditionstr": 276,
+    "activeconditionstr": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"npcSpecialActivityEnabled\": { \"npcCfgId\": 1018, \"activityId\": 3 } } }, { \"leaf\": { \"npcWeedingBoxHasGrass\": { \"npcCfgId\": 1018 } } } ] } }",
     "deactiveconditionstr": "{ \"childList\": { \"operator\": \"LOGIC_OPERATOR_OR\", \"nodeList\": [ { \"leaf\": { \"isNot\": true, \"npcSpecialActivityEnabled\": { \"npcCfgId\": 1018, \"activityId\": 3 } } }, { \"leaf\": { \"isNot\": true, \"npcWeedingBoxHasGrass\": { \"npcCfgId\": 1018 } } } ] } }",
     "changelist": [
       40004,
@@ -32,7 +32,7 @@
   {
     "id": 4,
     "priority": 1,
-    "activeconditionstr": 104,
+    "activeconditionstr": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"isNot\": true, \"conditionImpossible\": { } } } ] } }",
     "deactiveconditionstr": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"conditionImpossible\": { } } } ] } }",
     "changelist": [
       29000

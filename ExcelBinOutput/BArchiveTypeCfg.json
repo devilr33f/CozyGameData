@@ -1,7 +1,7 @@
 [
   {
     "maintype": 1,
-    "maintag": 144,
+    "maintag": "动物",
     "textid_name": 2924722919,
     "subtype": 101,
     "textid_subname": 575393881,
@@ -17,7 +17,7 @@
   },
   {
     "maintype": 1,
-    "maintag": 136,
+    "maintag": "动物",
     "textid_name": 2924722920,
     "subtype": 102,
     "textid_subname": 575393882,
@@ -31,7 +31,7 @@
   },
   {
     "maintype": 1,
-    "maintag": 140,
+    "maintag": "动物",
     "textid_name": 2924722921,
     "subtype": 103,
     "textid_subname": 575393883,
@@ -45,7 +45,7 @@
   },
   {
     "maintype": 2,
-    "maintag": 100,
+    "maintag": "植物",
     "textid_name": 2925648362,
     "subtype": 301,
     "textid_subname": 576319324,
@@ -55,7 +55,7 @@
   },
   {
     "maintype": 2,
-    "maintag": 120,
+    "maintag": "植物",
     "textid_name": 2925648363,
     "subtype": 302,
     "textid_subname": 576319325,
@@ -73,7 +73,7 @@
   },
   {
     "maintype": 2,
-    "maintag": 96,
+    "maintag": "植物",
     "textid_name": 2925648364,
     "subtype": 303,
     "textid_subname": 576319326,
@@ -83,7 +83,7 @@
   },
   {
     "maintype": 2,
-    "maintag": 96,
+    "maintag": "植物",
     "textid_name": 2925648365,
     "subtype": 304,
     "textid_subname": 576319327,
@@ -93,7 +93,7 @@
   },
   {
     "maintype": 3,
-    "maintag": 92,
+    "maintag": "食物",
     "textid_name": 2926572844,
     "subtype": 401,
     "textid_subname": 577243806,
@@ -103,7 +103,7 @@
   },
   {
     "maintype": 4,
-    "maintag": 148,
+    "maintag": "家具",
     "textid_name": 2927494443,
     "subtype": 201,
     "textid_subname": 578165405,
@@ -114,7 +114,7 @@
   },
   {
     "maintype": 4,
-    "maintag": 88,
+    "maintag": "家具",
     "textid_name": 2927494444,
     "subtype": 202,
     "textid_subname": 578165406,
@@ -124,7 +124,7 @@
   },
   {
     "maintype": 4,
-    "maintag": 92,
+    "maintag": "家具",
     "textid_name": 2927494445,
     "subtype": 203,
     "textid_subname": 578165407,
@@ -134,7 +134,7 @@
   },
   {
     "maintype": 4,
-    "maintag": 88,
+    "maintag": "家具",
     "textid_name": 2927494446,
     "subtype": 204,
     "textid_subname": 578165408,
@@ -144,7 +144,7 @@
   },
   {
     "maintype": 4,
-    "maintag": 92,
+    "maintag": "家具",
     "textid_name": 2927494447,
     "subtype": 205,
     "textid_subname": 578165409,
@@ -154,7 +154,7 @@
   },
   {
     "maintype": 4,
-    "maintag": 88,
+    "maintag": "家具",
     "textid_name": 2927494448,
     "subtype": 206,
     "textid_subname": 578165410,
@@ -164,7 +164,7 @@
   },
   {
     "maintype": 4,
-    "maintag": 92,
+    "maintag": "家具",
     "textid_name": 2927494449,
     "subtype": 207,
     "textid_subname": 578165411,
@@ -174,7 +174,7 @@
   },
   {
     "maintype": 4,
-    "maintag": 96,
+    "maintag": "家具",
     "textid_name": 2927494450,
     "subtype": 208,
     "textid_subname": 578165412,
@@ -184,7 +184,7 @@
   },
   {
     "maintype": 5,
-    "maintag": 96,
+    "maintag": "服装",
     "textid_name": 2928420846,
     "subtype": 500,
     "textid_subname": 579091808,
@@ -194,7 +194,7 @@
   },
   {
     "maintype": 5,
-    "maintag": 152,
+    "maintag": "服装",
     "textid_name": 2928420847,
     "subtype": 501,
     "textid_subname": 579091809,
@@ -204,7 +204,7 @@
   },
   {
     "maintype": 5,
-    "maintag": 124,
+    "maintag": "服装",
     "textid_name": 2928420849,
     "subtype": 503,
     "textid_subname": 579091811,
@@ -214,7 +214,7 @@
   },
   {
     "maintype": 5,
-    "maintag": 92,
+    "maintag": "服装",
     "textid_name": 2928420850,
     "subtype": 504,
     "textid_subname": 579091812,
@@ -224,7 +224,7 @@
   },
   {
     "maintype": 5,
-    "maintag": 92,
+    "maintag": "服装",
     "textid_name": 2928420851,
     "subtype": 505,
     "textid_subname": 579091813,
@@ -234,7 +234,7 @@
   },
   {
     "maintype": 5,
-    "maintag": 92,
+    "maintag": "服装",
     "textid_name": 2928420852,
     "subtype": 506,
     "textid_subname": 579091814,
@@ -244,7 +244,7 @@
   },
   {
     "maintype": 5,
-    "maintag": 92,
+    "maintag": "服装",
     "textid_name": 2928420853,
     "subtype": 507,
     "textid_subname": 579091815,
@@ -254,7 +254,7 @@
   },
   {
     "maintype": 5,
-    "maintag": 108,
+    "maintag": "服装",
     "textid_name": 2928420854,
     "subtype": 508,
     "textid_subname": 579091816,
@@ -264,7 +264,7 @@
   },
   {
     "maintype": 5,
-    "maintag": 96,
+    "maintag": "服装",
     "textid_name": 2928420855,
     "subtype": 509,
     "textid_subname": 579091817,
@@ -274,7 +274,7 @@
   },
   {
     "maintype": 5,
-    "maintag": 96,
+    "maintag": "服装",
     "textid_name": 2928420877,
     "subtype": 510,
     "textid_subname": 579091839,
@@ -284,7 +284,7 @@
   },
   {
     "maintype": 5,
-    "maintag": 108,
+    "maintag": "服装",
     "textid_name": 2928420878,
     "subtype": 511,
     "textid_subname": 579091840,
@@ -294,7 +294,7 @@
   },
   {
     "maintype": 6,
-    "maintag": 84,
+    "maintag": "材料",
     "textid_name": 2929345329,
     "subtype": 601,
     "textid_subname": 580016291,
