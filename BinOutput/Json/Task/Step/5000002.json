@@ -50,15 +50,7 @@
     },
     "detailCase": 1
   },
-  "taskeffects": [
-    {
-      "$type": "miHoYo.HYG.HYGProtoTool.Effect_SetOverrideWeather, Assembly-CSharp",
-      "weatherModeId": 102,
-      "lastSeconds": 0,
-      "clearOverrideWeather": false,
-      "forceClear": false
-    }
-  ],
+  "taskeffects": [],
   "WorldLockData": {
     "lockDatas": []
   },

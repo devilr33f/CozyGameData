@@ -95,24 +95,24 @@
     "timelimititemlist": [
       90062
     ],
-    "timelimittype": 2,
-    "timelimitparam": "1"
+    "timelimittype": 5,
+    "timelimitparam": "86400"
   },
   {
     "timelimitid": 12,
     "timelimititemlist": [
       90063
     ],
-    "timelimittype": 2,
-    "timelimitparam": "1"
+    "timelimittype": 5,
+    "timelimitparam": "86400"
   },
   {
     "timelimitid": 13,
     "timelimititemlist": [
       90064
     ],
-    "timelimittype": 2,
-    "timelimitparam": "1"
+    "timelimittype": 5,
+    "timelimitparam": "86400"
   },
   {
     "timelimitid": 19,

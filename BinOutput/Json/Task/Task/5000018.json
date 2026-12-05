@@ -59,7 +59,7 @@
     },
     "detailCase": 1
   },
-  "name": "第一运营年生日流程",
+  "name": "生日补拍照片",
   "name_l10n": {
     "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
     "textId": "quest_chapter_5000_task_5000018_0_name",
@@ -80,7 +80,7 @@
   "startConditionBriefDesc_l10n": null,
   "startConditionDetailDesc_l10n": null,
   "id": 5000018,
-  "priority": 4,
+  "priority": 3,
   "nexttype": 0,
   "alltaskstepids": [
     5000018

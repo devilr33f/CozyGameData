@@ -140,14 +140,6 @@
     "tooltableicon": "UISprite/Load/BigPic/DIYHandbook_TopicFurn/TopicFurn_039.png"
   },
   {
-    "id": 1040,
-    "sortid": 31,
-    "textid_name": 311196129,
-    "jsondata": "Data/Json/Blueprint/Export/blueprint_040.json",
-    "icon": "UISprite/Load/BigPic/DIYHandbook_TopicFurn/TopicFurn_040.png",
-    "tooltableicon": "UISprite/Load/BigPic/DIYHandbook_TopicFurn/TopicFurn_040.png"
-  },
-  {
     "id": 1041,
     "sortid": 16,
     "textid_name": 311196130,

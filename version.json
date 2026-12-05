@@ -1,8 +1,8 @@
 {
   "build": 6985807,
   "dataBranch": "live_1.0",
-  "dataRevision": 1773198,
-  "dataSuffix": "4990f5f851",
+  "dataRevision": 1773903,
+  "dataSuffix": "5bf08aa749",
   "resBranch": "live_1.0",
   "resRevision": 1772441,
   "resSuffix": "2c85289274",
@@ -12,7 +12,7 @@
   "counts": {
     "excel": {
       "tables": 724,
-      "rows": 79801
+      "rows": 79800
     },
     "textMap": {
       "CHS": 129154,
@@ -33,7 +33,7 @@
     },
     "binOutput": {
       "files": 29413,
-      "bytes": 576248618
+      "bytes": 576248326
     }
   }
 }
