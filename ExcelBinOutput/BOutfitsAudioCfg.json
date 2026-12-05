@@ -26,7 +26,7 @@
   {
     "id": 60270,
     "switchgroupguid": 584757767,
-    "SwitchGUID": 3544916097
+    "switchguid": 3544916097
   },
   {
     "id": 60274
@@ -43,7 +43,7 @@
   {
     "id": 60312,
     "switchgroupguid": 584757767,
-    "SwitchGUID": 3544916097
+    "switchguid": 3544916097
   },
   {
     "id": 60313
@@ -60,7 +60,7 @@
   {
     "id": 60317,
     "switchgroupguid": 584757767,
-    "SwitchGUID": 3544916097
+    "switchguid": 3544916097
   },
   {
     "id": 60318
@@ -71,7 +71,7 @@
   {
     "id": 60320,
     "switchgroupguid": 584757767,
-    "SwitchGUID": 3544916097
+    "switchguid": 3544916097
   },
   {
     "id": 60321
@@ -88,7 +88,7 @@
   {
     "id": 60326,
     "switchgroupguid": 584757767,
-    "SwitchGUID": 3544916097
+    "switchguid": 3544916097
   },
   {
     "id": 60327
@@ -99,12 +99,12 @@
   {
     "id": 60329,
     "switchgroupguid": 584757767,
-    "SwitchGUID": 3124406238
+    "switchguid": 3124406238
   },
   {
     "id": 60330,
     "switchgroupguid": 584757767,
-    "SwitchGUID": 3544916097
+    "switchguid": 3544916097
   },
   {
     "id": 60331
@@ -124,7 +124,7 @@
   {
     "id": 60336,
     "switchgroupguid": 584757767,
-    "SwitchGUID": 3544916097
+    "switchguid": 3544916097
   },
   {
     "id": 60341
@@ -135,12 +135,12 @@
   {
     "id": 60343,
     "switchgroupguid": 584757767,
-    "SwitchGUID": 3544916097
+    "switchguid": 3544916097
   },
   {
     "id": 60344,
     "switchgroupguid": 584757767,
-    "SwitchGUID": 3124406238
+    "switchguid": 3124406238
   },
   {
     "id": 60345
@@ -160,7 +160,7 @@
   {
     "id": 60350,
     "switchgroupguid": 584757767,
-    "SwitchGUID": 3544916097
+    "switchguid": 3544916097
   },
   {
     "id": 60351
@@ -177,7 +177,7 @@
   {
     "id": 60355,
     "switchgroupguid": 584757767,
-    "SwitchGUID": 3544916097
+    "switchguid": 3544916097
   },
   {
     "id": 60356
@@ -191,12 +191,12 @@
   {
     "id": 60359,
     "switchgroupguid": 584757767,
-    "SwitchGUID": 3124406238
+    "switchguid": 3124406238
   },
   {
     "id": 60360,
     "switchgroupguid": 584757767,
-    "SwitchGUID": 3544916097
+    "switchguid": 3544916097
   },
   {
     "id": 60361
@@ -210,7 +210,7 @@
   {
     "id": 60364,
     "switchgroupguid": 584757767,
-    "SwitchGUID": 3544916097
+    "switchguid": 3544916097
   },
   {
     "id": 60365
@@ -233,7 +233,7 @@
   {
     "id": 60371,
     "switchgroupguid": 584757767,
-    "SwitchGUID": 3544916097
+    "switchguid": 3544916097
   },
   {
     "id": 60372
@@ -277,12 +277,12 @@
   {
     "id": 60387,
     "switchgroupguid": 584757767,
-    "SwitchGUID": 3124406238
+    "switchguid": 3124406238
   },
   {
     "id": 60388,
     "switchgroupguid": 584757767,
-    "SwitchGUID": 3544916097
+    "switchguid": 3544916097
   },
   {
     "id": 60401
@@ -290,12 +290,12 @@
   {
     "id": 60402,
     "switchgroupguid": 584757767,
-    "SwitchGUID": 3124406238
+    "switchguid": 3124406238
   },
   {
     "id": 60403,
     "switchgroupguid": 584757767,
-    "SwitchGUID": 3544916097
+    "switchguid": 3544916097
   },
   {
     "id": 60405
@@ -309,12 +309,12 @@
   {
     "id": 60408,
     "switchgroupguid": 584757767,
-    "SwitchGUID": 3124406238
+    "switchguid": 3124406238
   },
   {
     "id": 60409,
     "switchgroupguid": 584757767,
-    "SwitchGUID": 3544916097
+    "switchguid": 3544916097
   },
   {
     "id": 60410
@@ -379,127 +379,127 @@
   {
     "id": 60434,
     "switchgroupguid": 584757767,
-    "SwitchGUID": 3124406238
+    "switchguid": 3124406238
   },
   {
     "id": 60435,
     "switchgroupguid": 584757767,
-    "SwitchGUID": 3124406238
+    "switchguid": 3124406238
   },
   {
     "id": 60436,
     "switchgroupguid": 584757767,
-    "SwitchGUID": 3124406238
+    "switchguid": 3124406238
   },
   {
     "id": 60437,
     "switchgroupguid": 584757767,
-    "SwitchGUID": 3124406238
+    "switchguid": 3124406238
   },
   {
     "id": 60438,
     "switchgroupguid": 584757767,
-    "SwitchGUID": 3124406238
+    "switchguid": 3124406238
   },
   {
     "id": 60439,
     "switchgroupguid": 584757767,
-    "SwitchGUID": 3124406238
+    "switchguid": 3124406238
   },
   {
     "id": 60440,
     "switchgroupguid": 584757767,
-    "SwitchGUID": 3124406238
+    "switchguid": 3124406238
   },
   {
     "id": 60441,
     "switchgroupguid": 584757767,
-    "SwitchGUID": 3124406238
+    "switchguid": 3124406238
   },
   {
     "id": 60442,
     "switchgroupguid": 584757767,
-    "SwitchGUID": 3124406238
+    "switchguid": 3124406238
   },
   {
     "id": 60443,
     "switchgroupguid": 584757767,
-    "SwitchGUID": 3124406238
+    "switchguid": 3124406238
   },
   {
     "id": 60444,
     "switchgroupguid": 584757767,
-    "SwitchGUID": 3124406238
+    "switchguid": 3124406238
   },
   {
     "id": 60445,
     "switchgroupguid": 584757767,
-    "SwitchGUID": 3124406238
+    "switchguid": 3124406238
   },
   {
     "id": 60446,
     "switchgroupguid": 584757767,
-    "SwitchGUID": 3124406238
+    "switchguid": 3124406238
   },
   {
     "id": 60447,
     "switchgroupguid": 584757767,
-    "SwitchGUID": 3124406238
+    "switchguid": 3124406238
   },
   {
     "id": 60448,
     "switchgroupguid": 584757767,
-    "SwitchGUID": 3124406238
+    "switchguid": 3124406238
   },
   {
     "id": 60449,
     "switchgroupguid": 584757767,
-    "SwitchGUID": 3124406238
+    "switchguid": 3124406238
   },
   {
     "id": 60450,
     "switchgroupguid": 584757767,
-    "SwitchGUID": 3124406238
+    "switchguid": 3124406238
   },
   {
     "id": 60451,
     "switchgroupguid": 584757767,
-    "SwitchGUID": 3124406238
+    "switchguid": 3124406238
   },
   {
     "id": 60452,
     "switchgroupguid": 584757767,
-    "SwitchGUID": 3124406238
+    "switchguid": 3124406238
   },
   {
     "id": 60453,
     "switchgroupguid": 584757767,
-    "SwitchGUID": 3124406238
+    "switchguid": 3124406238
   },
   {
     "id": 60454,
     "switchgroupguid": 584757767,
-    "SwitchGUID": 3124406238
+    "switchguid": 3124406238
   },
   {
     "id": 60455,
     "switchgroupguid": 584757767,
-    "SwitchGUID": 3124406238
+    "switchguid": 3124406238
   },
   {
     "id": 60456,
     "switchgroupguid": 584757767,
-    "SwitchGUID": 3124406238
+    "switchguid": 3124406238
   },
   {
     "id": 60457,
     "switchgroupguid": 584757767,
-    "SwitchGUID": 3124406238
+    "switchguid": 3124406238
   },
   {
     "id": 60458,
     "switchgroupguid": 584757767,
-    "SwitchGUID": 3124406238
+    "switchguid": 3124406238
   },
   {
     "id": 60459
@@ -513,7 +513,7 @@
   {
     "id": 60462,
     "switchgroupguid": 584757767,
-    "SwitchGUID": 3544916097
+    "switchguid": 3544916097
   },
   {
     "id": 60463
@@ -527,7 +527,7 @@
   {
     "id": 60466,
     "switchgroupguid": 584757767,
-    "SwitchGUID": 3544916097
+    "switchguid": 3544916097
   },
   {
     "id": 60467
@@ -541,7 +541,7 @@
   {
     "id": 60470,
     "switchgroupguid": 584757767,
-    "SwitchGUID": 3544916097
+    "switchguid": 3544916097
   },
   {
     "id": 60471
@@ -561,12 +561,12 @@
   {
     "id": 60476,
     "switchgroupguid": 584757767,
-    "SwitchGUID": 3544916097
+    "switchguid": 3544916097
   },
   {
     "id": 60477,
     "switchgroupguid": 584757767,
-    "SwitchGUID": 3124406238
+    "switchguid": 3124406238
   },
   {
     "id": 60478
@@ -574,7 +574,7 @@
   {
     "id": 60479,
     "switchgroupguid": 584757767,
-    "SwitchGUID": 3544916097
+    "switchguid": 3544916097
   },
   {
     "id": 60480
@@ -588,7 +588,7 @@
   {
     "id": 60483,
     "switchgroupguid": 584757767,
-    "SwitchGUID": 3544916097
+    "switchguid": 3544916097
   },
   {
     "id": 60484
@@ -605,7 +605,7 @@
   {
     "id": 60488,
     "switchgroupguid": 584757767,
-    "SwitchGUID": 3544916097
+    "switchguid": 3544916097
   },
   {
     "id": 60489
@@ -613,7 +613,7 @@
   {
     "id": 60490,
     "switchgroupguid": 584757767,
-    "SwitchGUID": 3124406238
+    "switchguid": 3124406238
   },
   {
     "id": 60491
@@ -639,7 +639,7 @@
   {
     "id": 60498,
     "switchgroupguid": 584757767,
-    "SwitchGUID": 3544916097
+    "switchguid": 3544916097
   },
   {
     "id": 60499
@@ -650,7 +650,7 @@
   {
     "id": 60501,
     "switchgroupguid": 584757767,
-    "SwitchGUID": 3124406238
+    "switchguid": 3124406238
   },
   {
     "id": 60502
@@ -658,7 +658,7 @@
   {
     "id": 60503,
     "switchgroupguid": 584757767,
-    "SwitchGUID": 3544916097
+    "switchguid": 3544916097
   },
   {
     "id": 60504
@@ -687,12 +687,12 @@
   {
     "id": 60512,
     "switchgroupguid": 584757767,
-    "SwitchGUID": 3544916097
+    "switchguid": 3544916097
   },
   {
     "id": 60513,
     "switchgroupguid": 584757767,
-    "SwitchGUID": 3124406238
+    "switchguid": 3124406238
   },
   {
     "id": 60514
@@ -703,12 +703,12 @@
   {
     "id": 60516,
     "switchgroupguid": 584757767,
-    "SwitchGUID": 3124406238
+    "switchguid": 3124406238
   },
   {
     "id": 60517,
     "switchgroupguid": 584757767,
-    "SwitchGUID": 3544916097
+    "switchguid": 3544916097
   },
   {
     "id": 60518
@@ -719,12 +719,12 @@
   {
     "id": 60520,
     "switchgroupguid": 584757767,
-    "SwitchGUID": 3124406238
+    "switchguid": 3124406238
   },
   {
     "id": 60521,
     "switchgroupguid": 584757767,
-    "SwitchGUID": 3544916097
+    "switchguid": 3544916097
   },
   {
     "id": 60522
@@ -735,12 +735,12 @@
   {
     "id": 60524,
     "switchgroupguid": 584757767,
-    "SwitchGUID": 3124406238
+    "switchguid": 3124406238
   },
   {
     "id": 60525,
     "switchgroupguid": 584757767,
-    "SwitchGUID": 3544916097
+    "switchguid": 3544916097
   },
   {
     "id": 60526
@@ -787,7 +787,7 @@
   {
     "id": 60544,
     "switchgroupguid": 584757767,
-    "SwitchGUID": 3544916097
+    "switchguid": 3544916097
   },
   {
     "id": 60545
@@ -801,7 +801,7 @@
   {
     "id": 60548,
     "switchgroupguid": 584757767,
-    "SwitchGUID": 3544916097
+    "switchguid": 3544916097
   },
   {
     "id": 60549
@@ -824,22 +824,22 @@
   {
     "id": 60563,
     "switchgroupguid": 584757767,
-    "SwitchGUID": 3544916097
+    "switchguid": 3544916097
   },
   {
     "id": 60564,
     "switchgroupguid": 584757767,
-    "SwitchGUID": 3544916097
+    "switchguid": 3544916097
   },
   {
     "id": 60565,
     "switchgroupguid": 584757767,
-    "SwitchGUID": 3124406238
+    "switchguid": 3124406238
   },
   {
     "id": 60566,
     "switchgroupguid": 584757767,
-    "SwitchGUID": 3124406238
+    "switchguid": 3124406238
   },
   {
     "id": 60567
@@ -856,7 +856,7 @@
   {
     "id": 60571,
     "switchgroupguid": 584757767,
-    "SwitchGUID": 3124406238
+    "switchguid": 3124406238
   },
   {
     "id": 60572
@@ -867,7 +867,7 @@
   {
     "id": 60574,
     "switchgroupguid": 584757767,
-    "SwitchGUID": 3544916097
+    "switchguid": 3544916097
   },
   {
     "id": 60575
@@ -917,12 +917,12 @@
   {
     "id": 60590,
     "switchgroupguid": 584757767,
-    "SwitchGUID": 3124406238
+    "switchguid": 3124406238
   },
   {
     "id": 60591,
     "switchgroupguid": 584757767,
-    "SwitchGUID": 3544916097
+    "switchguid": 3544916097
   },
   {
     "id": 60592
@@ -948,12 +948,12 @@
   {
     "id": 60599,
     "switchgroupguid": 584757767,
-    "SwitchGUID": 3544916097
+    "switchguid": 3544916097
   },
   {
     "id": 60600,
     "switchgroupguid": 584757767,
-    "SwitchGUID": 3124406238
+    "switchguid": 3124406238
   },
   {
     "id": 60601
@@ -1000,7 +1000,7 @@
   {
     "id": 60615,
     "switchgroupguid": 584757767,
-    "SwitchGUID": 3544916097
+    "switchguid": 3544916097
   },
   {
     "id": 60616
@@ -1011,7 +1011,7 @@
   {
     "id": 60618,
     "switchgroupguid": 584757767,
-    "SwitchGUID": 3124406238
+    "switchguid": 3124406238
   },
   {
     "id": 60619
@@ -1190,7 +1190,7 @@
   {
     "id": 60689,
     "switchgroupguid": 584757767,
-    "SwitchGUID": 3124406238
+    "switchguid": 3124406238
   },
   {
     "id": 60690
@@ -1213,7 +1213,7 @@
   {
     "id": 60696,
     "switchgroupguid": 584757767,
-    "SwitchGUID": 3124406238
+    "switchguid": 3124406238
   },
   {
     "id": 60697
@@ -1302,7 +1302,7 @@
   {
     "id": 60731,
     "switchgroupguid": 584757767,
-    "SwitchGUID": 3124406238
+    "switchguid": 3124406238
   },
   {
     "id": 60732
@@ -1334,7 +1334,7 @@
   {
     "id": 60741,
     "switchgroupguid": 584757767,
-    "SwitchGUID": 3124406238
+    "switchguid": 3124406238
   },
   {
     "id": 60742
@@ -1435,22 +1435,22 @@
   {
     "id": 60793,
     "switchgroupguid": 584757767,
-    "SwitchGUID": 3124406238
+    "switchguid": 3124406238
   },
   {
     "id": 60794,
     "switchgroupguid": 584757767,
-    "SwitchGUID": 3124406238
+    "switchguid": 3124406238
   },
   {
     "id": 60795,
     "switchgroupguid": 584757767,
-    "SwitchGUID": 3124406238
+    "switchguid": 3124406238
   },
   {
     "id": 60796,
     "switchgroupguid": 584757767,
-    "SwitchGUID": 3124406238
+    "switchguid": 3124406238
   },
   {
     "id": 60802
@@ -1842,42 +1842,42 @@
   {
     "id": 61051,
     "switchgroupguid": 584757767,
-    "SwitchGUID": 3124406238
+    "switchguid": 3124406238
   },
   {
     "id": 61052,
     "switchgroupguid": 584757767,
-    "SwitchGUID": 3124406238
+    "switchguid": 3124406238
   },
   {
     "id": 61053,
     "switchgroupguid": 584757767,
-    "SwitchGUID": 3124406238
+    "switchguid": 3124406238
   },
   {
     "id": 61054,
     "switchgroupguid": 584757767,
-    "SwitchGUID": 3124406238
+    "switchguid": 3124406238
   },
   {
     "id": 61056,
     "switchgroupguid": 584757767,
-    "SwitchGUID": 3124406238
+    "switchguid": 3124406238
   },
   {
     "id": 61057,
     "switchgroupguid": 584757767,
-    "SwitchGUID": 3124406238
+    "switchguid": 3124406238
   },
   {
     "id": 61058,
     "switchgroupguid": 584757767,
-    "SwitchGUID": 3124406238
+    "switchguid": 3124406238
   },
   {
     "id": 61059,
     "switchgroupguid": 584757767,
-    "SwitchGUID": 3124406238
+    "switchguid": 3124406238
   },
   {
     "id": 61061
@@ -2020,22 +2020,22 @@
   {
     "id": 61116,
     "switchgroupguid": 584757767,
-    "SwitchGUID": 3124406238
+    "switchguid": 3124406238
   },
   {
     "id": 61117,
     "switchgroupguid": 584757767,
-    "SwitchGUID": 3124406238
+    "switchguid": 3124406238
   },
   {
     "id": 61118,
     "switchgroupguid": 584757767,
-    "SwitchGUID": 3124406238
+    "switchguid": 3124406238
   },
   {
     "id": 61119,
     "switchgroupguid": 584757767,
-    "SwitchGUID": 3124406238
+    "switchguid": 3124406238
   },
   {
     "id": 61121
@@ -2385,7 +2385,7 @@
   {
     "id": 61421,
     "switchgroupguid": 584757767,
-    "SwitchGUID": 3124406238
+    "switchguid": 3124406238
   },
   {
     "id": 61422
@@ -2420,7 +2420,7 @@
   {
     "id": 61434,
     "switchgroupguid": 584757767,
-    "SwitchGUID": 3124406238
+    "switchguid": 3124406238
   },
   {
     "id": 61435
@@ -2443,7 +2443,7 @@
   {
     "id": 61441,
     "switchgroupguid": 584757767,
-    "SwitchGUID": 3124406238
+    "switchguid": 3124406238
   },
   {
     "id": 61442
@@ -2466,7 +2466,7 @@
   {
     "id": 61450,
     "switchgroupguid": 584757767,
-    "SwitchGUID": 3124406238
+    "switchguid": 3124406238
   },
   {
     "id": 61451

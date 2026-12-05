@@ -1,6 +1,6 @@
 [
   {
-    "height": 4.203895e-45,
+    "id": 3,
     "textid_name": 677992795,
     "identitytype": 1,
     "iconname": "UISprite/Load/RoleItem/0003Npc_Gelian_b",
@@ -17,7 +17,7 @@
     "idleexpressiontype": 1
   },
   {
-    "height": 7.006492e-45,
+    "id": 5,
     "textid_name": 677992797,
     "identitytype": 1,
     "iconname": "UISprite/Load/RoleItem/0005Npc_Shasha_b",
@@ -34,7 +34,7 @@
     "idleexpressiontype": 1
   },
   {
-    "height": 9.809089e-45,
+    "id": 7,
     "textid_name": 677992799,
     "identitytype": 1,
     "iconname": "UISprite/Load/RoleItem/0007Npc_Mors_b",
@@ -51,7 +51,7 @@
     "idleexpressiontype": 1
   },
   {
-    "height": 1.541428e-44,
+    "id": 11,
     "textid_name": 3837907448,
     "identitytype": 2,
     "illustrationname": "UISprite/Load/NPCFavour/NPCFavour_0011",
@@ -70,7 +70,7 @@
     "idleexpressiontype": 1
   },
   {
-    "height": 1.681558e-44,
+    "id": 12,
     "textid_name": 3837907449,
     "identitytype": 2,
     "illustrationname": "UISprite/Load/NPCFavour/NPCFavour_0012",
@@ -89,7 +89,7 @@
     "galaxytype": 4
   },
   {
-    "height": 1.961818e-44,
+    "id": 14,
     "textid_name": 3837907451,
     "identitytype": 4,
     "iconname": "UISprite/Load/RoleItem/0014Npc_Naluo_b",
@@ -101,7 +101,7 @@
     "idleexpressiontype": 1
   },
   {
-    "height": 2.242078e-44,
+    "id": 16,
     "textid_name": 3837907453,
     "identitytype": 1,
     "iconname": "UISprite/Load/RoleItem/0016Npc_Queke_b",
@@ -118,21 +118,21 @@
     "idleexpressiontype": 1
   },
   {
-    "height": 7.020505e-43,
+    "id": 501,
     "textid_name": 3011017758,
     "identitytype": 3,
     "favortype": 1,
     "hideforperformance": 1
   },
   {
-    "height": 7.076557e-43,
+    "id": 505,
     "textid_name": 3011017762,
     "identitytype": 3,
     "favortype": 1,
     "hideforperformance": 1
   },
   {
-    "height": 1.408305e-42,
+    "id": 1005,
     "textid_name": 3147118140,
     "identitytype": 2,
     "illustrationname": "UISprite/Load/NPCFavour/NPCFavour_1005",
@@ -150,7 +150,7 @@
     "galaxytype": 4
   },
   {
-    "height": 1.411108e-42,
+    "id": 1007,
     "textid_name": 3147118142,
     "identitytype": 1,
     "iconname": "UISprite/Load/RoleItem/1007Npc_Mobai_b",
@@ -166,7 +166,7 @@
     "hideforperformance": 1
   },
   {
-    "height": 1.412509e-42,
+    "id": 1008,
     "textid_name": 3147118143,
     "identitytype": 2,
     "illustrationname": "UISprite/Load/NPCFavour/NPCFavour_1008",
@@ -186,7 +186,7 @@
     "idleexpressiontype": 1
   },
   {
-    "height": 1.41391e-42,
+    "id": 1009,
     "textid_name": 3147118144,
     "identitytype": 2,
     "illustrationname": "UISprite/Load/NPCFavour/NPCFavour_1009",
@@ -205,7 +205,7 @@
     "idleexpressiontype": 1
   },
   {
-    "height": 1.415311e-42,
+    "id": 1010,
     "textid_name": 3147118166,
     "identitytype": 2,
     "illustrationname": "UISprite/Load/NPCFavour/NPCFavour_1010",
@@ -225,7 +225,7 @@
     "idleexpressiontype": 1
   },
   {
-    "height": 1.416713e-42,
+    "id": 1011,
     "textid_name": 3147118167,
     "identitytype": 2,
     "illustrationname": "UISprite/Load/NPCFavour/NPCFavour_1011",
@@ -244,7 +244,7 @@
     "galaxytype": 1
   },
   {
-    "height": 1.419515e-42,
+    "id": 1013,
     "textid_name": 3147118169,
     "identitytype": 2,
     "illustrationname": "UISprite/Load/NPCFavour/NPCFavour_1013",
@@ -263,7 +263,7 @@
     "idleexpressiontype": 1
   },
   {
-    "height": 1.422318e-42,
+    "id": 1015,
     "textid_name": 3147118171,
     "identitytype": 2,
     "illustrationname": "UISprite/Load/NPCFavour/NPCFavour_1015",
@@ -283,7 +283,7 @@
     "idleexpressiontype": 1
   },
   {
-    "height": 1.425121e-42,
+    "id": 1017,
     "textid_name": 3147118173,
     "identitytype": 2,
     "illustrationname": "UISprite/Load/NPCFavour/NPCFavour_1017",
@@ -303,7 +303,7 @@
     "idleexpressiontype": 1
   },
   {
-    "height": 1.426522e-42,
+    "id": 1018,
     "textid_name": 3147118174,
     "identitytype": 2,
     "illustrationname": "UISprite/Load/NPCFavour/NPCFavour_1018",
@@ -323,7 +323,7 @@
     "idleexpressiontype": 1
   },
   {
-    "height": 1.427923e-42,
+    "id": 1019,
     "textid_name": 3147118175,
     "identitytype": 2,
     "illustrationname": "UISprite/Load/NPCFavour/NPCFavour_1019",
@@ -343,7 +343,7 @@
     "idleexpressiontype": 1
   },
   {
-    "height": 8.407931e-41,
+    "id": 60001,
     "textid_name": 3075999327,
     "identitytype": 4,
     "iconnamesmall": "UISprite/Load/RoleItem/80003Npc_Guduomansuo_s",
@@ -355,7 +355,7 @@
     "rabbittype": 1
   },
   {
-    "height": 8.408071e-41,
+    "id": 60002,
     "textid_name": 3075999328,
     "identitytype": 4,
     "iconnamesmall": "UISprite/Load/RoleItem/80003Npc_Guduomansuo_s",
@@ -367,7 +367,7 @@
     "rabbittype": 1
   },
   {
-    "height": 8.408211e-41,
+    "id": 60003,
     "textid_name": 3075999329,
     "identitytype": 4,
     "iconnamesmall": "UISprite/Load/RoleItem/80003Npc_Guduomansuo_s",
@@ -379,7 +379,7 @@
     "rabbittype": 1
   },
   {
-    "height": 8.408351e-41,
+    "id": 60004,
     "textid_name": 3075999330,
     "identitytype": 4,
     "iconnamesmall": "UISprite/Load/RoleItem/80003Npc_Guduomansuo_s",
@@ -391,7 +391,7 @@
     "rabbittype": 1
   },
   {
-    "height": 8.408491e-41,
+    "id": 60005,
     "textid_name": 3075999331,
     "identitytype": 4,
     "iconnamesmall": "UISprite/Load/RoleItem/80003Npc_Guduomansuo_s",
@@ -403,7 +403,7 @@
     "rabbittype": 1
   },
   {
-    "height": 8.408632e-41,
+    "id": 60006,
     "textid_name": 3075999332,
     "identitytype": 4,
     "iconnamesmall": "UISprite/Load/RoleItem/80003Npc_Guduomansuo_s",
@@ -414,7 +414,7 @@
     "rabbittype": 1
   },
   {
-    "height": 8.408772e-41,
+    "id": 60007,
     "textid_name": 3075999333,
     "identitytype": 4,
     "iconnamesmall": "UISprite/Load/RoleItem/80003Npc_Guduomansuo_s",
@@ -426,7 +426,7 @@
     "rabbittype": 1
   },
   {
-    "height": 8.408912e-41,
+    "id": 60008,
     "textid_name": 3075999334,
     "identitytype": 4,
     "iconnamesmall": "UISprite/Load/RoleItem/80003Npc_Guduomansuo_s",
@@ -438,7 +438,7 @@
     "rabbittype": 1
   },
   {
-    "height": 1.093027e-40,
+    "id": 78001,
     "textid_name": 3077161176,
     "identitytype": 1,
     "jsonconfigid": "npcconfig_saerwa_80001.json",
@@ -448,7 +448,7 @@
     "rabbittype": 2
   },
   {
-    "height": 1.093041e-40,
+    "id": 78002,
     "textid_name": 3077161177,
     "identitytype": 1,
     "jsonconfigid": "npcconfig_xiwei_80002.json",
@@ -458,7 +458,7 @@
     "rabbittype": 2
   },
   {
-    "height": 1.093069e-40,
+    "id": 78004,
     "textid_name": 3077161179,
     "identitytype": 1,
     "jsonconfigid": "npcconfig_guduoman_80003.json",
@@ -468,7 +468,7 @@
     "rabbittype": 2
   },
   {
-    "height": 1.093097e-40,
+    "id": 78006,
     "textid_name": 3077161181,
     "identitytype": 1,
     "jsonconfigid": "npcconfig_feile_80006.json",
@@ -478,7 +478,7 @@
     "rabbittype": 2
   },
   {
-    "height": 1.093111e-40,
+    "id": 78007,
     "textid_name": 3077161182,
     "identitytype": 1,
     "iconnamesmall": "UISprite/Load/RoleItem/78007Npc_Kate_s",
@@ -489,7 +489,7 @@
     "rabbittype": 2
   },
   {
-    "height": 1.093139e-40,
+    "id": 78009,
     "textid_name": 3077161184,
     "identitytype": 1,
     "iconnamesmall": "UISprite/Load/RoleItem/78009Npc_Kathy_s",
@@ -500,7 +500,7 @@
     "rabbittype": 2
   },
   {
-    "height": 1.093153e-40,
+    "id": 78010,
     "textid_name": 3077161206,
     "identitytype": 1,
     "jsonconfigid": "npcconfig_mailun_78010.json",
@@ -510,7 +510,7 @@
     "rabbittype": 2
   },
   {
-    "height": 1.093167e-40,
+    "id": 78011,
     "textid_name": 3077161207,
     "identitytype": 1,
     "jsonconfigid": "npcconfig_matto_78011.json",
@@ -519,7 +519,7 @@
     "rabbittype": 2
   },
   {
-    "height": 1.093181e-40,
+    "id": 78012,
     "textid_name": 3077161208,
     "identitytype": 1,
     "jsonconfigid": "npcconfig_maiwei_78012.json",
@@ -528,7 +528,7 @@
     "rabbittype": 2
   },
   {
-    "height": 1.093195e-40,
+    "id": 78013,
     "textid_name": 3077161209,
     "identitytype": 1,
     "jsonconfigid": "npcconfig_Kylie_78013.json",
@@ -537,7 +537,7 @@
     "rabbittype": 2
   },
   {
-    "height": 1.093209e-40,
+    "id": 78014,
     "textid_name": 3077161210,
     "identitytype": 1,
     "jsonconfigid": "npcconfig_baoluo_78014.json",
@@ -546,7 +546,7 @@
     "rabbittype": 1
   },
   {
-    "height": 1.107096e-40,
+    "id": 79005,
     "textid_name": 3077190971,
     "identitytype": 1,
     "jsonconfigid": "npcconfig_mile_79005.json",
@@ -556,7 +556,7 @@
     "rabbittype": 2
   },
   {
-    "height": 1.121053e-40,
+    "id": 80001,
     "textid_name": 3077846369,
     "identitytype": 4,
     "iconnamesmall": "UISprite/Load/RoleItem/80001Npc_Aleo_s",
@@ -567,7 +567,7 @@
     "rabbittype": 2
   },
   {
-    "height": 1.121067e-40,
+    "id": 80002,
     "textid_name": 3077846370,
     "identitytype": 4,
     "iconnamesmall": "UISprite/Load/RoleItem/80002Npc_Civilla_s",
@@ -578,7 +578,7 @@
     "rabbittype": 2
   },
   {
-    "height": 1.121081e-40,
+    "id": 80003,
     "textid_name": 3077846371,
     "identitytype": 4,
     "iconnamesmall": "UISprite/Load/RoleItem/80003Npc_Guduomansuo_s",
@@ -588,7 +588,7 @@
     "rabbittype": 2
   },
   {
-    "height": 1.121123e-40,
+    "id": 80006,
     "textid_name": 3077846374,
     "identitytype": 4,
     "iconnamesmall": "UISprite/Load/RoleItem/80006Npc_Fella_s",
@@ -599,7 +599,7 @@
     "rabbittype": 2
   },
   {
-    "height": 1.121151e-40,
+    "id": 80008,
     "textid_name": 3077846376,
     "identitytype": 4,
     "iconnamesmall": "UISprite/Load/RoleItem/80008NPC_Ruifu_s",
@@ -609,7 +609,7 @@
     "rabbittype": 2
   },
   {
-    "height": 1.121179e-40,
+    "id": 80010,
     "textid_name": 3077846399,
     "identitytype": 4,
     "iconnamesmall": "UISprite/Load/RoleItem/80003Npc_Guduomansuo_s",
@@ -620,7 +620,7 @@
     "rabbittype": 2
   },
   {
-    "height": 1.121193e-40,
+    "id": 80011,
     "textid_name": 3077846400,
     "identitytype": 4,
     "iconnamesmall": "UISprite/Load/RoleItem/80003Npc_Guduomansuo_s",
@@ -631,7 +631,7 @@
     "rabbittype": 2
   },
   {
-    "height": 1.121207e-40,
+    "id": 80012,
     "textid_name": 3077846401,
     "identitytype": 4,
     "iconnamesmall": "UISprite/Load/RoleItem/80002Npc_Civilla_s",

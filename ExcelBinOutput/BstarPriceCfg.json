@@ -1,7 +1,7 @@
 [
   {
     "idtype": 7,
-    "StarLevel": 1.0,
+    "level1": 1.0,
     "level2": 1.1,
     "level3": 1.3,
     "level4": 1.0,
@@ -11,7 +11,7 @@
   {
     "idtype": 7,
     "rank": 1,
-    "StarLevel": 1.0,
+    "level1": 1.0,
     "level2": 1.1,
     "level3": 1.3,
     "level4": 1.0,
@@ -21,7 +21,7 @@
   {
     "idtype": 7,
     "rank": 2,
-    "StarLevel": 1.0,
+    "level1": 1.0,
     "level2": 1.1,
     "level3": 1.3,
     "level4": 1.0,
@@ -31,7 +31,7 @@
   {
     "idtype": 7,
     "rank": 3,
-    "StarLevel": 1.0,
+    "level1": 1.0,
     "level2": 1.1,
     "level3": 1.3,
     "level4": 1.0,
@@ -40,7 +40,7 @@
   },
   {
     "idtype": 26,
-    "StarLevel": 1.0,
+    "level1": 1.0,
     "level2": 1.1,
     "level3": 1.3,
     "level4": 1.0,
@@ -50,7 +50,7 @@
   {
     "idtype": 26,
     "rank": 1,
-    "StarLevel": 1.0,
+    "level1": 1.0,
     "level2": 1.1,
     "level3": 1.3,
     "level4": 1.0,
@@ -60,7 +60,7 @@
   {
     "idtype": 26,
     "rank": 2,
-    "StarLevel": 1.0,
+    "level1": 1.0,
     "level2": 1.1,
     "level3": 1.3,
     "level4": 1.0,
@@ -70,7 +70,7 @@
   {
     "idtype": 26,
     "rank": 3,
-    "StarLevel": 1.0,
+    "level1": 1.0,
     "level2": 1.1,
     "level3": 1.3,
     "level4": 1.0,
@@ -79,7 +79,7 @@
   },
   {
     "idtype": 50,
-    "StarLevel": 1.0,
+    "level1": 1.0,
     "level2": 1.1,
     "level3": 1.3,
     "level4": 1.0,
@@ -89,7 +89,7 @@
   {
     "idtype": 50,
     "rank": 1,
-    "StarLevel": 1.0,
+    "level1": 1.0,
     "level2": 1.1,
     "level3": 1.3,
     "level4": 1.0,
@@ -99,7 +99,7 @@
   {
     "idtype": 50,
     "rank": 2,
-    "StarLevel": 1.0,
+    "level1": 1.0,
     "level2": 1.1,
     "level3": 1.3,
     "level4": 1.0,
@@ -109,7 +109,7 @@
   {
     "idtype": 50,
     "rank": 3,
-    "StarLevel": 1.0,
+    "level1": 1.0,
     "level2": 1.1,
     "level3": 1.3,
     "level4": 1.0,
@@ -119,7 +119,7 @@
   {
     "idtype": 57,
     "rank": 3,
-    "StarLevel": 1.0,
+    "level1": 1.0,
     "level2": 1.1,
     "level3": 1.3,
     "level4": 1.0,
@@ -128,7 +128,7 @@
   },
   {
     "idtype": 63,
-    "StarLevel": 1.0,
+    "level1": 1.0,
     "level2": 1.1,
     "level3": 1.3,
     "level4": 1.0,
@@ -138,7 +138,7 @@
   {
     "idtype": 63,
     "rank": 1,
-    "StarLevel": 1.0,
+    "level1": 1.0,
     "level2": 1.1,
     "level3": 1.3,
     "level4": 1.0,
@@ -148,7 +148,7 @@
   {
     "idtype": 63,
     "rank": 2,
-    "StarLevel": 1.0,
+    "level1": 1.0,
     "level2": 1.1,
     "level3": 1.3,
     "level4": 1.0,
@@ -158,7 +158,7 @@
   {
     "idtype": 63,
     "rank": 3,
-    "StarLevel": 1.0,
+    "level1": 1.0,
     "level2": 1.1,
     "level3": 1.3,
     "level4": 1.0,
@@ -167,7 +167,7 @@
   },
   {
     "idtype": 66,
-    "StarLevel": 1.0,
+    "level1": 1.0,
     "level2": 1.1,
     "level3": 1.3,
     "level4": 1.0,
@@ -177,7 +177,7 @@
   {
     "idtype": 66,
     "rank": 1,
-    "StarLevel": 1.0,
+    "level1": 1.0,
     "level2": 1.1,
     "level3": 1.3,
     "level4": 1.0,
@@ -187,7 +187,7 @@
   {
     "idtype": 66,
     "rank": 2,
-    "StarLevel": 1.0,
+    "level1": 1.0,
     "level2": 1.1,
     "level3": 1.3,
     "level4": 1.0,
@@ -197,7 +197,7 @@
   {
     "idtype": 66,
     "rank": 3,
-    "StarLevel": 1.0,
+    "level1": 1.0,
     "level2": 1.1,
     "level3": 1.3,
     "level4": 1.0,
@@ -206,7 +206,7 @@
   },
   {
     "idtype": 204,
-    "StarLevel": 1.0,
+    "level1": 1.0,
     "level2": 1.2,
     "level3": 1.5,
     "level4": 1.0,
@@ -216,7 +216,7 @@
   {
     "idtype": 204,
     "rank": 1,
-    "StarLevel": 1.2,
+    "level1": 1.2,
     "level2": 1.3,
     "level3": 1.5,
     "level4": 1.0,
@@ -226,7 +226,7 @@
   {
     "idtype": 204,
     "rank": 2,
-    "StarLevel": 1.2,
+    "level1": 1.2,
     "level2": 1.3,
     "level3": 1.5,
     "level4": 1.0,
@@ -236,7 +236,7 @@
   {
     "idtype": 204,
     "rank": 3,
-    "StarLevel": 1.2,
+    "level1": 1.2,
     "level2": 1.3,
     "level3": 1.5,
     "level4": 1.0,

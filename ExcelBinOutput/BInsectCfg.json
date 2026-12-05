@@ -1,386 +1,386 @@
 [
   {
-    "idCfg": 44052,
+    "id": 44052,
     "area": "CHabitat_Habitat_Trees"
   },
   {
-    "idCfg": 44053,
+    "id": 44053,
     "area": "CHabitat_Habitat_Meadow"
   },
   {
-    "idCfg": 44054,
+    "id": 44054,
     "area": "CHabitat_Habitat_Air"
   },
   {
-    "idCfg": 44055,
+    "id": 44055,
     "area": "CHabitat_Habitat_Bushland"
   },
   {
-    "idCfg": 44056,
+    "id": 44056,
     "area": "CHabitat_Habitat_Bushland"
   },
   {
-    "idCfg": 44057,
+    "id": 44057,
     "area": "CHabitat_Habitat_InlandRiver"
   },
   {
-    "idCfg": 44058,
+    "id": 44058,
     "area": "CHabitat_Habitat_Flowers"
   },
   {
-    "idCfg": 44059,
+    "id": 44059,
     "area": "CHabitat_Habitat_Air"
   },
   {
-    "idCfg": 44060,
+    "id": 44060,
     "area": "CHabitat_Habitat_Trees"
   },
   {
-    "idCfg": 44061,
+    "id": 44061,
     "area": "CHabitat_Habitat_Trees"
   },
   {
-    "idCfg": 44062,
+    "id": 44062,
     "area": "CHabitat_Habitat_Air"
   },
   {
-    "idCfg": 44063,
+    "id": 44063,
     "area": "CHabitat_Habitat_Trees"
   },
   {
-    "idCfg": 44064,
+    "id": 44064,
     "area": "CHabitat_Habitat_Trees"
   },
   {
-    "idCfg": 44065,
+    "id": 44065,
     "area": "CHabitat_Habitat_Air"
   },
   {
-    "idCfg": 44066,
+    "id": 44066,
     "area": "CHabitat_Habitat_Air"
   },
   {
-    "idCfg": 44067,
+    "id": 44067,
     "area": "CHabitat_Habitat_Trees"
   },
   {
-    "idCfg": 44068,
+    "id": 44068,
     "area": "CHabitat_Habitat_InlandRiver"
   },
   {
-    "idCfg": 44069,
+    "id": 44069,
     "area": "CHabitat_Habitat_Air"
   },
   {
-    "idCfg": 44070,
+    "id": 44070,
     "area": "CHabitat_Habitat_Flowers"
   },
   {
-    "idCfg": 44071,
+    "id": 44071,
     "area": "CHabitat_Habitat_Trees"
   },
   {
-    "idCfg": 44072,
+    "id": 44072,
     "area": "CHabitat_Habitat_Trees"
   },
   {
-    "idCfg": 44073,
+    "id": 44073,
     "area": "CHabitat_Habitat_Meadow"
   },
   {
-    "idCfg": 44074,
+    "id": 44074,
     "area": "CHabitat_Habitat_Air"
   },
   {
-    "idCfg": 44075,
+    "id": 44075,
     "area": "CHabitat_Habitat_Air"
   },
   {
-    "idCfg": 44076,
+    "id": 44076,
     "area": "CHabitat_Habitat_Air"
   },
   {
-    "idCfg": 44077,
+    "id": 44077,
     "area": "CHabitat_Habitat_Trees"
   },
   {
-    "idCfg": 44078,
+    "id": 44078,
     "area": "CHabitat_Habitat_Trees"
   },
   {
-    "idCfg": 44079,
+    "id": 44079,
     "area": "CHabitat_Habitat_Air"
   },
   {
-    "idCfg": 44080,
+    "id": 44080,
     "area": "CHabitat_Habitat_Air"
   },
   {
-    "idCfg": 44081,
+    "id": 44081,
     "area": "CHabitat_Habitat_Trees"
   },
   {
-    "idCfg": 44082,
+    "id": 44082,
     "area": "CHabitat_Habitat_Air"
   },
   {
-    "idCfg": 44083,
+    "id": 44083,
     "area": "CHabitat_Habitat_Crop"
   },
   {
-    "idCfg": 44084,
+    "id": 44084,
     "area": "CHabitat_Habitat_Meadow"
   },
   {
-    "idCfg": 44085,
+    "id": 44085,
     "area": "CHabitat_Habitat_Air"
   },
   {
-    "idCfg": 44086,
+    "id": 44086,
     "area": "CHabitat_Habitat_Flowers"
   },
   {
-    "idCfg": 44087,
+    "id": 44087,
     "area": "CHabitat_Habitat_Flowers"
   },
   {
-    "idCfg": 44088,
+    "id": 44088,
     "area": "CHabitat_Habitat_Trees"
   },
   {
-    "idCfg": 44089,
+    "id": 44089,
     "area": "CHabitat_Habitat_Flowers"
   },
   {
-    "idCfg": 44090,
+    "id": 44090,
     "area": "CHabitat_Habitat_Air"
   },
   {
-    "idCfg": 44091,
+    "id": 44091,
     "area": "CHabitat_Habitat_Trees"
   },
   {
-    "idCfg": 44092,
+    "id": 44092,
     "area": "CHabitat_Habitat_Air"
   },
   {
-    "idCfg": 44093,
+    "id": 44093,
     "area": "CHabitat_Habitat_Flowers"
   },
   {
-    "idCfg": 44094,
+    "id": 44094,
     "area": "CHabitat_Habitat_InlandRiver"
   },
   {
-    "idCfg": 44095,
+    "id": 44095,
     "area": "CHabitat_Habitat_InlandRiver"
   },
   {
-    "idCfg": 44096,
+    "id": 44096,
     "area": "CHabitat_Habitat_Trees"
   },
   {
-    "idCfg": 44097,
+    "id": 44097,
     "area": "CHabitat_Habitat_Trees"
   },
   {
-    "idCfg": 44098,
+    "id": 44098,
     "area": "CHabitat_Habitat_Air"
   },
   {
-    "idCfg": 44099,
+    "id": 44099,
     "area": "CHabitat_Habitat_Air"
   },
   {
-    "idCfg": 44100,
+    "id": 44100,
     "area": "CHabitat_Habitat_Air"
   },
   {
-    "idCfg": 44101,
+    "id": 44101,
     "area": "CHabitat_Habitat_Air"
   },
   {
-    "idCfg": 44102,
+    "id": 44102,
     "area": "CHabitat_Habitat_Meadow"
   },
   {
-    "idCfg": 44103,
+    "id": 44103,
     "area": "CHabitat_Habitat_Meadow"
   },
   {
-    "idCfg": 44106,
+    "id": 44106,
     "area": "CHabitat_Habitat_Meadow"
   },
   {
-    "idCfg": 44107,
+    "id": 44107,
     "area": "CHabitat_Habitat_Meadow"
   },
   {
-    "idCfg": 44108,
+    "id": 44108,
     "area": "CHabitat_Habitat_Meadow"
   },
   {
-    "idCfg": 44109,
+    "id": 44109,
     "area": "CHabitat_Habitat_Air"
   },
   {
-    "idCfg": 44110,
+    "id": 44110,
     "area": "CHabitat_Habitat_Air"
   },
   {
-    "idCfg": 44111,
+    "id": 44111,
     "area": "CHabitat_Habitat_Flowers"
   },
   {
-    "idCfg": 44112,
+    "id": 44112,
     "area": "CHabitat_Habitat_Flowers"
   },
   {
-    "idCfg": 44113,
+    "id": 44113,
     "area": "CHabitat_Habitat_Air"
   },
   {
-    "idCfg": 44114,
+    "id": 44114,
     "area": "CHabitat_Habitat_Meadow"
   },
   {
-    "idCfg": 44115,
+    "id": 44115,
     "area": "CHabitat_Habitat_Air"
   },
   {
-    "idCfg": 44116,
+    "id": 44116,
     "area": "CHabitat_Habitat_Air"
   },
   {
-    "idCfg": 44117,
+    "id": 44117,
     "area": "CHabitat_Habitat_Air"
   },
   {
-    "idCfg": 44118,
+    "id": 44118,
     "area": "CHabitat_Habitat_Meadow"
   },
   {
-    "idCfg": 44119,
+    "id": 44119,
     "area": "CHabitat_Habitat_Air"
   },
   {
-    "idCfg": 44120,
+    "id": 44120,
     "area": "CHabitat_Habitat_Meadow"
   },
   {
-    "idCfg": 44121,
+    "id": 44121,
     "area": "CHabitat_Habitat_Air"
   },
   {
-    "idCfg": 44122,
+    "id": 44122,
     "area": "CHabitat_Habitat_Ore"
   },
   {
-    "idCfg": 44123,
+    "id": 44123,
     "area": "CHabitat_Habitat_Ore"
   },
   {
-    "idCfg": 44124,
+    "id": 44124,
     "area": "CHabitat_Habitat_Bushland"
   },
   {
-    "idCfg": 44125,
+    "id": 44125,
     "area": "CHabitat_Habitat_InlandRiver"
   },
   {
-    "idCfg": 44126,
+    "id": 44126,
     "area": "CHabitat_Habitat_Flowers"
   },
   {
-    "idCfg": 44127,
+    "id": 44127,
     "area": "CHabitat_Habitat_Air"
   },
   {
-    "idCfg": 44128,
+    "id": 44128,
     "area": "CHabitat_Habitat_Ore"
   },
   {
-    "idCfg": 44129,
+    "id": 44129,
     "area": "CHabitat_Habitat_Meadow"
   },
   {
-    "idCfg": 44130,
+    "id": 44130,
     "area": "CHabitat_Habitat_Ore"
   },
   {
-    "idCfg": 44132,
+    "id": 44132,
     "area": "CHabitat_Habitat_Meadow"
   },
   {
-    "idCfg": 44133,
+    "id": 44133,
     "area": "CHabitat_Habitat_Trees"
   },
   {
-    "idCfg": 44134,
+    "id": 44134,
     "area": "CHabitat_Habitat_Flowers"
   },
   {
-    "idCfg": 44135,
+    "id": 44135,
     "area": "CHabitat_Habitat_Air"
   },
   {
-    "idCfg": 44136,
+    "id": 44136,
     "area": "CHabitat_Habitat_Air"
   },
   {
-    "idCfg": 44137,
+    "id": 44137,
     "area": "CHabitat_Habitat_Trees"
   },
   {
-    "idCfg": 44138,
+    "id": 44138,
     "area": "CHabitat_Habitat_Flowers"
   },
   {
-    "idCfg": 44139,
+    "id": 44139,
     "area": "CHabitat_Habitat_Bushland"
   },
   {
-    "idCfg": 44140,
+    "id": 44140,
     "area": "CHabitat_Habitat_Air"
   },
   {
-    "idCfg": 44155,
+    "id": 44155,
     "area": "CHabitat_Habitat_Bushland"
   },
   {
-    "idCfg": 44156,
+    "id": 44156,
     "area": "CHabitat_Habitat_Trees"
   },
   {
-    "idCfg": 44157,
+    "id": 44157,
     "area": "CHabitat_Habitat_Air"
   },
   {
-    "idCfg": 44158,
+    "id": 44158,
     "area": "CHabitat_Habitat_Ore"
   },
   {
-    "idCfg": 44159,
+    "id": 44159,
     "area": "CHabitat_Habitat_InlandRiver"
   },
   {
-    "idCfg": 44160,
+    "id": 44160,
     "area": "CHabitat_Habitat_Trees"
   },
   {
-    "idCfg": 44161,
+    "id": 44161,
     "area": "CHabitat_Habitat_Meadow"
   },
   {
-    "idCfg": 44162,
+    "id": 44162,
     "area": "CHabitat_Habitat_Air"
   },
   {
-    "idCfg": 44163,
+    "id": 44163,
     "area": "CHabitat_Habitat_Air"
   },
   {
-    "idCfg": 44164,
+    "id": 44164,
     "area": "CHabitat_Habitat_Cliff"
   }
 ]
