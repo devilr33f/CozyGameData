@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "tagstring": 20,
+    "giftidtypelist": [
+      66
+    ],
+    "giftgrantwillingness": 2
+  },
+  {
+    "id": 2,
+    "tagstring": 28,
+    "giftidtypelist": [
+      50,
+      57
+    ],
+    "giftgrantwillingness": 2,
+    "isinterrupt": 1
+  },
+  {
+    "id": 3,
+    "tagstring": 24,
+    "giftidtypelist": [
+      66
+    ],
+    "giftgrantwillingness": 2,
+    "isinterrupt": 1
+  }
+]

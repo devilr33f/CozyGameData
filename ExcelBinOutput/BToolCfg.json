@@ -1,0 +1,394 @@
+[
+  {
+    "idCfg": 20001,
+    "costpower": 1,
+    "targettagcostoverridelist": "树:5"
+  },
+  {
+    "idCfg": 20003,
+    "costpower": 2,
+    "cantouchitem": 1,
+    "targettagcostoverridelist": "鱼:2"
+  },
+  {
+    "idCfg": 20004,
+    "costpower": 2,
+    "targettagcostoverridelist": "赶海生物:2"
+  },
+  {
+    "idCfg": 20005,
+    "costpower": 2,
+    "targettagcostoverridelist": "昆虫:2"
+  },
+  {
+    "idCfg": 20006,
+    "costpower": 1
+  },
+  {
+    "idCfg": 20012,
+    "costpower": 1
+  },
+  {
+    "idCfg": 20014,
+    "costpower": 1
+  },
+  {
+    "idCfg": 20015,
+    "costpower": 1
+  },
+  {
+    "idCfg": 20022
+  },
+  {
+    "idCfg": 20080,
+    "costpower": 1
+  },
+  {
+    "idCfg": 20081,
+    "costpower": 1
+  },
+  {
+    "idCfg": 20082,
+    "costpower": 1
+  },
+  {
+    "idCfg": 30212,
+    "costpower": 1
+  },
+  {
+    "idCfg": 30213,
+    "costpower": 1
+  },
+  {
+    "idCfg": 30224,
+    "costpower": 1
+  },
+  {
+    "idCfg": 30225,
+    "costpower": 1
+  },
+  {
+    "idCfg": 30226,
+    "costpower": 1
+  },
+  {
+    "idCfg": 30227,
+    "costpower": 1
+  },
+  {
+    "idCfg": 30228,
+    "costpower": 1
+  },
+  {
+    "idCfg": 30229,
+    "costpower": 1
+  },
+  {
+    "idCfg": 30230,
+    "costpower": 1
+  },
+  {
+    "idCfg": 30231,
+    "costpower": 1
+  },
+  {
+    "idCfg": 30232,
+    "costpower": 1
+  },
+  {
+    "idCfg": 30238,
+    "costpower": 1
+  },
+  {
+    "idCfg": 30240,
+    "costpower": 1
+  },
+  {
+    "idCfg": 30241,
+    "costpower": 1
+  },
+  {
+    "idCfg": 30242,
+    "costpower": 1
+  },
+  {
+    "idCfg": 30243,
+    "costpower": 1
+  },
+  {
+    "idCfg": 30244,
+    "costpower": 1
+  },
+  {
+    "idCfg": 30245,
+    "costpower": 1
+  },
+  {
+    "idCfg": 30246,
+    "costpower": 1
+  },
+  {
+    "idCfg": 30247,
+    "costpower": 1
+  },
+  {
+    "idCfg": 30248,
+    "costpower": 1
+  },
+  {
+    "idCfg": 30249,
+    "costpower": 1
+  },
+  {
+    "idCfg": 30250,
+    "costpower": 1
+  },
+  {
+    "idCfg": 30251,
+    "costpower": 1
+  },
+  {
+    "idCfg": 30252,
+    "costpower": 1
+  },
+  {
+    "idCfg": 30253,
+    "costpower": 1
+  },
+  {
+    "idCfg": 30254,
+    "costpower": 1
+  },
+  {
+    "idCfg": 30255,
+    "costpower": 1
+  },
+  {
+    "idCfg": 30259,
+    "costpower": 1
+  },
+  {
+    "idCfg": 50354,
+    "costpower": 1
+  },
+  {
+    "idCfg": 50355,
+    "costpower": 1
+  },
+  {
+    "idCfg": 50356,
+    "costpower": 1
+  },
+  {
+    "idCfg": 50357,
+    "costpower": 1
+  },
+  {
+    "idCfg": 50358,
+    "costpower": 1
+  },
+  {
+    "idCfg": 50359,
+    "costpower": 1
+  },
+  {
+    "idCfg": 50363,
+    "costpower": 1
+  },
+  {
+    "idCfg": 50367,
+    "costpower": 1
+  },
+  {
+    "idCfg": 51003,
+    "costpower": 1
+  },
+  {
+    "idCfg": 51008,
+    "costpower": 1
+  },
+  {
+    "idCfg": 51013,
+    "costpower": 1
+  },
+  {
+    "idCfg": 51018,
+    "costpower": 1
+  },
+  {
+    "idCfg": 52002,
+    "costpower": 1
+  },
+  {
+    "idCfg": 52005,
+    "costpower": 1
+  },
+  {
+    "idCfg": 52008,
+    "costpower": 1
+  },
+  {
+    "idCfg": 52011,
+    "costpower": 1
+  },
+  {
+    "idCfg": 52014,
+    "costpower": 1
+  },
+  {
+    "idCfg": 52017,
+    "costpower": 1
+  },
+  {
+    "idCfg": 52020,
+    "costpower": 1
+  },
+  {
+    "idCfg": 52023,
+    "costpower": 1
+  },
+  {
+    "idCfg": 52026,
+    "costpower": 1
+  },
+  {
+    "idCfg": 52029,
+    "costpower": 1
+  },
+  {
+    "idCfg": 52032,
+    "costpower": 1
+  },
+  {
+    "idCfg": 52035,
+    "costpower": 1
+  },
+  {
+    "idCfg": 52038,
+    "costpower": 1
+  },
+  {
+    "idCfg": 52041,
+    "costpower": 1
+  },
+  {
+    "idCfg": 52044,
+    "costpower": 1
+  },
+  {
+    "idCfg": 52047,
+    "costpower": 1
+  },
+  {
+    "idCfg": 52050,
+    "costpower": 1
+  },
+  {
+    "idCfg": 52053,
+    "costpower": 1
+  },
+  {
+    "idCfg": 52056,
+    "costpower": 1
+  },
+  {
+    "idCfg": 52059,
+    "costpower": 1
+  },
+  {
+    "idCfg": 52062,
+    "costpower": 1
+  },
+  {
+    "idCfg": 52065,
+    "costpower": 1
+  },
+  {
+    "idCfg": 52068,
+    "costpower": 1
+  },
+  {
+    "idCfg": 52071,
+    "costpower": 1
+  },
+  {
+    "idCfg": 52074,
+    "costpower": 1
+  },
+  {
+    "idCfg": 52077,
+    "costpower": 1
+  },
+  {
+    "idCfg": 52080,
+    "costpower": 1
+  },
+  {
+    "idCfg": 90009
+  },
+  {
+    "idCfg": 90010
+  },
+  {
+    "idCfg": 90011
+  },
+  {
+    "idCfg": 90012
+  },
+  {
+    "idCfg": 120006,
+    "costpower": 1
+  },
+  {
+    "idCfg": 120025,
+    "costpower": 1
+  },
+  {
+    "idCfg": 120038,
+    "costpower": 1
+  },
+  {
+    "idCfg": 120052,
+    "costpower": 1
+  },
+  {
+    "idCfg": 120066,
+    "costpower": 1
+  },
+  {
+    "idCfg": 120080,
+    "costpower": 1
+  },
+  {
+    "idCfg": 120094,
+    "costpower": 1
+  },
+  {
+    "idCfg": 120108,
+    "costpower": 1
+  },
+  {
+    "idCfg": 120122,
+    "costpower": 1
+  },
+  {
+    "idCfg": 120136,
+    "costpower": 1
+  },
+  {
+    "idCfg": 120150,
+    "costpower": 1
+  },
+  {
+    "idCfg": 120164,
+    "costpower": 1
+  },
+  {
+    "idCfg": 120178,
+    "costpower": 1
+  },
+  {
+    "idCfg": 120206,
+    "costpower": 1
+  }
+]

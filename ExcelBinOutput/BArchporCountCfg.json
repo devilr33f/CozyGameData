@@ -1,0 +1,23 @@
+[
+  {
+    "mainnum": 1,
+    "groupid": 1,
+    "dropratelevel": "UISprite/Load/StarMap/Icon_StarMap_Archiboo_01",
+    "archpordesc": null,
+    "textid_dropratetips": 3389152166
+  },
+  {
+    "mainnum": 35,
+    "groupid": 2,
+    "dropratelevel": "UISprite/Load/StarMap/Icon_StarMap_Archiboo_02",
+    "archpordesc": null,
+    "textid_dropratetips": 1984502157
+  },
+  {
+    "mainnum": 45,
+    "groupid": 3,
+    "dropratelevel": "UISprite/Load/StarMap/Icon_StarMap_Archiboo_03",
+    "archpordesc": null,
+    "textid_dropratetips": 1984502188
+  }
+]

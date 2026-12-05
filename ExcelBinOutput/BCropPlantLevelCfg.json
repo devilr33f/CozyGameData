@@ -1,0 +1,162 @@
+[
+  {
+    "id": 1,
+    "issuelist": [
+      "101"
+    ],
+    "itemrewardlist": 148,
+    "conditiontree": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"planetTreeUpgradeToLevel\": { \"levelId\":2} } } ] } }",
+    "hexiarightslist": 24,
+    "tafarightslist": [
+      "101"
+    ]
+  },
+  {
+    "id": 2,
+    "issuelist": [
+      "201"
+    ],
+    "itemrewardlist": 196,
+    "conditiontree": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"thresh\": 20, \"curTrackerProgressExtension\": { \"trackerId\": 20001 } } } ] } }",
+    "hexiarightslist": 36,
+    "tafarightslist": [
+      "201",
+      "202"
+    ]
+  },
+  {
+    "id": 3,
+    "issuelist": [
+      "301"
+    ],
+    "itemrewardlist": 220,
+    "conditiontree": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"thresh\": 40, \"curTrackerProgressExtension\": { \"trackerId\": 20001 } } } ] } }",
+    "hexiarightslist": 48,
+    "tafarightslist": [
+      "301",
+      "302",
+      "303"
+    ]
+  },
+  {
+    "id": 4,
+    "issuelist": [
+      "401",
+      "402"
+    ],
+    "itemrewardlist": 280,
+    "conditiontree": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"thresh\": 40, \"curTrackerProgressExtension\": { \"trackerId\": 20001 } } }, { \"leaf\": { \"thresh\": 2, \"curTrackerProgressExtension\": { \"trackerId\": 20038 } } } ] } }",
+    "hexiarightslist": 36,
+    "tafarightslist": [
+      "401",
+      "402"
+    ]
+  },
+  {
+    "id": 5,
+    "issuelist": [
+      "501",
+      "502"
+    ],
+    "itemrewardlist": 304,
+    "conditiontree": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"thresh\": 40, \"curTrackerProgressExtension\": { \"trackerId\": 20001 } } }, { \"leaf\": { \"thresh\": 2, \"curTrackerProgressExtension\": { \"trackerId\": 20039 } } } ] } }",
+    "hexiarightslist": 48,
+    "tafarightslist": [
+      "501",
+      "502",
+      "503"
+    ]
+  },
+  {
+    "id": 6,
+    "issuelist": [
+      "601"
+    ],
+    "itemrewardlist": 220,
+    "conditiontree": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"thresh\": 60, \"curTrackerProgressExtension\": { \"trackerId\": 20001 } } } ] } }",
+    "hexiarightslist": 48,
+    "tafarightslist": [
+      "601",
+      "602",
+      "603"
+    ]
+  },
+  {
+    "id": 7,
+    "issuelist": [
+      "701"
+    ],
+    "itemrewardlist": 176,
+    "conditiontree": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"thresh\": 180, \"curTrackerProgressExtension\": { \"trackerId\": 20001 } } } ] } }",
+    "hexiarightslist": 24,
+    "tafarightslist": [
+      "701"
+    ]
+  },
+  {
+    "id": 8,
+    "issuelist": [
+      "801",
+      "802"
+    ],
+    "itemrewardlist": 260,
+    "conditiontree": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"thresh\": 180, \"curTrackerProgressExtension\": { \"trackerId\": 20001 } } }, { \"leaf\": { \"thresh\": 5, \"curTrackerProgressExtension\": { \"trackerId\": 20038 } } } ] } }",
+    "hexiarightslist": 24,
+    "tafarightslist": [
+      "801"
+    ]
+  },
+  {
+    "id": 9,
+    "issuelist": [
+      "901",
+      "902"
+    ],
+    "itemrewardlist": 260,
+    "conditiontree": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"thresh\": 250, \"curTrackerProgressExtension\": { \"trackerId\": 20001 } } }, { \"leaf\": { \"thresh\": 80, \"curTrackerProgressExtension\": { \"trackerId\": 20004 } } } ] } }",
+    "hexiarightslist": 24,
+    "tafarightslist": [
+      "901"
+    ]
+  },
+  {
+    "id": 10,
+    "issuelist": [
+      "1001",
+      "1002"
+    ],
+    "itemrewardlist": 260,
+    "conditiontree": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"thresh\": 300, \"curTrackerProgressExtension\": { \"trackerId\": 20001 } } }, { \"leaf\": { \"thresh\": 100, \"curTrackerProgressExtension\": { \"trackerId\": 20004 } } } ] } }",
+    "hexiarightslist": 24,
+    "tafarightslist": [
+      "1001"
+    ]
+  },
+  {
+    "id": 11,
+    "issuelist": [
+      "1101",
+      "1102"
+    ],
+    "itemrewardlist": 260,
+    "conditiontree": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"thresh\": 10, \"curTrackerProgressExtension\": { \"trackerId\": 20038 } } }, { \"leaf\": { \"thresh\": 10, \"curTrackerProgressExtension\": { \"trackerId\": 20039 } } } ] } }",
+    "hexiarightslist": 24,
+    "tafarightslist": [
+      "1101"
+    ]
+  },
+  {
+    "id": 12,
+    "issuelist": [
+      "1201",
+      "1202"
+    ],
+    "itemrewardlist": 284,
+    "conditiontree": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"thresh\": 350, \"curTrackerProgressExtension\": { \"trackerId\": 20001 } } }, { \"leaf\": { \"thresh\": 1, \"curTrackerProgressExtension\": { \"trackerId\": 20003 } } } ] } }",
+    "hexiarightslist": 36,
+    "tafarightslist": [
+      "1201",
+      "1202"
+    ]
+  }
+]
