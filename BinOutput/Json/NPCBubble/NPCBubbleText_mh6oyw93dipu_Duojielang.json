@@ -1057,7 +1057,7 @@
         {
           "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
           "textId": "NPCBubble_100120027_10012002701011_1",
-          "value": "哼！好，再接再励！",
+          "value": "哼！好，再接再厉！",
           "duration": "3",
           "chatType": 0,
           "durationMap": {

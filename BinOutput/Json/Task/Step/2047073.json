@@ -12,7 +12,7 @@
   "desc_l10n": {
     "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
     "textId": "quest_chapter_2047_task_2047073_step_0_desc",
-    "value": "缇卡决定写完她的毕业论文！/n希望她的毕业论文能有新的进展。",
+    "value": "缇卡决定写完她的毕业论文！\n希望她的毕业论文能有新的进展。",
     "duration": null,
     "durationMap": null,
     "chatType": 0

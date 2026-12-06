@@ -289,11 +289,11 @@
                 "durationMap": null,
                 "chatType": 0
               },
-              "content": "{A疑问咩欸，我看到艾莎莎尼的工具箱里，\n飞速——多了一根接地线！",
+              "content": "{A疑惑}咩欸，我看到艾莎莎尼的工具箱里，\n飞速——多了一根接地线！",
               "content_l10n": {
                 "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
                 "textId": "Performance_21000125002_3249052072_content",
-                "value": "{A疑问咩欸，我看到艾莎莎尼的工具箱里，\n飞速——多了一根接地线！",
+                "value": "{A疑惑}咩欸，我看到艾莎莎尼的工具箱里，\n飞速——多了一根接地线！",
                 "duration": null,
                 "durationMap": null,
                 "chatType": 0

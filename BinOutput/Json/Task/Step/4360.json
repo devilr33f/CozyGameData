@@ -69,7 +69,7 @@
   "lockDatas": [],
   "entitySpawnInfos": null,
   "clientEffects": [],
-  "finishconditionteackinfohash": 1591791122,
+  "finishconditionteackinfohash": 1365044013,
   "finishConditionTrackingTree": {
     "operation": true,
     "numType": 1,
@@ -113,6 +113,11 @@
             {
               "$type": "ByConfigId, Assembly-CSharp",
               "npcId": 80006,
+              "configVarContext": null
+            },
+            {
+              "$type": "ByConfigId, Assembly-CSharp",
+              "npcId": 5,
               "configVarContext": null
             }
           ],

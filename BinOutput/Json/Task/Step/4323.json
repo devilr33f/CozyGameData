@@ -99,7 +99,7 @@
             ],
             "isAssignGoalList": false,
             "isDisableInstantFeedback": false,
-            "isDisablePhotoGraphyWithNpc": false,
+            "isDisablePhotoGraphyWithNpc": true,
             "isForbiddenNpcConfigVar": null,
             "assignedGoalList": {
               "_assetGuid": null,
@@ -270,7 +270,7 @@
             ],
             "isAssignGoalList": false,
             "isDisableInstantFeedback": false,
-            "isDisablePhotoGraphyWithNpc": false,
+            "isDisablePhotoGraphyWithNpc": true,
             "isForbiddenNpcConfigVar": null,
             "assignedGoalList": {
               "_assetGuid": null,

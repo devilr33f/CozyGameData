@@ -11489,7 +11489,7 @@
         {
           "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
           "textId": "NPCBubble_70042_1_1",
-          "value": "要得！我想象，{预热寿星NPC名}好像喜欢{预热寿星NPC好感tag1}……{预热寿星NPC好感tag2}……",
+          "value": "要得！我想想，{预热寿星NPC名}好像喜欢{预热寿星NPC好感tag1}……{预热寿星NPC好感tag2}……",
           "duration": "3",
           "chatType": 0,
           "durationMap": {

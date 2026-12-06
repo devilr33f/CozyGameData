@@ -2514,11 +2514,11 @@
                 "durationMap": null,
                 "chatType": 0
               },
-              "content": "{A惊叹}原来还有}<style=Highlight>{命中Tag}</style>的<style=Highlight>{赠礼}</style>，\n我还以为只会在黑白电影里有……\n你让我大开眼界呀，多谢！",
+              "content": "{A惊叹}原来还有<style=Highlight>{命中Tag}</style>的<style=Highlight>{赠礼}</style>，\n我还以为只会在黑白电影里有……\n你让我大开眼界呀，多谢！",
               "content_l10n": {
                 "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
                 "textId": "Performance_11000112013_3788577028_content",
-                "value": "{A惊叹}原来还有}<style=Highlight>{命中Tag}</style>的<style=Highlight>{赠礼}</style>，\n我还以为只会在黑白电影里有……\n你让我大开眼界呀，多谢！",
+                "value": "{A惊叹}原来还有<style=Highlight>{命中Tag}</style>的<style=Highlight>{赠礼}</style>，\n我还以为只会在黑白电影里有……\n你让我大开眼界呀，多谢！",
                 "duration": null,
                 "durationMap": null,
                 "chatType": 0

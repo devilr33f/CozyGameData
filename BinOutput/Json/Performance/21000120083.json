@@ -280,11 +280,11 @@
                 "durationMap": null,
                 "chatType": 0
               },
-              "content": "{A笑眯眯}你更换了<style=Highlight>{指定食物}</style>呐，\n换一种头发的颜色，\n也会换一种心情。",
+              "content": "{A笑眯眯}你更换了发色呐，\n换一种头发的颜色，\n也会换一种心情。",
               "content_l10n": {
                 "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
                 "textId": "Performance_21000120083_2334620383_content",
-                "value": "{A笑眯眯}你更换了<style=Highlight>{指定食物}</style>呐，\n换一种头发的颜色，\n也会换一种心情。",
+                "value": "{A笑眯眯}你更换了发色呐，\n换一种头发的颜色，\n也会换一种心情。",
                 "duration": null,
                 "durationMap": null,
                 "chatType": 0
@@ -382,11 +382,11 @@
                 "durationMap": null,
                 "chatType": 0
               },
-              "content": "欸，你的发色，\n好像换成了<style=Highlight>{指定食物}</style>？\n看起来更蓬~松松了。",
+              "content": "欸，你的发色，\n好像换了？\n看起来更蓬~松松了。",
               "content_l10n": {
                 "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
                 "textId": "Performance_21000120083_2334620384_content",
-                "value": "欸，你的发色，\n好像换成了<style=Highlight>{指定食物}</style>？\n看起来更蓬~松松了。",
+                "value": "欸，你的发色，\n好像换了？\n看起来更蓬~松松了。",
                 "duration": null,
                 "durationMap": null,
                 "chatType": 0

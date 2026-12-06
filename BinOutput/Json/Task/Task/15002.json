@@ -78,7 +78,7 @@
   "name_l10n": {
     "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
     "textId": "quest_chapter_15_task_15002_0_name",
-    "value": "友邻关系",
+    "value": "提升友邻亲密度",
     "duration": null,
     "durationMap": null,
     "chatType": 0
@@ -87,7 +87,7 @@
   "desc_l10n": {
     "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
     "textId": "quest_chapter_15_task_15002_0_desc",
-    "value": "有两位友邻，在星球开启了新生活。\n与莫白聊一聊，在生活中，如何与友邻们增进感情。",
+    "value": "有两位友邻，在星球开启了新生活。\n与莫白聊一聊，在生活中，如何与已定居的友邻们增进感情。",
     "duration": null,
     "durationMap": null,
     "chatType": 0

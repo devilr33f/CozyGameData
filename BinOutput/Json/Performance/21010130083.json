@@ -362,11 +362,11 @@
                 "durationMap": null,
                 "chatType": 0
               },
-              "content": "{A笑哈哈}而且你现在的发色很独特，\n<style=Highlight>{指定食物}</style>，非常适合你的气质！\n等我下次做足了心理准备，也去染个试试。",
+              "content": "{A笑哈哈}而且你现在的发色很独特，\n非常适合你的气质！\n等我下次做足了心理准备，也去染个试试。",
               "content_l10n": {
                 "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
                 "textId": "Performance_21010130083_2643735021_content",
-                "value": "{A笑哈哈}而且你现在的发色很独特，\n<style=Highlight>{指定食物}</style>，非常适合你的气质！\n等我下次做足了心理准备，也去染个试试。",
+                "value": "{A笑哈哈}而且你现在的发色很独特，\n非常适合你的气质！\n等我下次做足了心理准备，也去染个试试。",
                 "duration": null,
                 "durationMap": null,
                 "chatType": 0
@@ -464,11 +464,11 @@
                 "durationMap": null,
                 "chatType": 0
               },
-              "content": "我现在也开始喜欢<style=Highlight>{指定食物}</style>了……\n也许因为，这是你今天的颜色。",
+              "content": "我现在也开始喜欢这样的颜色了……\n也许因为，这是你今天的颜色。",
               "content_l10n": {
                 "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
                 "textId": "Performance_21010130083_2643735022_content",
-                "value": "我现在也开始喜欢<style=Highlight>{指定食物}</style>了……\n也许因为，这是你今天的颜色。",
+                "value": "我现在也开始喜欢这样的颜色了……\n也许因为，这是你今天的颜色。",
                 "duration": null,
                 "durationMap": null,
                 "chatType": 0

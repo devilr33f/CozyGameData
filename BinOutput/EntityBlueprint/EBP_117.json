@@ -1076,47 +1076,6 @@
         "Guid": 117000005
       },
       {
-        "$type": "miHoYo.HYG.GameplayAbilities.EICTriggerListenTaskNode, Assembly-CSharp",
-        "TriggerEntity": {
-          "$type": "miHoYo.HYG.Scripting.InDataEntityPort, Assembly-CSharp",
-          "Guid": 117000020
-        },
-        "ConfigId": {
-          "$type": "miHoYo.HYG.Scripting.InDataPortWithField`1[[System.UInt32, mscorlib]], Assembly-CSharp",
-          "_value": 0,
-          "Guid": 117000021
-        },
-        "OnTriggerEnter": {
-          "$type": "miHoYo.HYG.Scripting.OutExecPort, Assembly-CSharp",
-          "Guid": 117000022
-        },
-        "OnTriggerEnter_1": {
-          "$type": "miHoYo.HYG.Scripting.OutDataPort`1[[miHoYo.HYG.Entities.Entity, Assembly-CSharp]], Assembly-CSharp",
-          "Guid": 117000023
-        },
-        "OnTriggerExit": {
-          "$type": "miHoYo.HYG.Scripting.OutExecPort, Assembly-CSharp",
-          "Guid": 117000024
-        },
-        "OnTriggerExit_1": {
-          "$type": "miHoYo.HYG.Scripting.OutDataPort`1[[miHoYo.HYG.Entities.Entity, Assembly-CSharp]], Assembly-CSharp",
-          "Guid": 117000025
-        },
-        "outExec": {
-          "$type": "miHoYo.HYG.Scripting.OutExecPort, Assembly-CSharp",
-          "Guid": 117000026
-        },
-        "taskHandle": {
-          "$type": "miHoYo.HYG.Scripting.OutDataPort`1[[miHoYo.HYG.GameplayTasks.GameplayTaskHandle, Assembly-CSharp]], Assembly-CSharp",
-          "Guid": 117000027
-        },
-        "inExec": {
-          "$type": "miHoYo.HYG.Scripting.InExecPort, Assembly-CSharp",
-          "Guid": 117000028
-        },
-        "Guid": 117000029
-      },
-      {
         "$type": "miHoYo.HYG.Entities.EICSnowballGetSnowballRadiusPureNode, Assembly-CSharp",
         "autoGenResult": {
           "$type": "miHoYo.HYG.Scripting.OutDataPort`1[[System.Single, mscorlib]], Assembly-CSharp",
@@ -1655,6 +1614,257 @@
           "Guid": 117100054
         },
         "Guid": 117100050
+      },
+      {
+        "$type": "miHoYo.HYG.Scripting.ShapeTriggerTaskNode, Assembly-CSharp",
+        "ShapeType": 3,
+        "inDataEntity": {
+          "$type": "miHoYo.HYG.Scripting.InDataEntityPort, Assembly-CSharp",
+          "_label": "",
+          "Guid": 1811040495
+        },
+        "inDataBindToEntity": {
+          "$type": "miHoYo.HYG.Scripting.InDataPortWithField`1[[System.Boolean, mscorlib]], Assembly-CSharp",
+          "_value": false,
+          "_label": "",
+          "Guid": 4058994300
+        },
+        "inDataFilterMask": {
+          "$type": "miHoYo.HYG.Scripting.InDataPortWithField`1[[miHoYo.HYG.PhyEntityFilter, Assembly-CSharp]], Assembly-CSharp",
+          "_value": 9729,
+          "_label": "",
+          "Guid": 3007666221
+        },
+        "inDataIgnoreSelf": {
+          "$type": "miHoYo.HYG.Scripting.InDataPortWithField`1[[System.Boolean, mscorlib]], Assembly-CSharp",
+          "_value": true,
+          "_label": "",
+          "Guid": 3138876569
+        },
+        "inDataRadius": {
+          "$type": "miHoYo.HYG.Scripting.InDataPortWithField`1[[System.Single, mscorlib]], Assembly-CSharp",
+          "_value": 0.0,
+          "_label": "",
+          "Guid": 1540059528
+        },
+        "inDataHalfAngle": {
+          "$type": "miHoYo.HYG.Scripting.InDataPortWithField`1[[System.Single, mscorlib]], Assembly-CSharp",
+          "_value": 0.0,
+          "_label": "",
+          "Guid": 3599666267
+        },
+        "inDataHalfHeight": {
+          "$type": "miHoYo.HYG.Scripting.InDataPortWithField`1[[System.Single, mscorlib]], Assembly-CSharp",
+          "_value": 0.0,
+          "_label": "",
+          "Guid": 979381180
+        },
+        "inDataCenter": {
+          "$type": "miHoYo.HYG.Scripting.InDataVector3Port, Assembly-CSharp",
+          "inDataX": {
+            "$type": "miHoYo.HYG.Scripting.InDataPortWithField`1[[System.Single, mscorlib]], Assembly-CSharp",
+            "_value": 0.0,
+            "_label": "",
+            "Guid": 3279027424
+          },
+          "inDataY": {
+            "$type": "miHoYo.HYG.Scripting.InDataPortWithField`1[[System.Single, mscorlib]], Assembly-CSharp",
+            "_value": 0.0,
+            "_label": "",
+            "Guid": 1625183710
+          },
+          "inDataZ": {
+            "$type": "miHoYo.HYG.Scripting.InDataPortWithField`1[[System.Single, mscorlib]], Assembly-CSharp",
+            "_value": 0.0,
+            "_label": "",
+            "Guid": 503626230
+          },
+          "_value": {
+            "$type": "UnityEngine.Vector3, UnityEngine.CoreModule",
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "_label": "",
+          "Mode": 0,
+          "Guid": 1318622577
+        },
+        "inDataHeight": {
+          "$type": "miHoYo.HYG.Scripting.InDataPortWithField`1[[System.Single, mscorlib]], Assembly-CSharp",
+          "_value": 0.0,
+          "_label": "",
+          "Guid": 865722358
+        },
+        "inDataBoxSize": {
+          "$type": "miHoYo.HYG.Scripting.InDataVector3Port, Assembly-CSharp",
+          "inDataX": {
+            "$type": "miHoYo.HYG.Scripting.InDataPortWithField`1[[System.Single, mscorlib]], Assembly-CSharp",
+            "_value": 0.0,
+            "_label": "",
+            "Guid": 1772309042
+          },
+          "inDataY": {
+            "$type": "miHoYo.HYG.Scripting.InDataPortWithField`1[[System.Single, mscorlib]], Assembly-CSharp",
+            "_value": 0.0,
+            "_label": "",
+            "Guid": 1512297491
+          },
+          "inDataZ": {
+            "$type": "miHoYo.HYG.Scripting.InDataPortWithField`1[[System.Single, mscorlib]], Assembly-CSharp",
+            "_value": 0.0,
+            "_label": "",
+            "Guid": 1032970155
+          },
+          "_value": {
+            "$type": "UnityEngine.Vector3, UnityEngine.CoreModule",
+            "x": 2.0,
+            "y": 1.0,
+            "z": 2.0
+          },
+          "_label": "",
+          "Mode": 0,
+          "Guid": 3838221135
+        },
+        "inDataBoxOffset": {
+          "$type": "miHoYo.HYG.Scripting.InDataVector3Port, Assembly-CSharp",
+          "inDataX": {
+            "$type": "miHoYo.HYG.Scripting.InDataPortWithField`1[[System.Single, mscorlib]], Assembly-CSharp",
+            "_value": 0.0,
+            "_label": "",
+            "Guid": 3802453902
+          },
+          "inDataY": {
+            "$type": "miHoYo.HYG.Scripting.InDataPortWithField`1[[System.Single, mscorlib]], Assembly-CSharp",
+            "_value": 0.0,
+            "_label": "",
+            "Guid": 2251933712
+          },
+          "inDataZ": {
+            "$type": "miHoYo.HYG.Scripting.InDataPortWithField`1[[System.Single, mscorlib]], Assembly-CSharp",
+            "_value": 0.0,
+            "_label": "",
+            "Guid": 967616935
+          },
+          "_value": {
+            "$type": "UnityEngine.Vector3, UnityEngine.CoreModule",
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "_label": "",
+          "Mode": 0,
+          "Guid": 1242642643
+        },
+        "inDataBoxRotation": {
+          "$type": "miHoYo.HYG.Scripting.InDataQuaternionPort, Assembly-CSharp",
+          "_value": {
+            "$type": "UnityEngine.Vector3, UnityEngine.CoreModule",
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "inDataX": {
+            "$type": "miHoYo.HYG.Scripting.InDataPortWithField`1[[System.Single, mscorlib]], Assembly-CSharp",
+            "_value": 0.0,
+            "_label": "",
+            "Guid": 523650246
+          },
+          "inDataY": {
+            "$type": "miHoYo.HYG.Scripting.InDataPortWithField`1[[System.Single, mscorlib]], Assembly-CSharp",
+            "_value": 0.0,
+            "_label": "",
+            "Guid": 1854745099
+          },
+          "inDataZ": {
+            "$type": "miHoYo.HYG.Scripting.InDataPortWithField`1[[System.Single, mscorlib]], Assembly-CSharp",
+            "_value": 0.0,
+            "_label": "",
+            "Guid": 1076924566
+          },
+          "_label": "",
+          "Mode": 0,
+          "Guid": 559924050
+        },
+        "outExecOnEnter": {
+          "$type": "miHoYo.HYG.Scripting.OutExecPort, Assembly-CSharp",
+          "Guid": 3671324956
+        },
+        "outDataEnterEntity": {
+          "$type": "miHoYo.HYG.Scripting.OutDataPort`1[[miHoYo.HYG.Entities.Entity, Assembly-CSharp]], Assembly-CSharp",
+          "Guid": 3768021597
+        },
+        "outExecOnExit": {
+          "$type": "miHoYo.HYG.Scripting.OutExecPort, Assembly-CSharp",
+          "Guid": 2559052248
+        },
+        "outDataExitEntity": {
+          "$type": "miHoYo.HYG.Scripting.OutDataPort`1[[miHoYo.HYG.Entities.Entity, Assembly-CSharp]], Assembly-CSharp",
+          "Guid": 2621783942
+        },
+        "outExec": {
+          "$type": "miHoYo.HYG.Scripting.OutExecPort, Assembly-CSharp",
+          "Guid": 272952458
+        },
+        "taskHandle": {
+          "$type": "miHoYo.HYG.Scripting.OutDataPort`1[[miHoYo.HYG.GameplayTasks.GameplayTaskHandle, Assembly-CSharp]], Assembly-CSharp",
+          "Guid": 3225300429
+        },
+        "inExec": {
+          "$type": "miHoYo.HYG.Scripting.InExecPort, Assembly-CSharp",
+          "Guid": 2465209757
+        },
+        "Guid": 2205433333
+      },
+      {
+        "$type": "miHoYo.HYG.Scripting.BranchNode, Assembly-CSharp",
+        "outExecTrue": {
+          "$type": "miHoYo.HYG.Scripting.OutExecPort, Assembly-CSharp",
+          "Guid": 1583941213
+        },
+        "outExecFalse": {
+          "$type": "miHoYo.HYG.Scripting.OutExecPort, Assembly-CSharp",
+          "Guid": 4113481482
+        },
+        "inDataCondition": {
+          "$type": "miHoYo.HYG.Scripting.InDataPortWithField`1[[System.Boolean, mscorlib]], Assembly-CSharp",
+          "_value": false,
+          "Guid": 3184020258
+        },
+        "inExec": {
+          "$type": "miHoYo.HYG.Scripting.InExecPort, Assembly-CSharp",
+          "Guid": 3786636173
+        },
+        "Guid": 2127450831
+      },
+      {
+        "$type": "miHoYo.HYG.Entities.EntityLibraryGetConfigIdPureNode, Assembly-CSharp",
+        "autoGenResult": {
+          "$type": "miHoYo.HYG.Scripting.OutDataPort`1[[System.UInt32, mscorlib]], Assembly-CSharp",
+          "Guid": 3454259711
+        },
+        "entity": {
+          "$type": "miHoYo.HYG.Scripting.InDataEntityPort, Assembly-CSharp",
+          "Guid": 827459677
+        },
+        "Guid": 105348334
+      },
+      {
+        "$type": "miHoYo.HYG.Scripting.UInt32LibraryEqualPureNode, Assembly-CSharp",
+        "autoGenResult": {
+          "$type": "miHoYo.HYG.Scripting.OutDataPort`1[[System.Boolean, mscorlib]], Assembly-CSharp",
+          "Guid": 3063584569
+        },
+        "a": {
+          "$type": "miHoYo.HYG.Scripting.InDataPortWithField`1[[System.UInt32, mscorlib]], Assembly-CSharp",
+          "_value": 0,
+          "Guid": 560412824
+        },
+        "b": {
+          "$type": "miHoYo.HYG.Scripting.InDataPortWithField`1[[System.UInt32, mscorlib]], Assembly-CSharp",
+          "_value": 0,
+          "Guid": 3066782069
+        },
+        "Guid": 2730219613
       }
     ]
   },
@@ -1916,38 +2126,14 @@
       },
       {
         "$type": "miHoYo.HYG.FGraph.FasterGraphEdge, FGraphAsm",
-        "inputPort": 117000028,
-        "outputPort": 117000002,
-        "castHint": null
-      },
-      {
-        "$type": "miHoYo.HYG.FGraph.FasterGraphEdge, FGraphAsm",
         "inputPort": 612000005,
         "outputPort": 117000003,
         "castHint": null
       },
       {
         "$type": "miHoYo.HYG.FGraph.FasterGraphEdge, FGraphAsm",
-        "inputPort": 117000020,
-        "outputPort": 611000015,
-        "castHint": null
-      },
-      {
-        "$type": "miHoYo.HYG.FGraph.FasterGraphEdge, FGraphAsm",
-        "inputPort": 117000021,
-        "outputPort": 611000035,
-        "castHint": null
-      },
-      {
-        "$type": "miHoYo.HYG.FGraph.FasterGraphEdge, FGraphAsm",
         "inputPort": 117000068,
         "outputPort": 117000062,
-        "castHint": null
-      },
-      {
-        "$type": "miHoYo.HYG.FGraph.FasterGraphEdge, FGraphAsm",
-        "inputPort": 117000060,
-        "outputPort": 117000023,
         "castHint": null
       },
       {
@@ -2092,18 +2278,6 @@
         "$type": "miHoYo.HYG.FGraph.FasterGraphEdge, FGraphAsm",
         "inputPort": 612000079,
         "outputPort": 612000037,
-        "castHint": null
-      },
-      {
-        "$type": "miHoYo.HYG.FGraph.FasterGraphEdge, FGraphAsm",
-        "inputPort": 117000069,
-        "outputPort": 117000022,
-        "castHint": null
-      },
-      {
-        "$type": "miHoYo.HYG.FGraph.FasterGraphEdge, FGraphAsm",
-        "inputPort": 117000107,
-        "outputPort": 117000023,
         "castHint": null
       },
       {
@@ -2267,6 +2441,66 @@
         "inputPort": 117100026,
         "outputPort": 117100039,
         "castHint": null
+      },
+      {
+        "$type": "miHoYo.HYG.FGraph.FasterGraphEdge, FGraphAsm",
+        "inputPort": 1811040495,
+        "outputPort": 611000015,
+        "castHint": null
+      },
+      {
+        "$type": "miHoYo.HYG.FGraph.FasterGraphEdge, FGraphAsm",
+        "inputPort": 2465209757,
+        "outputPort": 117000002,
+        "castHint": null
+      },
+      {
+        "$type": "miHoYo.HYG.FGraph.FasterGraphEdge, FGraphAsm",
+        "inputPort": 3786636173,
+        "outputPort": 3671324956,
+        "castHint": null
+      },
+      {
+        "$type": "miHoYo.HYG.FGraph.FasterGraphEdge, FGraphAsm",
+        "inputPort": 560412824,
+        "outputPort": 3454259711,
+        "castHint": null
+      },
+      {
+        "$type": "miHoYo.HYG.FGraph.FasterGraphEdge, FGraphAsm",
+        "inputPort": 3066782069,
+        "outputPort": 611000035,
+        "castHint": null
+      },
+      {
+        "$type": "miHoYo.HYG.FGraph.FasterGraphEdge, FGraphAsm",
+        "inputPort": 3184020258,
+        "outputPort": 3063584569,
+        "castHint": null
+      },
+      {
+        "$type": "miHoYo.HYG.FGraph.FasterGraphEdge, FGraphAsm",
+        "inputPort": 117000069,
+        "outputPort": 1583941213,
+        "castHint": null
+      },
+      {
+        "$type": "miHoYo.HYG.FGraph.FasterGraphEdge, FGraphAsm",
+        "inputPort": 827459677,
+        "outputPort": 3768021597,
+        "castHint": null
+      },
+      {
+        "$type": "miHoYo.HYG.FGraph.FasterGraphEdge, FGraphAsm",
+        "inputPort": 117000107,
+        "outputPort": 3768021597,
+        "castHint": null
+      },
+      {
+        "$type": "miHoYo.HYG.FGraph.FasterGraphEdge, FGraphAsm",
+        "inputPort": 117000060,
+        "outputPort": 3768021597,
+        "castHint": null
       }
     ]
   },
@@ -2281,7 +2515,7 @@
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
             "x": 1312.0,
-            "y": 1137.0
+            "y": 1136.66663
           },
           "comment": "",
           "commentHeight": 40.0,
@@ -2293,7 +2527,7 @@
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
             "x": -500.0,
-            "y": 2097.0
+            "y": 2096.66675
           },
           "comment": "输入与对象解析",
           "commentHeight": 40.0,
@@ -2365,7 +2599,7 @@
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
             "x": 2692.0,
-            "y": 1477.0
+            "y": 1476.66663
           },
           "comment": "完成：隐藏提示牌",
           "commentHeight": 40.0,
@@ -2424,7 +2658,7 @@
           "guid": 51060047,
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
-            "x": 1817.0,
+            "x": 1817.33337,
             "y": 1362.0
           },
           "comment": "Container 已完成？",
@@ -2472,8 +2706,8 @@
           "guid": 611000014,
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
-            "x": 347.0,
-            "y": 2511.0
+            "x": 347.333344,
+            "y": 2510.66675
           },
           "comment": "",
           "commentHeight": 40.0,
@@ -2484,8 +2718,8 @@
           "guid": 611000018,
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
-            "x": 807.0,
-            "y": 2511.0
+            "x": 807.3333,
+            "y": 2510.66675
           },
           "comment": "终点区 Trigger",
           "commentHeight": 40.0,
@@ -2497,7 +2731,7 @@
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
             "x": 358.0,
-            "y": 2703.0
+            "y": 2702.66675
           },
           "comment": "",
           "commentHeight": 40.0,
@@ -2509,7 +2743,7 @@
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
             "x": 818.0,
-            "y": 2703.0
+            "y": 2702.66675
           },
           "comment": "提示牌",
           "commentHeight": 40.0,
@@ -2521,10 +2755,10 @@
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
             "x": 3018.0,
-            "y": 2042.0
+            "y": 2041.99988
           },
           "comment": "雪球 ConfigId",
-          "commentHeight": 40.0,
+          "commentHeight": 39.9998779,
           "foldout": false
         },
         {
@@ -2532,8 +2766,8 @@
           "guid": 611000038,
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
-            "x": 4002.0,
-            "y": 2351.0
+            "x": 3953.33325,
+            "y": 2360.0
           },
           "comment": "半径门槛",
           "commentHeight": 40.0,
@@ -2545,7 +2779,7 @@
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
             "x": 5580.0,
-            "y": 3121.0
+            "y": 3120.66675
           },
           "comment": "一次补查成功",
           "commentHeight": 40.0,
@@ -2556,8 +2790,8 @@
           "guid": 611000173,
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
-            "x": 4823.0,
-            "y": 1855.0
+            "x": 4823.3335,
+            "y": 1854.66663
           },
           "comment": "",
           "commentHeight": 40.0,
@@ -2568,7 +2802,7 @@
           "guid": 4092635890,
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
-            "x": 2345.0,
+            "x": 2345.33325,
             "y": 3346.0
           },
           "comment": "",
@@ -2580,8 +2814,8 @@
           "guid": 611000179,
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
-            "x": 501.0,
-            "y": 1317.0
+            "x": 501.333344,
+            "y": 1316.66663
           },
           "comment": "",
           "commentHeight": 40.0,
@@ -2593,7 +2827,7 @@
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
             "x": 7714.0,
-            "y": 3113.0
+            "y": 3112.66675
           },
           "comment": "成功：OnPuzzleSolved",
           "commentHeight": 40.0,
@@ -2604,8 +2838,8 @@
           "guid": 3178911225,
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
-            "x": 2709.0,
-            "y": 1745.0
+            "x": 2709.33325,
+            "y": 1744.66663
           },
           "comment": "未完成：显示提示牌",
           "commentHeight": 40.0,
@@ -2628,7 +2862,7 @@
           "guid": 611000203,
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
-            "x": 5963.0,
+            "x": 5963.3335,
             "y": 3122.0
           },
           "comment": "一次补查成功收尾（2 路并行）",
@@ -2641,7 +2875,7 @@
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
             "x": 5074.0,
-            "y": 3539.0
+            "y": 3538.66675
           },
           "comment": "",
           "commentHeight": 40.0,
@@ -2652,7 +2886,7 @@
           "guid": 611000211,
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
-            "x": 6381.0,
+            "x": 6381.3335,
             "y": 3112.0
           },
           "comment": "",
@@ -2665,7 +2899,7 @@
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
             "x": 7724.0,
-            "y": 3477.0
+            "y": 3476.66675
           },
           "comment": "成功：隐藏提示牌",
           "commentHeight": 40.0,
@@ -2713,7 +2947,7 @@
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
             "x": 4426.0,
-            "y": 2859.0
+            "y": 2858.66675
           },
           "comment": "",
           "commentHeight": 40.0,
@@ -2724,8 +2958,8 @@
           "guid": 612000041,
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
-            "x": 4665.0,
-            "y": 2671.0
+            "x": 4665.3335,
+            "y": 2670.66675
           },
           "comment": "一次补查：是否为合法雪球？",
           "commentHeight": 40.0,
@@ -2736,7 +2970,7 @@
           "guid": 612000054,
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
-            "x": 3443.0,
+            "x": 3443.33325,
             "y": 2952.0
           },
           "comment": "一次补查：终点区扫描",
@@ -2760,8 +2994,8 @@
           "guid": 612000075,
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
-            "x": 4767.0,
-            "y": 3169.0
+            "x": 4767.3335,
+            "y": 3168.66675
           },
           "comment": "",
           "commentHeight": 40.0,
@@ -2784,7 +3018,7 @@
           "guid": 612000083,
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
-            "x": 4943.0,
+            "x": 4943.3335,
             "y": 2288.0
           },
           "comment": "",
@@ -2796,7 +3030,7 @@
           "guid": 612000088,
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
-            "x": 5313.0,
+            "x": 5313.3335,
             "y": 3124.0
           },
           "comment": "尚未成功？",
@@ -2808,7 +3042,7 @@
           "guid": 4268952070,
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
-            "x": 5827.0,
+            "x": 5827.3335,
             "y": 2656.0
           },
           "comment": "",
@@ -2841,23 +3075,11 @@
         },
         {
           "$type": "miHoYo.HYG.FGraph.FasterNodeEditorData, FGraphAsm",
-          "guid": 117000029,
-          "pos": {
-            "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
-            "x": 3613.0,
-            "y": 2061.0
-          },
-          "comment": "终点区监听",
-          "commentHeight": 40.0,
-          "foldout": false
-        },
-        {
-          "$type": "miHoYo.HYG.FGraph.FasterNodeEditorData, FGraphAsm",
           "guid": 117000061,
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
             "x": 4282.0,
-            "y": 2411.0
+            "y": 2410.66675
           },
           "comment": "",
           "commentHeight": 40.0,
@@ -2880,7 +3102,7 @@
           "guid": 117000070,
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
-            "x": 4795.0,
+            "x": 4795.3335,
             "y": 2110.0
           },
           "comment": "终点大雪球判定",
@@ -2892,8 +3114,8 @@
           "guid": 117000075,
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
-            "x": 5083.0,
-            "y": 2115.0
+            "x": 5083.3335,
+            "y": 2114.66675
           },
           "comment": "尚未成功？",
           "commentHeight": 40.0,
@@ -2905,7 +3127,7 @@
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
             "x": 5382.0,
-            "y": 2105.0
+            "y": 2104.66675
           },
           "comment": "",
           "commentHeight": 40.0,
@@ -2917,7 +3139,7 @@
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
             "x": 5788.0,
-            "y": 2239.0
+            "y": 2238.66675
           },
           "comment": "监听成功收尾（2 路并行）",
           "commentHeight": 40.0,
@@ -2929,7 +3151,7 @@
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
             "x": 6012.0,
-            "y": 2479.0
+            "y": 2478.66675
           },
           "comment": "",
           "commentHeight": 40.0,
@@ -2940,7 +3162,7 @@
           "guid": 117000092,
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
-            "x": 6375.0,
+            "x": 6375.3335,
             "y": 2390.0
           },
           "comment": "",
@@ -2952,8 +3174,8 @@
           "guid": 117000097,
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
-            "x": 7725.0,
-            "y": 2815.0
+            "x": 7725.3335,
+            "y": 2814.66675
           },
           "comment": "成功：隐藏提示牌",
           "commentHeight": 40.0,
@@ -2965,7 +3187,7 @@
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
             "x": 6126.0,
-            "y": 2117.0
+            "y": 2116.66675
           },
           "comment": "成功延迟",
           "commentHeight": 40.0,
@@ -2976,7 +3198,7 @@
           "guid": 117000113,
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
-            "x": 7713.0,
+            "x": 7713.3335,
             "y": 2426.0
           },
           "comment": "成功：OnPuzzleSolved",
@@ -3000,7 +3222,7 @@
           "guid": 3620517991,
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
-            "x": 4765.0,
+            "x": 4765.3335,
             "y": 3344.0
           },
           "comment": "",
@@ -3012,8 +3234,8 @@
           "guid": 3994581128,
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
-            "x": 5155.0,
-            "y": 3249.0
+            "x": 5155.3335,
+            "y": 3248.66675
           },
           "comment": "",
           "commentHeight": 40.0,
@@ -3024,7 +3246,7 @@
           "guid": 1835654577,
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
-            "x": 5375.0,
+            "x": 5375.3335,
             "y": 2256.0
           },
           "comment": "",
@@ -3060,8 +3282,8 @@
           "guid": 117100002,
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
-            "x": 143.0,
-            "y": 3965.0
+            "x": 143.333328,
+            "y": 3964.66675
           },
           "comment": "区域特效｜输入 82010003 的 ClientGuid",
           "commentHeight": 40.0,
@@ -3072,8 +3294,8 @@
           "guid": 117100006,
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
-            "x": 575.0,
-            "y": 3877.0
+            "x": 575.3333,
+            "y": 3876.66675
           },
           "comment": "区域特效｜解析场景实体",
           "commentHeight": 40.0,
@@ -3096,8 +3318,8 @@
           "guid": 117100014,
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
-            "x": 1639.0,
-            "y": 3975.0
+            "x": 1639.33337,
+            "y": 3974.66675
           },
           "comment": "完成时隐藏区域特效",
           "commentHeight": 40.0,
@@ -3109,7 +3331,7 @@
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
             "x": 1848.0,
-            "y": 3979.0
+            "y": 3978.66675
           },
           "comment": "隐藏区域特效 MainObject",
           "commentHeight": 40.0,
@@ -3120,8 +3342,8 @@
           "guid": 117100022,
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
-            "x": 1085.0,
-            "y": 3591.0
+            "x": 1085.33337,
+            "y": 3590.66675
           },
           "comment": "未完成：特效实体有效？",
           "commentHeight": 40.0,
@@ -3132,8 +3354,8 @@
           "guid": 117100027,
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
-            "x": 1597.0,
-            "y": 3623.0
+            "x": 1597.33337,
+            "y": 3622.66675
           },
           "comment": "未完成时显示区域特效",
           "commentHeight": 40.0,
@@ -3157,7 +3379,7 @@
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
             "x": 2680.0,
-            "y": 3877.0
+            "y": 3876.66675
           },
           "comment": "进场已完成：隐藏牌和区域特效",
           "commentHeight": 40.0,
@@ -3169,7 +3391,7 @@
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
             "x": 2668.0,
-            "y": 3641.0
+            "y": 3640.66675
           },
           "comment": "10508 容器有效后：同时显示解谜牌和区域特效",
           "commentHeight": 40.0,
@@ -3181,7 +3403,7 @@
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
             "x": 646.0,
-            "y": 3329.0
+            "y": 3328.66675
           },
           "comment": "OnDewSolved 兜底隐藏",
           "commentHeight": 40.0,
@@ -3192,12 +3414,60 @@
           "guid": 117100050,
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
-            "x": 1925.0,
+            "x": 1925.33337,
             "y": 4538.0
           },
           "comment": "玩法完成后保留区域特效 0.5 秒，再隐藏",
           "commentHeight": 40.0,
           "foldout": true
+        },
+        {
+          "$type": "miHoYo.HYG.FGraph.FasterNodeEditorData, FGraphAsm",
+          "guid": 2205433333,
+          "pos": {
+            "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
+            "x": 3468.0,
+            "y": 1684.66663
+          },
+          "comment": "",
+          "commentHeight": 0.0,
+          "foldout": false
+        },
+        {
+          "$type": "miHoYo.HYG.FGraph.FasterNodeEditorData, FGraphAsm",
+          "guid": 2127450831,
+          "pos": {
+            "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
+            "x": 4406.0,
+            "y": 1777.33325
+          },
+          "comment": null,
+          "commentHeight": 0.0,
+          "foldout": false
+        },
+        {
+          "$type": "miHoYo.HYG.FGraph.FasterNodeEditorData, FGraphAsm",
+          "guid": 105348334,
+          "pos": {
+            "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
+            "x": 3861.33325,
+            "y": 1912.0
+          },
+          "comment": null,
+          "commentHeight": 0.0,
+          "foldout": false
+        },
+        {
+          "$type": "miHoYo.HYG.FGraph.FasterNodeEditorData, FGraphAsm",
+          "guid": 2730219613,
+          "pos": {
+            "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
+            "x": 4214.0,
+            "y": 1998.0
+          },
+          "comment": null,
+          "commentHeight": 0.0,
+          "foldout": false
         }
       ]
     },

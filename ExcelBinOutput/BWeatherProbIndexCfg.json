@@ -8,11 +8,35 @@
     "startmonth": 2,
     "startday": 24,
     "endmonth": 12,
-    "endday": 10,
+    "endday": 6,
     "probindex": 2
   },
   {
     "id": 2,
+    "galaxyid": 1,
+    "month": 1,
+    "basewinddir": 315,
+    "basewindforce": 1,
+    "startmonth": 12,
+    "startday": 7,
+    "endmonth": 12,
+    "endday": 7,
+    "probindex": 26
+  },
+  {
+    "id": 3,
+    "galaxyid": 1,
+    "month": 1,
+    "basewinddir": 315,
+    "basewindforce": 1,
+    "startmonth": 12,
+    "startday": 8,
+    "endmonth": 12,
+    "endday": 10,
+    "probindex": 2
+  },
+  {
+    "id": 4,
     "galaxyid": 1,
     "month": 2,
     "basewinddir": 315,
@@ -24,7 +48,7 @@
     "probindex": 21
   },
   {
-    "id": 3,
+    "id": 5,
     "galaxyid": 1,
     "month": 3,
     "basewindforce": 3,
@@ -35,7 +59,7 @@
     "probindex": 23
   },
   {
-    "id": 4,
+    "id": 6,
     "galaxyid": 1,
     "month": 4,
     "basewindforce": 2,
@@ -46,7 +70,7 @@
     "probindex": 19
   },
   {
-    "id": 5,
+    "id": 7,
     "galaxyid": 1,
     "month": 5,
     "basewindforce": 3,
@@ -57,7 +81,7 @@
     "probindex": 24
   },
   {
-    "id": 6,
+    "id": 8,
     "galaxyid": 1,
     "month": 6,
     "basewindforce": 1,
@@ -68,7 +92,7 @@
     "probindex": 19
   },
   {
-    "id": 7,
+    "id": 9,
     "galaxyid": 1,
     "month": 6,
     "basewindforce": 1,
@@ -79,7 +103,7 @@
     "probindex": 19
   },
   {
-    "id": 8,
+    "id": 10,
     "galaxyid": 1,
     "month": 7,
     "basewindforce": 2,
@@ -90,7 +114,7 @@
     "probindex": 25
   },
   {
-    "id": 9,
+    "id": 11,
     "galaxyid": 1,
     "month": 8,
     "basewindforce": 1,
@@ -101,7 +125,7 @@
     "probindex": 19
   },
   {
-    "id": 10,
+    "id": 12,
     "galaxyid": 1,
     "month": 9,
     "basewinddir": 315,
@@ -113,7 +137,7 @@
     "probindex": 23
   },
   {
-    "id": 11,
+    "id": 13,
     "galaxyid": 1,
     "month": 10,
     "basewinddir": 315,
@@ -125,7 +149,7 @@
     "probindex": 22
   },
   {
-    "id": 12,
+    "id": 14,
     "galaxyid": 1,
     "month": 11,
     "basewinddir": 225,
@@ -137,7 +161,7 @@
     "probindex": 2
   },
   {
-    "id": 13,
+    "id": 15,
     "galaxyid": 1,
     "month": 12,
     "basewinddir": 315,
@@ -149,7 +173,7 @@
     "probindex": 21
   },
   {
-    "id": 14,
+    "id": 16,
     "galaxyid": 2,
     "month": 1,
     "basewinddir": 315,
@@ -157,11 +181,35 @@
     "startmonth": 2,
     "startday": 24,
     "endmonth": 12,
+    "endday": 6,
+    "probindex": 2
+  },
+  {
+    "id": 17,
+    "galaxyid": 2,
+    "month": 1,
+    "basewinddir": 315,
+    "basewindforce": 1,
+    "startmonth": 12,
+    "startday": 7,
+    "endmonth": 12,
+    "endday": 7,
+    "probindex": 26
+  },
+  {
+    "id": 18,
+    "galaxyid": 2,
+    "month": 1,
+    "basewinddir": 315,
+    "basewindforce": 1,
+    "startmonth": 12,
+    "startday": 8,
+    "endmonth": 12,
     "endday": 10,
     "probindex": 2
   },
   {
-    "id": 15,
+    "id": 19,
     "galaxyid": 2,
     "month": 2,
     "basewinddir": 315,
@@ -173,7 +221,7 @@
     "probindex": 21
   },
   {
-    "id": 16,
+    "id": 20,
     "galaxyid": 2,
     "month": 3,
     "basewindforce": 3,
@@ -184,7 +232,7 @@
     "probindex": 23
   },
   {
-    "id": 17,
+    "id": 21,
     "galaxyid": 2,
     "month": 4,
     "basewindforce": 2,
@@ -195,7 +243,7 @@
     "probindex": 19
   },
   {
-    "id": 18,
+    "id": 22,
     "galaxyid": 2,
     "month": 5,
     "basewindforce": 3,
@@ -206,7 +254,7 @@
     "probindex": 24
   },
   {
-    "id": 19,
+    "id": 23,
     "galaxyid": 2,
     "month": 6,
     "basewindforce": 1,
@@ -217,7 +265,7 @@
     "probindex": 19
   },
   {
-    "id": 20,
+    "id": 24,
     "galaxyid": 2,
     "month": 6,
     "basewindforce": 1,
@@ -228,7 +276,7 @@
     "probindex": 19
   },
   {
-    "id": 21,
+    "id": 25,
     "galaxyid": 2,
     "month": 7,
     "basewindforce": 2,
@@ -239,7 +287,7 @@
     "probindex": 25
   },
   {
-    "id": 22,
+    "id": 26,
     "galaxyid": 2,
     "month": 8,
     "basewindforce": 1,
@@ -250,7 +298,7 @@
     "probindex": 19
   },
   {
-    "id": 23,
+    "id": 27,
     "galaxyid": 2,
     "month": 9,
     "basewinddir": 315,
@@ -262,7 +310,7 @@
     "probindex": 23
   },
   {
-    "id": 24,
+    "id": 28,
     "galaxyid": 2,
     "month": 10,
     "basewinddir": 315,
@@ -274,7 +322,7 @@
     "probindex": 22
   },
   {
-    "id": 25,
+    "id": 29,
     "galaxyid": 2,
     "month": 11,
     "basewinddir": 225,
@@ -286,7 +334,7 @@
     "probindex": 2
   },
   {
-    "id": 26,
+    "id": 30,
     "galaxyid": 2,
     "month": 12,
     "basewinddir": 315,

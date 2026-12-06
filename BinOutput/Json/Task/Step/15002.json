@@ -3,7 +3,7 @@
   "name_l10n": {
     "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
     "textId": "quest_chapter_15_task_15002_step_0_name",
-    "value": "友邻关系",
+    "value": "提升友邻亲密度",
     "duration": null,
     "durationMap": null,
     "chatType": 0
@@ -12,7 +12,7 @@
   "desc_l10n": {
     "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
     "textId": "quest_chapter_15_task_15002_step_0_desc",
-    "value": "有两位友邻，在星球开启了新生活。\n与莫白聊一聊，在生活中，如何与友邻们增进感情。",
+    "value": "有两位友邻，在星球开启了新生活。\n与莫白聊一聊，在生活中，如何与已定居的友邻们增进感情。",
     "duration": null,
     "durationMap": null,
     "chatType": 0
@@ -224,7 +224,7 @@
   "lockDatas": [],
   "entitySpawnInfos": null,
   "clientEffects": [],
-  "finishconditionteackinfohash": 1781808603,
+  "finishconditionteackinfohash": -1204356395,
   "finishConditionTrackingTree": {
     "operation": true,
     "numType": 1,
@@ -234,7 +234,7 @@
         "conditionDes_l10n": {
           "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
           "textId": "quest_chapter_15_task_15002_step_0_finish_condition_tracking_des_0_conditionDes",
-          "value": "与莫白聊一聊友邻的事",
+          "value": "与莫白聊一聊，已定居的友邻",
           "duration": null,
           "durationMap": null,
           "chatType": 0

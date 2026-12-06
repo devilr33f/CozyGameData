@@ -3,7 +3,7 @@
   "name_l10n": {
     "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
     "textId": "quest_chapter_15_task_15005_step_0_name",
-    "value": "友邻关系",
+    "value": "提升友邻亲密度",
     "duration": null,
     "durationMap": null,
     "chatType": 0
@@ -12,7 +12,7 @@
   "desc_l10n": {
     "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
     "textId": "quest_chapter_15_task_15005_step_0_desc",
-    "value": "在每天与友邻交流互动中，变得更亲密吧！\n今天与任意友邻聊天、给任意友邻送礼一次。",
+    "value": "在每天与友邻交流互动中，变得更亲密吧！\n今天与任意已定居的友邻聊天、给任意已定居的友邻送礼一次。",
     "duration": null,
     "durationMap": null,
     "chatType": 0
@@ -78,7 +78,7 @@
   "lockDatas": [],
   "entitySpawnInfos": null,
   "clientEffects": [],
-  "finishconditionteackinfohash": 934962166,
+  "finishconditionteackinfohash": -1464875811,
   "finishConditionTrackingTree": {
     "operation": true,
     "numType": 1,
@@ -88,7 +88,7 @@
         "conditionDes_l10n": {
           "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
           "textId": "quest_chapter_15_task_15005_step_0_finish_condition_tracking_des_0_conditionDes",
-          "value": "今天再次与友邻聊天",
+          "value": "今天再次与已定居的友邻聊天",
           "duration": null,
           "durationMap": null,
           "chatType": 0
@@ -121,7 +121,7 @@
         "conditionDes_l10n": {
           "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
           "textId": "quest_chapter_15_task_15005_step_0_finish_condition_tracking_des_1_conditionDes",
-          "value": "今天再次给友邻送礼",
+          "value": "今天再次给已定居的友邻送礼",
           "duration": null,
           "durationMap": null,
           "chatType": 0

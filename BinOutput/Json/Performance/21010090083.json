@@ -280,11 +280,11 @@
                 "durationMap": null,
                 "chatType": 0
               },
-              "content": "<style=PlayerName>{玩家昵称}</style>的头发颜色，现在是<style=Highlight>{指定食物}</style>。\n{A期待}如果，<style=PlayerName>{玩家昵称}</style>变身成功……\n会变成幻彩闪光噼里啪啦的那种颜色吗？",
+              "content": "<style=PlayerName>{玩家昵称}</style>的头发颜色，现在好好看——\n{A期待}如果，<style=PlayerName>{玩家昵称}</style>变身成功……\n会变成幻彩闪光噼里啪啦的那种颜色吗？",
               "content_l10n": {
                 "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
                 "textId": "Performance_21010090083_2334628581_content",
-                "value": "<style=PlayerName>{玩家昵称}</style>的头发颜色，现在是<style=Highlight>{指定食物}</style>。\n{A期待}如果，<style=PlayerName>{玩家昵称}</style>变身成功……\n会变成幻彩闪光噼里啪啦的那种颜色吗？",
+                "value": "<style=PlayerName>{玩家昵称}</style>的头发颜色，现在好好看——\n{A期待}如果，<style=PlayerName>{玩家昵称}</style>变身成功……\n会变成幻彩闪光噼里啪啦的那种颜色吗？",
                 "duration": null,
                 "durationMap": null,
                 "chatType": 0
@@ -382,11 +382,11 @@
                 "durationMap": null,
                 "chatType": 0
               },
-              "content": "嗯唔……{短暂停}\n{A灵光一现}<style=PlayerName>{玩家昵称}</style>头发的颜色，是<style=Highlight>{指定食物}</style>！\n应该没错吧？",
+              "content": "嗯唔……{短暂停}\n{A惊叹}<style=PlayerName>{玩家昵称}</style>头发的颜色， <style=SizeBig>好好看！</style>",
               "content_l10n": {
                 "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
                 "textId": "Performance_21010090083_2334628583_content",
-                "value": "嗯唔……{短暂停}\n{A灵光一现}<style=PlayerName>{玩家昵称}</style>头发的颜色，是<style=Highlight>{指定食物}</style>！\n应该没错吧？",
+                "value": "嗯唔……{短暂停}\n{A惊叹}<style=PlayerName>{玩家昵称}</style>头发的颜色， <style=SizeBig>好好看！</style>",
                 "duration": null,
                 "durationMap": null,
                 "chatType": 0

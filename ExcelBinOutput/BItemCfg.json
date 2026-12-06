@@ -21433,6 +21433,15 @@
   {
     "id": 20098,
     "stacknum": 99,
+    "icon": "UISprite/Load/Item/Cloud",
+    "tooltableicon": "UISprite/Load/Item/Cloud",
+    "textid_getpath": 0,
+    "textid_getdescribe": 0,
+    "textid_itemdescribe": 3873306174
+  },
+  {
+    "id": 20098,
+    "stacknum": 99,
     "icon": "UISprite/Load/Item/50276_Env_4Grass_huangzacao_s",
     "tooltableicon": "UISprite/Load/Item/50276_Env_4Grass_huangzacao_b",
     "bagtype": 2,
@@ -21440,15 +21449,6 @@
     "textid_getdescribe": 0,
     "textid_itemdescribe": 3873306174,
     "forbiddenactionsid": 1
-  },
-  {
-    "id": 20098,
-    "stacknum": 99,
-    "icon": "UISprite/Load/Item/Cloud",
-    "tooltableicon": "UISprite/Load/Item/Cloud",
-    "textid_getpath": 0,
-    "textid_getdescribe": 0,
-    "textid_itemdescribe": 3873306174
   },
   {
     "id": 20106,
@@ -44478,8 +44478,6 @@
     "stacknum": 1,
     "icon": "UISprite/Load/Item/Cloud",
     "tooltableicon": "UISprite/Load/Item/Cloud",
-    "bagtype": 5,
-    "isshowinpage": 1,
     "textid_getpath": 0,
     "textid_getdescribe": 0,
     "textid_itemdescribe": 3877003137,
@@ -44490,6 +44488,8 @@
     "stacknum": 1,
     "icon": "UISprite/Load/Item/Cloud",
     "tooltableicon": "UISprite/Load/Item/Cloud",
+    "bagtype": 5,
+    "isshowinpage": 1,
     "textid_getpath": 0,
     "textid_getdescribe": 0,
     "textid_itemdescribe": 3877003137,
@@ -44500,8 +44500,6 @@
     "stacknum": 1,
     "icon": "UISprite/Load/Item/Cloud",
     "tooltableicon": "UISprite/Load/Item/Cloud",
-    "bagtype": 5,
-    "isshowinpage": 1,
     "textid_getpath": 0,
     "textid_getdescribe": 0,
     "textid_itemdescribe": 3877003138,
@@ -44512,6 +44510,8 @@
     "stacknum": 1,
     "icon": "UISprite/Load/Item/Cloud",
     "tooltableicon": "UISprite/Load/Item/Cloud",
+    "bagtype": 5,
+    "isshowinpage": 1,
     "textid_getpath": 0,
     "textid_getdescribe": 0,
     "textid_itemdescribe": 3877003138,

@@ -27173,7 +27173,7 @@
       "文本": {
         "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
         "textId": "KMTextInfo_72045_421_content",
-        "value": "我要锻练出六块腹肌——\n这样就不会因为冬天太冷而不敢出被窝咕！\n{AGUGU焦虑}<style=SizeSmall>如果、练不出六块腹肌，练出一块也可以咕……</style>",
+        "value": "我要锻炼出六块腹肌——\n这样就不会因为冬天太冷而不敢出被窝咕！\n{AGUGU着急}<style=SizeSmall>如果、练不出六块腹肌，练出一块也可以咕……</style>",
         "duration": null,
         "durationMap": null,
         "chatType": 0
@@ -27565,7 +27565,7 @@
       "文本": {
         "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
         "textId": "KMTextInfo_72123_106_content",
-        "value": "光看照片，就能闻到自然的味道——\n{AGUGU焦急}<style=SizeSmall>为什么我会看饿了……咕？！</style>",
+        "value": "光看照片，就能闻到自然的味道——\n{AGUGU着急}<style=SizeSmall>为什么我会看饿了……咕？！</style>",
         "duration": null,
         "durationMap": null,
         "chatType": 0
@@ -34978,7 +34978,7 @@
       "文本": {
         "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
         "textId": "KMTextInfo_11009008_41_content",
-        "value": "{沉醉闻}发现了，从未见过的<style=Highlight>大兜丸</style>踪迹！\n要和我一起去吗？\n奇遇，神～奇的大兜丸，嗯！",
+        "value": "{A沉醉闻}发现了，从未见过的<style=Highlight>大兜丸</style>踪迹！\n要和我一起去吗？\n奇遇，神～奇的大兜丸，嗯！",
         "duration": null,
         "durationMap": null,
         "chatType": 0

@@ -208,11 +208,11 @@
                 "durationMap": null,
                 "chatType": 0
               },
-              "content": "{A笑眯眯很高兴迎来元宵佳节，\n奇迹花车将会全程陪伴在你左右，\n为您跟踪报道元宵趣闻，嗒啦～！",
+              "content": "{A笑眯眯}很高兴迎来元宵佳节，\n奇迹花车将会全程陪伴在你左右，\n为您跟踪报道元宵趣闻，嗒啦～！",
               "content_l10n": {
                 "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
                 "textId": "Performance_11000160903_3144899257_content",
-                "value": "{A笑眯眯很高兴迎来元宵佳节，\n奇迹花车将会全程陪伴在你左右，\n为您跟踪报道元宵趣闻，嗒啦～！",
+                "value": "{A笑眯眯}很高兴迎来元宵佳节，\n奇迹花车将会全程陪伴在你左右，\n为您跟踪报道元宵趣闻，嗒啦～！",
                 "duration": null,
                 "durationMap": null,
                 "chatType": 0

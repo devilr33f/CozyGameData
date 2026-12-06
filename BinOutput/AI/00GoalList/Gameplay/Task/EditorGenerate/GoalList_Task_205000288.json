@@ -13,7 +13,7 @@
       {
         "$type": "GoalData, Assembly-CSharp",
         "goalId": 205000288,
-        "goalName": "任务[15002] 友邻关系",
+        "goalName": "任务[15002] 提升友邻亲密度",
         "enabled": true,
         "goalType": 0,
         "behaviourTreeInitializer": {
