@@ -3761,5 +3761,62 @@
         "showcondition": null
       }
     ]
+  },
+  "1064": {
+    "id": 1064,
+    "name": null,
+    "des": null,
+    "stacknum": 1,
+    "options": [
+      {
+        "name": {
+          "effects": null,
+          "textId": "ItemOption_PickUp"
+        },
+        "optionfunction": 5,
+        "isNeedOpenStackDialog": false,
+        "openUIIsSelectMinValueItem": false,
+        "showcondition": {
+          "$type": "miHoYo.HYG.DataSharing.ConfigVarLogicAnd, Assembly-CSharp",
+          "_operands": {
+            "$type": "miHoYo.HYG.DataSharing.ConfigVarFixedBoolArray, Assembly-CSharp",
+            "_values": [
+              {
+                "$type": "miHoYo.HYG.DataSharing.ConfigVarLogicNot, Assembly-CSharp",
+                "_operand": {
+                  "$type": "miHoYo.HYG.DataSharing.ConfigVarDetectPlayerIsHeldItem, Assembly-CSharp",
+                  "_guid": {
+                    "$type": "miHoYo.HYG.Entities.GameplayUtilities+Packet+ConfigVarGetSelectedItemGuid, Assembly-CSharp"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "name": {
+          "effects": null,
+          "textId": "ItemOption_PutAway"
+        },
+        "optionfunction": 7,
+        "isNeedOpenStackDialog": false,
+        "openUIIsSelectMinValueItem": false,
+        "showcondition": {
+          "$type": "miHoYo.HYG.DataSharing.ConfigVarLogicAnd, Assembly-CSharp",
+          "_operands": {
+            "$type": "miHoYo.HYG.DataSharing.ConfigVarFixedBoolArray, Assembly-CSharp",
+            "_values": [
+              {
+                "$type": "miHoYo.HYG.DataSharing.ConfigVarDetectPlayerIsHeldItem, Assembly-CSharp",
+                "_guid": {
+                  "$type": "miHoYo.HYG.Entities.GameplayUtilities+Packet+ConfigVarGetSelectedItemGuid, Assembly-CSharp"
+                }
+              }
+            ]
+          }
+        }
+      }
+    ]
   }
 }

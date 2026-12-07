@@ -64,7 +64,28 @@
   },
   "taskeffects": [],
   "WorldLockData": {
-    "lockDatas": []
+    "lockDatas": [
+      {
+        "$type": "LockNpcData, Assembly-CSharp",
+        "configId": 3,
+        "hideNpc": false,
+        "blockremoteNpcTaskPerformance": false,
+        "lockInfos": [
+          {
+            "$type": "LockTriggerInfo, Assembly-CSharp",
+            "triggerInfo": {
+              "PerformanceId": 305701,
+              "mutexGroupId": 0,
+              "triggerConfig": {
+                "$type": "miHoYo.HYG.Performance.PerformanceTriggerManager+TriggerByNpcInteract, Assembly-CSharp"
+              }
+            },
+            "showBubble": false
+          }
+        ],
+        "isEssential": false
+      }
+    ]
   },
   "occupyType": 1,
   "locknpcinfos": {},

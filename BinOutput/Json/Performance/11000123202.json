@@ -835,6 +835,10 @@
             {
               "$type": "miHoYo.HYG.Performance.StringInOdinList, Assembly-CSharp",
               "content": "确认提交"
+            },
+            {
+              "$type": "miHoYo.HYG.Performance.StringInOdinList, Assembly-CSharp",
+              "content": "已送过礼"
             }
           ]
         },
@@ -842,7 +846,8 @@
           "$type": "System.Int32[], mscorlib",
           "$values": [
             -1,
-            117
+            117,
+            129
           ]
         },
         "nodeId": 16,

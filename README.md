@@ -1,23 +1,133 @@
 # CozyGameData
 
-Unofficial, community-maintained release design data archive for **Petit Planet** (`live_1.0`), structured for clean per-update Git diffs.
+Game data of the **Petit Planet** client (`live_1.0`), exported automatically by [Starcove](https://starcove.wiki)'s pipeline and structured for clean per-update Git diffs.
 
 > [!NOTE]
 > This is an **unofficial fan project** and is **not** affiliated with, endorsed by, sponsored by, or officially connected to HoYoverse, COGNOSPHERE PTE. LTD., or miHoYo. All game data, text, names, and trademarks remain the property of their respective owners.
 
+No licence is granted for the game data: it belongs to its owners. No game binaries, textures, audio, or personal data are included — structured text/JSON game configuration data only.
+
+This snapshot: **`6985807-d1776507-r1774066`** (client build 6985807, data revision 1776507, resource revision 1774066).
+
+## Updates
+
+Starcove's pipeline checks the game's launcher and dispatch servers every 30 minutes. When a new data or resource hotfix is live, it exports this tree and commits it here without a human step, as `data: update to <version key>`. A re-export of the same version published by hand may name its fix instead.
+
+### Version key
+
+`<build>-d<dataRevision>-r<resRevision>`, for example `6985807-d1776507-r1774066`:
+
+| Part | What it is |
+|---|---|
+| `<build>` | the client build; changes with a full client update |
+| `d<dataRevision>` | the revision of the design-data hotfix track |
+| `r<resRevision>` | the revision of the resource hotfix track |
+
+A new revision on either track is a new key. The silence track is not part of the key.
+
+## version.json
+
+| Field | This snapshot | What it is |
+|---|---|---|
+| `build` | 6985807 | client build |
+| `dataBranch`, `dataRevision`, `dataSuffix` | `live_1.0`, 1776507, `fbb900c14a` | design-data track: branch, revision, suffix |
+| `resBranch`, `resRevision`, `resSuffix` | `live_1.0`, 1774066, `a331b94cdc` | resource track: branch, revision, suffix |
+| `silenceBranch`, `silenceRevision`, `silenceSuffix` | `live_1.0`, 1776507, `fbb900c14a` | silence track: branch, revision, suffix |
+| `counts.excel.tables` | 724 | files in `ExcelBinOutput/` |
+| `counts.excel.rows` | 79,807 | rows in those files |
+| `counts.textMap.<LANG>` | table below | strings per language |
+| `counts.binOutput.files` | 29,414 | files in `BinOutput/` |
+| `counts.binOutput.bytes` | 576,382,594 (576 MB) | size of those files |
+
+| Language | File | Strings |
+|---|---|---|
+| `CHS` | `TextMap/TextMapCHS.json` | 129,154 |
+| `CHT` | `TextMap/TextMapCHT.json` | 117,488 |
+| `DE` | `TextMap/TextMapDE.json` | 117,469 |
+| `EN` | `TextMap/TextMapEN.json` | 129,005 |
+| `ES` | `TextMap/TextMapES.json` | 117,557 |
+| `FR` | `TextMap/TextMapFR.json` | 118,166 |
+| `ID` | `TextMap/TextMapID.json` | 118,171 |
+| `IT` | `TextMap/TextMapIT.json` | 117,539 |
+| `JP` | `TextMap/TextMapJP.json` | 129,021 |
+| `KR` | `TextMap/TextMapKR.json` | 117,476 |
+| `PT` | `TextMap/TextMapPT.json` | 117,487 |
+| `RU` | `TextMap/TextMapRU.json` | 118,170 |
+| `TH` | `TextMap/TextMapTH.json` | 118,227 |
+| `TR` | `TextMap/TextMapTR.json` | 117,484 |
+| `VI` | `TextMap/TextMapVI.json` | 117,501 |
+
 ## Layout
 
-| Directory | Contents |
+| Path | Contents |
 |---|---|
-| `ExcelBinOutput/` | All non-empty ExcelData tables from `ed.obb` (724 tables, 79,801 rows) decoded with C# field names and types |
-| `TextMap/` | Localized string tables across all 15 languages (`CHS`, `CHT`, `DE`, `EN`, `ES`, `FR`, `ID`, `IT`, `JP`, `KR`, `PT`, `RU`, `TH`, `TR`, `VI`), keyed by `TextMap` hash |
-| `BinOutput/` | JSON/SRT/TXT configs from `MiHoYoBinData` (`Json/`, `AI/`, `ActionTimeline/`, `Ability/`, `Query/`, `FishCfg/`, `EntityBlueprint/`, `GamePlayEntity/`, `Blackboard/`, `ConfigVarTemplates/`, `Srt/`, etc.; excludes `PerformLipData/`) |
-| `version.json` | Build, data/resource/silence revisions, and table/file counts for the current snapshot |
+| `ExcelBinOutput/<Class>.json` | 724 non-empty ExcelData tables (79,807 rows), one JSON array of row objects per client class |
+| `TextMap/TextMap<LANG>.json` | the text of one language, keyed by TextMap hash; 15 languages: `CHS`, `CHT`, `DE`, `EN`, `ES`, `FR`, `ID`, `IT`, `JP`, `KR`, `PT`, `RU`, `TH`, `TR`, `VI` |
+| `BinOutput/<path>` | 29,414 JSON, SRT and TXT configs from the client's data bundle, at their client path without the leading `Data/`; lip-sync data (`PerformLipData/`) is left out |
+| `version.json` | build, revisions and counts of this snapshot (above) |
 
-## Notes
+### ExcelBinOutput
 
-- Text references in `ExcelBinOutput/` (`textid_*` and `*TextMapHash`) are `uint32` keys into `TextMap/TextMap<LANG>.json`.
-- No game binaries, textures, audio, or personal data are included — structured text/JSON game configuration data only.
+- Column names are the names of the client's own getters.
+- Rows are sparse: a cell that holds its default value is left out of the row. Read a missing column as its default (0, false, an empty string or list).
+- Duplicate rows (the same id twice) are kept, in file order. The client reads them in order, so the last one wins.
+- Some string columns hold Chinese design notes written by the developers, not text players see.
+
+### TextMap
+
+- Keys are the decimal form of a 32-bit TextMap hash; values are the text. Empty texts are left out, so a hash can have text in one language and none in another.
+- `textid_*` columns hold the hash as a number: look up `str(row["textid_name"])`.
+- Some string columns hold a text key (for example `ActivityBanner_BeforeStart`) instead. Its hash is Java's `String.hashCode` over the key's UTF-8 bytes, read as an unsigned 32-bit number.
+
+## Using the data
+
+The latest snapshot without the history:
+
+```sh
+git clone --depth 1 https://github.com/devilr33f/CozyGameData.git
+```
+
+Only the folders you need, here the tables and the text (`README.md` and `version.json` always come along):
+
+```sh
+git clone --depth 1 --filter=blob:none --sparse https://github.com/devilr33f/CozyGameData.git
+cd CozyGameData
+git sparse-checkout set ExcelBinOutput TextMap
+```
+
+- Most of a full checkout is `BinOutput/`: 576 MB in 29,414 files. The sparse checkout above leaves it out.
+- On Windows, a clone in a deep folder can pass the 260-character path limit in `BinOutput/`. Clone into a short path, run `git config --global core.longpaths true` before cloning, or leave `BinOutput/` out.
+- The text of a table row, in Python:
+
+```python
+import json
+
+def load(path):
+    with open(path, encoding="utf-8") as f:
+        return json.load(f)
+
+def text_hash(key):  # for string columns that hold a text key
+    h = 0
+    for b in key.encode("utf-8"):
+        h = (h * 31 + b) & 0xFFFFFFFF
+    return h
+
+text = load("TextMap/TextMapEN.json")
+for row in load("ExcelBinOutput/BBuffCfg.json"):
+    print(row.get("id", 0), text.get(str(row.get("textid_buffname", 0))))
+print(text.get(str(text_hash("ActivityBanner_BeforeStart"))))
+```
+
+## Known key collisions
+
+The client finds a `BinOutput/` file by a 32-bit key of its path. In this snapshot, these files share their key with another file of the client's data bundle; each was checked by hand:
+
+| File | Note |
+|---|---|
+| `BinOutput/Json/Performance/11010082304.json` | key b2cc37ff shared with a Japanese PerformLipData file |
+| `BinOutput/Json/Performance/11010133056.json` | key 07092998 shared with a binary lip-sync blob in a later shard |
+
+Tools that read the bundle themselves and keep the last entry per key get another file, or none, at these paths; the files here match their paths. A new collision stops the automatic publish until someone checks it.
 
 ## Disclaimer & DMCA
 

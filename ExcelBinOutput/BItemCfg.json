@@ -20880,13 +20880,14 @@
     "stacknum": 1,
     "icon": "UISprite/Load/Item/20001_Item_3SpecialTool_muzhichanzi_s",
     "tooltableicon": "UISprite/Load/Item/20001_Item_3SpecialTool_muzhichanzi_b",
+    "optiontype": 1064,
     "price": 10,
     "rank": 1,
     "bagtype": 6,
     "textid_getpath": 0,
     "textid_getdescribe": 0,
     "textid_itemdescribe": 3873305888,
-    "forbiddenactionsid": 7
+    "forbiddenactionsid": 16
   },
   {
     "id": 20003,
@@ -20897,13 +20898,14 @@
     "stacknum": 1,
     "icon": "UISprite/Load/Item/20003_Item_1tool_diaogan_zhanshi_s",
     "tooltableicon": "UISprite/Load/Item/20003_Item_1tool_diaogan_zhanshi_b",
+    "optiontype": 1064,
     "price": 10,
     "rank": 1,
     "bagtype": 6,
     "textid_getpath": 0,
     "textid_getdescribe": 0,
     "textid_itemdescribe": 3873305890,
-    "forbiddenactionsid": 7
+    "forbiddenactionsid": 16
   },
   {
     "id": 20004,
@@ -20914,13 +20916,14 @@
     "stacknum": 1,
     "icon": "UISprite/Load/Item/20004_Item_1tool_ganhaiqian_s",
     "tooltableicon": "UISprite/Load/Item/20004_Item_1tool_ganhaiqian_b",
+    "optiontype": 1064,
     "price": 10,
     "rank": 1,
     "bagtype": 6,
     "textid_getpath": 0,
     "textid_getdescribe": 0,
     "textid_itemdescribe": 3873305891,
-    "forbiddenactionsid": 7
+    "forbiddenactionsid": 16
   },
   {
     "id": 20005,
@@ -20931,13 +20934,14 @@
     "stacknum": 1,
     "icon": "UISprite/Load/Item/20005_Item_3SpecialTool_mubingbucongwang_s",
     "tooltableicon": "UISprite/Load/Item/20005_Item_3SpecialTool_mubingbucongwang_b",
+    "optiontype": 1064,
     "price": 10,
     "rank": 1,
     "bagtype": 6,
     "textid_getpath": 0,
     "textid_getdescribe": 0,
     "textid_itemdescribe": 3873305892,
-    "forbiddenactionsid": 7
+    "forbiddenactionsid": 16
   },
   {
     "id": 20006,
@@ -20948,13 +20952,14 @@
     "stacknum": 1,
     "icon": "UISprite/Load/Item/20006_Item_3SpecialTool_mubinggaofu_s",
     "tooltableicon": "UISprite/Load/Item/20006_Item_3SpecialTool_mubinggaofu_b",
+    "optiontype": 1064,
     "price": 10,
     "rank": 1,
     "bagtype": 6,
     "textid_getpath": 0,
     "textid_getdescribe": 0,
     "textid_itemdescribe": 3873305893,
-    "forbiddenactionsid": 7
+    "forbiddenactionsid": 16
   },
   {
     "id": 20007,
@@ -21011,14 +21016,14 @@
     "stacknum": 1,
     "icon": "UISprite/Load/Item/20014_Item_1tool_sashuitong_s",
     "tooltableicon": "UISprite/Load/Item/20014_Item_1tool_sashuitong_b",
-    "optiontype": 1002,
+    "optiontype": 1064,
     "price": 10,
     "rank": 1,
     "bagtype": 6,
     "textid_getpath": 0,
     "textid_getdescribe": 0,
     "textid_itemdescribe": 3873305922,
-    "forbiddenactionsid": 7
+    "forbiddenactionsid": 16
   },
   {
     "id": 20015,
@@ -21029,14 +21034,14 @@
     "stacknum": 1,
     "icon": "UISprite/Load/Item/20015_Item_1Tool_guntongshua_s",
     "tooltableicon": "UISprite/Load/Item/20015_Item_1Tool_guntongshua_b",
-    "optiontype": 1002,
+    "optiontype": 1064,
     "price": 10,
     "rank": 1,
     "bagtype": 6,
     "textid_getpath": 0,
     "textid_getdescribe": 0,
     "textid_itemdescribe": 3873305923,
-    "forbiddenactionsid": 7
+    "forbiddenactionsid": 16
   },
   {
     "id": 20033,
@@ -21433,15 +21438,6 @@
   {
     "id": 20098,
     "stacknum": 99,
-    "icon": "UISprite/Load/Item/Cloud",
-    "tooltableicon": "UISprite/Load/Item/Cloud",
-    "textid_getpath": 0,
-    "textid_getdescribe": 0,
-    "textid_itemdescribe": 3873306174
-  },
-  {
-    "id": 20098,
-    "stacknum": 99,
     "icon": "UISprite/Load/Item/50276_Env_4Grass_huangzacao_s",
     "tooltableicon": "UISprite/Load/Item/50276_Env_4Grass_huangzacao_b",
     "bagtype": 2,
@@ -21449,6 +21445,15 @@
     "textid_getdescribe": 0,
     "textid_itemdescribe": 3873306174,
     "forbiddenactionsid": 1
+  },
+  {
+    "id": 20098,
+    "stacknum": 99,
+    "icon": "UISprite/Load/Item/Cloud",
+    "tooltableicon": "UISprite/Load/Item/Cloud",
+    "textid_getpath": 0,
+    "textid_getdescribe": 0,
+    "textid_itemdescribe": 3873306174
   },
   {
     "id": 20106,
@@ -21710,13 +21715,14 @@
     "stacknum": 1,
     "icon": "UISprite/Load/Item/20001_Item_102Shovel_chanziskin01_s",
     "tooltableicon": "UISprite/Load/Item/20001_Item_102Shovel_chanziskin01_b",
+    "optiontype": 1064,
     "price": 10,
     "rank": 1,
     "bagtype": 30,
     "textid_getpath": 0,
     "textid_getdescribe": 0,
     "textid_itemdescribe": 3873340483,
-    "forbiddenactionsid": 7
+    "forbiddenactionsid": 16
   },
   {
     "id": 21501,
@@ -21727,13 +21733,14 @@
     "stacknum": 1,
     "icon": "UISprite/Load/Item/20003_Item_103Fishploe_diaoganskin01_s",
     "tooltableicon": "UISprite/Load/Item/20003_Item_103Fishploe_diaoganskin01_b",
+    "optiontype": 1064,
     "price": 10,
     "rank": 1,
     "bagtype": 30,
     "textid_getpath": 0,
     "textid_getdescribe": 0,
     "textid_itemdescribe": 3873340484,
-    "forbiddenactionsid": 7
+    "forbiddenactionsid": 16
   },
   {
     "id": 21502,
@@ -21744,13 +21751,14 @@
     "stacknum": 1,
     "icon": "UISprite/Load/Item/20004_Item_104Pliers_ganhaiqianskin01_s",
     "tooltableicon": "UISprite/Load/Item/20004_Item_104Pliers_ganhaiqianskin01_b",
+    "optiontype": 1064,
     "price": 10,
     "rank": 1,
     "bagtype": 30,
     "textid_getpath": 0,
     "textid_getdescribe": 0,
     "textid_itemdescribe": 3873340485,
-    "forbiddenactionsid": 7
+    "forbiddenactionsid": 16
   },
   {
     "id": 21503,
@@ -21761,13 +21769,14 @@
     "stacknum": 1,
     "icon": "UISprite/Load/Item/20005_Item_105InsectNet_buchongwangskin01_s",
     "tooltableicon": "UISprite/Load/Item/20005_Item_105InsectNet_buchongwangskin01_b",
+    "optiontype": 1064,
     "price": 10,
     "rank": 1,
     "bagtype": 30,
     "textid_getpath": 0,
     "textid_getdescribe": 0,
     "textid_itemdescribe": 3873340486,
-    "forbiddenactionsid": 7
+    "forbiddenactionsid": 16
   },
   {
     "id": 21504,
@@ -21778,13 +21787,14 @@
     "stacknum": 1,
     "icon": "UISprite/Load/Item/20014_Item_109WaterBucket_sashuitongskin01_s",
     "tooltableicon": "UISprite/Load/Item/20014_Item_109WaterBucket_sashuitongskin01_b",
+    "optiontype": 1064,
     "price": 10,
     "rank": 1,
     "bagtype": 30,
     "textid_getpath": 0,
     "textid_getdescribe": 0,
     "textid_itemdescribe": 3873340487,
-    "forbiddenactionsid": 7
+    "forbiddenactionsid": 16
   },
   {
     "id": 21505,
@@ -21795,13 +21805,14 @@
     "stacknum": 1,
     "icon": "UISprite/Load/Item/21505_P_tools_9805xingyebuchongwang_s",
     "tooltableicon": "UISprite/Load/Item/21505_P_tools_9805xingyebuchongwang_b",
+    "optiontype": 1064,
     "price": 10,
     "rank": 2,
     "bagtype": 30,
     "textid_getpath": 0,
     "textid_getdescribe": 0,
     "textid_itemdescribe": 3873340488,
-    "forbiddenactionsid": 13
+    "forbiddenactionsid": 16
   },
   {
     "id": 21506,
@@ -21812,13 +21823,14 @@
     "stacknum": 1,
     "icon": "UISprite/Load/Item/21506_P_tools_9802xingyechanzi_s",
     "tooltableicon": "UISprite/Load/Item/21506_P_tools_9802xingyechanzi_b",
+    "optiontype": 1064,
     "price": 10,
     "rank": 2,
     "bagtype": 30,
     "textid_getpath": 0,
     "textid_getdescribe": 0,
     "textid_itemdescribe": 3873340489,
-    "forbiddenactionsid": 13
+    "forbiddenactionsid": 16
   },
   {
     "id": 21995,
@@ -44478,6 +44490,8 @@
     "stacknum": 1,
     "icon": "UISprite/Load/Item/Cloud",
     "tooltableicon": "UISprite/Load/Item/Cloud",
+    "bagtype": 5,
+    "isshowinpage": 1,
     "textid_getpath": 0,
     "textid_getdescribe": 0,
     "textid_itemdescribe": 3877003137,
@@ -44488,8 +44502,6 @@
     "stacknum": 1,
     "icon": "UISprite/Load/Item/Cloud",
     "tooltableicon": "UISprite/Load/Item/Cloud",
-    "bagtype": 5,
-    "isshowinpage": 1,
     "textid_getpath": 0,
     "textid_getdescribe": 0,
     "textid_itemdescribe": 3877003137,
@@ -44500,6 +44512,8 @@
     "stacknum": 1,
     "icon": "UISprite/Load/Item/Cloud",
     "tooltableicon": "UISprite/Load/Item/Cloud",
+    "bagtype": 5,
+    "isshowinpage": 1,
     "textid_getpath": 0,
     "textid_getdescribe": 0,
     "textid_itemdescribe": 3877003138,
@@ -44510,8 +44524,6 @@
     "stacknum": 1,
     "icon": "UISprite/Load/Item/Cloud",
     "tooltableicon": "UISprite/Load/Item/Cloud",
-    "bagtype": 5,
-    "isshowinpage": 1,
     "textid_getpath": 0,
     "textid_getdescribe": 0,
     "textid_itemdescribe": 3877003138,
@@ -54914,13 +54926,14 @@
     "stacknum": 1,
     "icon": "UISprite/Load/Item/61386_P_tools_9801huijinggaofu_s",
     "tooltableicon": "UISprite/Load/Item/61386_P_tools_9801huijinggaofu_b",
+    "optiontype": 1064,
     "price": 10,
     "rank": 2,
     "bagtype": 30,
     "textid_getpath": 0,
     "textid_getdescribe": 0,
     "textid_itemdescribe": 3877032899,
-    "forbiddenactionsid": 13
+    "forbiddenactionsid": 16
   },
   {
     "id": 61387,
@@ -55800,13 +55813,14 @@
     "stacknum": 1,
     "icon": "UISprite/Load/Item/61445_P_tools_9806huatiansashuitong_s",
     "tooltableicon": "UISprite/Load/Item/61445_P_tools_9806huatiansashuitong_b",
+    "optiontype": 1064,
     "price": 10,
     "rank": 2,
     "bagtype": 30,
     "textid_getpath": 0,
     "textid_getdescribe": 0,
     "textid_itemdescribe": 3877033735,
-    "forbiddenactionsid": 13
+    "forbiddenactionsid": 16
   },
   {
     "id": 61446,
@@ -55862,13 +55876,14 @@
     "stacknum": 1,
     "icon": "UISprite/Load/Item/61449_P_tools_9801huatiangaofu_s",
     "tooltableicon": "UISprite/Load/Item/61449_P_tools_9801huatiangaofu_b",
+    "optiontype": 1064,
     "price": 10,
     "rank": 2,
     "bagtype": 30,
     "textid_getpath": 0,
     "textid_getdescribe": 0,
     "textid_itemdescribe": 3877033739,
-    "forbiddenactionsid": 13
+    "forbiddenactionsid": 16
   },
   {
     "id": 61450,
