@@ -1,14 +1,14 @@
 {
   "build": 6985807,
   "dataBranch": "live_1.0",
-  "dataRevision": 1776507,
-  "dataSuffix": "fbb900c14a",
+  "dataRevision": 1780800,
+  "dataSuffix": "743e0dcc3b",
   "resBranch": "live_1.0",
-  "resRevision": 1774066,
-  "resSuffix": "a331b94cdc",
+  "resRevision": 1780800,
+  "resSuffix": "743e0dcc3b",
   "silenceBranch": "live_1.0",
-  "silenceRevision": 1776507,
-  "silenceSuffix": "fbb900c14a",
+  "silenceRevision": 1780800,
+  "silenceSuffix": "743e0dcc3b",
   "counts": {
     "excel": {
       "tables": 724,
