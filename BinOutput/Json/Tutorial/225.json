@@ -67,7 +67,7 @@
         "$values": [
           {
             "$type": "miHoYo.HYG.Tutorial.TutorialTaskFilterData, Assembly-CSharp",
-            "taskId": 6007,
+            "taskId": 4238,
             "state": 2,
             "isNot": false
           }

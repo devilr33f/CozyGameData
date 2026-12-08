@@ -3598,11 +3598,11 @@
                 "durationMap": null,
                 "chatType": 0
               },
-              "content": "{A笑眯眯}不过今天不同，今天是星栖日，\n所以，要一起“好好休息、尽情放松”哦，\n<style=PlayerName>{me}</style>！",
+              "content": "{A笑眯眯}不过今天不同，今天是星栖日，\n所以，要一起“好好休息、尽情放松”哦！",
               "content_l10n": {
                 "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
                 "textId": "Performance_1000030002_4258641314_content",
-                "value": "{A笑眯眯}不过今天不同，今天是星栖日，\n所以，要一起“好好休息、尽情放松”哦，\n<style=PlayerName>{me}</style>！",
+                "value": "{A笑眯眯}不过今天不同，今天是星栖日，\n所以，要一起“好好休息、尽情放松”哦！",
                 "duration": null,
                 "durationMap": null,
                 "chatType": 0

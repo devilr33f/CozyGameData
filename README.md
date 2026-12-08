@@ -7,7 +7,7 @@ Game data of the **Petit Planet** client (`live_1.0`), exported automatically by
 
 No licence is granted for the game data: it belongs to its owners. No game binaries, textures, audio, or personal data are included — structured text/JSON game configuration data only.
 
-This snapshot: **`6985807-d1780800-r1781420`** (client build 6985807, data revision 1780800, resource revision 1781420).
+This snapshot: **`6985807-d1783015-r1781420`** (client build 6985807, data revision 1783015, resource revision 1781420).
 
 ## Updates
 
@@ -15,7 +15,7 @@ Starcove's pipeline checks the game's launcher and dispatch servers every 30 min
 
 ### Version key
 
-`<build>-d<dataRevision>-r<resRevision>`, for example `6985807-d1780800-r1781420`:
+`<build>-d<dataRevision>-r<resRevision>`, for example `6985807-d1783015-r1781420`:
 
 | Part | What it is |
 |---|---|
@@ -30,14 +30,14 @@ A new revision on either track is a new key. The silence track is not part of th
 | Field | This snapshot | What it is |
 |---|---|---|
 | `build` | 6985807 | client build |
-| `dataBranch`, `dataRevision`, `dataSuffix` | `live_1.0`, 1780800, `743e0dcc3b` | design-data track: branch, revision, suffix |
+| `dataBranch`, `dataRevision`, `dataSuffix` | `live_1.0`, 1783015, `f8861c97b1` | design-data track: branch, revision, suffix |
 | `resBranch`, `resRevision`, `resSuffix` | `live_1.0`, 1781420, `e681122731` | resource track: branch, revision, suffix |
-| `silenceBranch`, `silenceRevision`, `silenceSuffix` | `live_1.0`, 1780800, `743e0dcc3b` | silence track: branch, revision, suffix |
+| `silenceBranch`, `silenceRevision`, `silenceSuffix` | `live_1.0`, 1783015, `f8861c97b1` | silence track: branch, revision, suffix |
 | `counts.excel.tables` | 724 | files in `ExcelBinOutput/` |
 | `counts.excel.rows` | 79,807 | rows in those files |
 | `counts.textMap.<LANG>` | table below | strings per language |
 | `counts.binOutput.files` | 29,414 | files in `BinOutput/` |
-| `counts.binOutput.bytes` | 576,382,594 (576 MB) | size of those files |
+| `counts.binOutput.bytes` | 576,409,982 (576 MB) | size of those files |
 
 | Language | File | Strings |
 |---|---|---|

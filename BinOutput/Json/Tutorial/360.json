@@ -12,8 +12,8 @@
       {
         "$type": "miHoYo.HYG.Tutorial.TutorialTrackingPointEntry, Assembly-CSharp",
         "trackingPointId": 3179300268,
-        "pendingTriggerFrames": 60,
-        "delayTriggerFrames": 3,
+        "pendingTriggerFrames": 10,
+        "delayTriggerFrames": 1,
         "trackingData": {
           "$type": "miHoYo.HYG.Tutorial.TutorialTrackingPointDataForPage, Assembly-CSharp",
           "pageHash": 2788530902
@@ -22,8 +22,8 @@
       {
         "$type": "miHoYo.HYG.Tutorial.TutorialTrackingPointEntry, Assembly-CSharp",
         "trackingPointId": 4057937937,
-        "pendingTriggerFrames": 120,
-        "delayTriggerFrames": 3,
+        "pendingTriggerFrames": 10,
+        "delayTriggerFrames": 1,
         "trackingData": {
           "$type": "miHoYo.HYG.Tutorial.TutorialTrackingPointDataForItemAdd, Assembly-CSharp",
           "itemConfigId": 90046
@@ -113,6 +113,7 @@
       }
     ]
   },
+  "requireSecondRapidExit": false,
   "NewNodesPlaceholder": {
     "$type": "miHoYo.HYG.Tutorial.CfgTutorialNodeBase[], Assembly-CSharp",
     "$values": [
@@ -148,14 +149,13 @@
                 "ConfigVar": {
                   "$type": "miHoYo.HYG.DataSharing.ConfigVarIsLocalPlayerInActivityPlayerList, Assembly-CSharp",
                   "_activityId": {
-                    "$type": "miHoYo.HYG.DataSharing.ConfigVarGetCurSceneActivityId, Assembly-CSharp",
-                    "Override": false,
-                    "OverrideValue": false
-                  },
-                  "Override": false,
-                  "OverrideValue": false
+                    "$type": "miHoYo.HYG.DataSharing.ConfigVarGetCurSceneActivityId, Assembly-CSharp"
+                  }
                 }
               }
+            },
+            {
+              "$type": "miHoYo.HYG.Tutorial.TutorialQueryPlayerFree, Assembly-CSharp"
             }
           ]
         },
@@ -187,6 +187,32 @@
               "textId": null
             },
             "orientation": 0
+          },
+          "showFreeTip": false,
+          "freeTipData": {
+            "$type": "miHoYo.HYG.Tutorial.FreeTipData, Assembly-CSharp",
+            "showHeadIcon": false,
+            "icon": null,
+            "tip": {
+              "$type": "miHoYo.HYG.Localization.TextMapContent, Assembly-CSharp",
+              "effects": null,
+              "textId": null
+            },
+            "dir": 0,
+            "showSubTip": false,
+            "subTipData": {
+              "$type": "miHoYo.HYG.Tutorial.TutorialSubTipData, Assembly-CSharp",
+              "tip": {
+                "$type": "miHoYo.HYG.Localization.TextMapContent, Assembly-CSharp",
+                "effects": null,
+                "textId": null
+              },
+              "orientation": 0
+            },
+            "framePosOffset": {
+              "x": 0.0,
+              "y": 0.0
+            }
           },
           "blockScroll": false,
           "blockClick": false,
@@ -485,6 +511,32 @@
             },
             "orientation": 0
           },
+          "showFreeTip": false,
+          "freeTipData": {
+            "$type": "miHoYo.HYG.Tutorial.FreeTipData, Assembly-CSharp",
+            "showHeadIcon": false,
+            "icon": null,
+            "tip": {
+              "$type": "miHoYo.HYG.Localization.TextMapContent, Assembly-CSharp",
+              "effects": null,
+              "textId": null
+            },
+            "dir": 0,
+            "showSubTip": false,
+            "subTipData": {
+              "$type": "miHoYo.HYG.Tutorial.TutorialSubTipData, Assembly-CSharp",
+              "tip": {
+                "$type": "miHoYo.HYG.Localization.TextMapContent, Assembly-CSharp",
+                "effects": null,
+                "textId": null
+              },
+              "orientation": 0
+            },
+            "framePosOffset": {
+              "x": 0.0,
+              "y": 0.0
+            }
+          },
           "blockScroll": true,
           "blockClick": false,
           "hideBg": false,
@@ -602,6 +654,32 @@
               "textId": null
             },
             "orientation": 0
+          },
+          "showFreeTip": false,
+          "freeTipData": {
+            "$type": "miHoYo.HYG.Tutorial.FreeTipData, Assembly-CSharp",
+            "showHeadIcon": false,
+            "icon": null,
+            "tip": {
+              "$type": "miHoYo.HYG.Localization.TextMapContent, Assembly-CSharp",
+              "effects": null,
+              "textId": null
+            },
+            "dir": 0,
+            "showSubTip": false,
+            "subTipData": {
+              "$type": "miHoYo.HYG.Tutorial.TutorialSubTipData, Assembly-CSharp",
+              "tip": {
+                "$type": "miHoYo.HYG.Localization.TextMapContent, Assembly-CSharp",
+                "effects": null,
+                "textId": null
+              },
+              "orientation": 0
+            },
+            "framePosOffset": {
+              "x": 0.0,
+              "y": 0.0
+            }
           },
           "blockScroll": false,
           "blockClick": false,
@@ -888,6 +966,32 @@
             },
             "orientation": 0
           },
+          "showFreeTip": false,
+          "freeTipData": {
+            "$type": "miHoYo.HYG.Tutorial.FreeTipData, Assembly-CSharp",
+            "showHeadIcon": false,
+            "icon": null,
+            "tip": {
+              "$type": "miHoYo.HYG.Localization.TextMapContent, Assembly-CSharp",
+              "effects": null,
+              "textId": null
+            },
+            "dir": 0,
+            "showSubTip": false,
+            "subTipData": {
+              "$type": "miHoYo.HYG.Tutorial.TutorialSubTipData, Assembly-CSharp",
+              "tip": {
+                "$type": "miHoYo.HYG.Localization.TextMapContent, Assembly-CSharp",
+                "effects": null,
+                "textId": null
+              },
+              "orientation": 0
+            },
+            "framePosOffset": {
+              "x": 0.0,
+              "y": 0.0
+            }
+          },
           "blockScroll": false,
           "blockClick": false,
           "hideBg": false,
@@ -1020,7 +1124,7 @@
             "y": 2896.0
           },
           "guid": "b728c3ed-77f2-427e-b1e6-9c3a6c811c27",
-          "comment": "",
+          "comment": "坐下不触发",
           "locked": false,
           "collapse": false
         },

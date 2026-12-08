@@ -19,7 +19,7 @@
   },
   "FinishConditionTree": {
     "childList": {
-      "operator": 0,
+      "operator": 1,
       "isNot": false,
       "nodeList": [
         {
@@ -41,6 +41,21 @@
               "onlyInSelfWorld": true
             },
             "detailCase": 20044
+          },
+          "detailCase": 2
+        },
+        {
+          "leaf": {
+            "isNot": false,
+            "thresh": 0,
+            "isNeedInit": false,
+            "forceBacktrackOnRegister": false,
+            "taskStage": {
+              "taskId": 3009,
+              "stepId": 0,
+              "onlyInSelfWorld": false
+            },
+            "detailCase": 10014
           },
           "detailCase": 2
         }
@@ -168,11 +183,30 @@
   "lockDatas": [],
   "entitySpawnInfos": null,
   "clientEffects": [],
-  "finishconditionteackinfohash": -1934620869,
+  "finishconditionteackinfohash": 1749419018,
   "finishConditionTrackingTree": {
     "operation": true,
     "numType": 1,
     "lstTrackingDes": [
+      {
+        "$type": "ConditionTrackingNode, Assembly-CSharp",
+        "conditionDes_l10n": null,
+        "conditionDes": null,
+        "isShowPlan": false,
+        "planStr_l10n": null,
+        "isShowIcon": false,
+        "isShowBagHasNum": false,
+        "itemId": 0,
+        "isShowTrackInfo": false,
+        "isEmpty": true,
+        "isOpenOwnerLock": false,
+        "trackinginfo": null,
+        "tutorialModuleId": 0,
+        "tutorialGroupId": 0,
+        "tutorialId": 0,
+        "isCompleted": null,
+        "trackingDesType": 2
+      },
       {
         "$type": "ConditionTrackingNode, Assembly-CSharp",
         "conditionDes_l10n": null,

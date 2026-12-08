@@ -147,7 +147,7 @@
     "configs": null,
     "noSharingKeys": null
   },
-  "nodesHash": -2019596417,
+  "nodesHash": -2028479628,
   "_nodes": {
     "$type": "System.Collections.Generic.List`1[[miHoYo.HYG.Scripting.Node, Assembly-CSharp]], mscorlib",
     "$values": [
@@ -1148,6 +1148,27 @@
         "Guid": 4293689238
       },
       {
+        "$type": "miHoYo.HYG.Scripting.BranchNode, Assembly-CSharp",
+        "outExecTrue": {
+          "$type": "miHoYo.HYG.Scripting.OutExecPort, Assembly-CSharp",
+          "Guid": 3847291052
+        },
+        "outExecFalse": {
+          "$type": "miHoYo.HYG.Scripting.OutExecPort, Assembly-CSharp",
+          "Guid": 3847291053
+        },
+        "inDataCondition": {
+          "$type": "miHoYo.HYG.Scripting.InDataPortWithField`1[[System.Boolean, mscorlib]], Assembly-CSharp",
+          "_value": false,
+          "Guid": 3847291054
+        },
+        "inExec": {
+          "$type": "miHoYo.HYG.Scripting.InExecPort, Assembly-CSharp",
+          "Guid": 3847291055
+        },
+        "Guid": 3847291051
+      },
+      {
         "$type": "miHoYo.HYG.Entities.TaskCheckTaskStatePureNode, Assembly-CSharp",
         "autoGenResult": {
           "$type": "miHoYo.HYG.Scripting.OutDataPort`1[[System.Boolean, mscorlib]], Assembly-CSharp",
@@ -1570,8 +1591,26 @@
       },
       {
         "$type": "miHoYo.HYG.FGraph.FasterGraphEdge, FGraphAsm",
-        "inputPort": 1595411563,
+        "inputPort": 3847291055,
         "outputPort": 3937339237,
+        "castHint": null
+      },
+      {
+        "$type": "miHoYo.HYG.FGraph.FasterGraphEdge, FGraphAsm",
+        "inputPort": 1595411563,
+        "outputPort": 3847291052,
+        "castHint": null
+      },
+      {
+        "$type": "miHoYo.HYG.FGraph.FasterGraphEdge, FGraphAsm",
+        "inputPort": 3583800769,
+        "outputPort": 3847291053,
+        "castHint": null
+      },
+      {
+        "$type": "miHoYo.HYG.FGraph.FasterGraphEdge, FGraphAsm",
+        "inputPort": 3847291054,
+        "outputPort": 2188339891,
         "castHint": null
       },
       {
@@ -1604,8 +1643,8 @@
           "guid": 1189756721,
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
-            "x": 0.0,
-            "y": 0.0
+            "x": -0.8,
+            "y": 398.400024
           },
           "comment": null,
           "commentHeight": 0.0,
@@ -1616,7 +1655,7 @@
           "guid": 1567942445,
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
-            "x": 7829.5,
+            "x": 7829.6,
             "y": 0.0
           },
           "comment": null,
@@ -1628,7 +1667,7 @@
           "guid": 81865795,
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
-            "x": 1289.5,
+            "x": 1289.6,
             "y": 0.0
           },
           "comment": "",
@@ -1652,7 +1691,7 @@
           "guid": 3297869157,
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
-            "x": 1490.0,
+            "x": 1490.4,
             "y": 744.0
           },
           "comment": null,
@@ -1664,7 +1703,7 @@
           "guid": 1164384844,
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
-            "x": 1267.0,
+            "x": 1267.2,
             "y": 372.0
           },
           "comment": null,
@@ -1676,8 +1715,8 @@
           "guid": 4197725770,
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
-            "x": 1084.5,
-            "y": 969.0
+            "x": 1084.8,
+            "y": 969.600037
           },
           "comment": null,
           "commentHeight": 0.0,
@@ -1688,8 +1727,8 @@
           "guid": 3516910401,
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
-            "x": 1530.5,
-            "y": 969.0
+            "x": 1530.4,
+            "y": 969.600037
           },
           "comment": null,
           "commentHeight": 0.0,
@@ -1700,7 +1739,7 @@
           "guid": 967484539,
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
-            "x": 4727.5,
+            "x": 4727.2,
             "y": 0.0
           },
           "comment": "",
@@ -1724,7 +1763,7 @@
           "guid": 1457738269,
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
-            "x": 3105.5,
+            "x": 3105.6,
             "y": 0.0
           },
           "comment": "",
@@ -1736,7 +1775,7 @@
           "guid": 2416413250,
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
-            "x": 3065.0,
+            "x": 3064.8,
             "y": 204.0
           },
           "comment": "",
@@ -1748,7 +1787,7 @@
           "guid": 1199346581,
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
-            "x": 2043.5,
+            "x": 2043.2,
             "y": 0.0
           },
           "comment": "",
@@ -1760,8 +1799,8 @@
           "guid": 3520846093,
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
-            "x": 2043.5,
-            "y": 429.0
+            "x": 2043.2,
+            "y": 429.6
           },
           "comment": null,
           "commentHeight": 0.0,
@@ -1772,7 +1811,7 @@
           "guid": 1148723810,
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
-            "x": 2003.0,
+            "x": 2003.2,
             "y": 204.0
           },
           "comment": null,
@@ -1784,7 +1823,7 @@
           "guid": 178453018,
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
-            "x": 2574.5,
+            "x": 2574.4,
             "y": 0.0
           },
           "comment": "",
@@ -1796,7 +1835,7 @@
           "guid": 344089556,
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
-            "x": 3636.5,
+            "x": 3636.8,
             "y": 0.0
           },
           "comment": "",
@@ -1844,8 +1883,8 @@
           "guid": 2282470068,
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
-            "x": 7829.5,
-            "y": 225.0
+            "x": 7829.6,
+            "y": 225.599991
           },
           "comment": "",
           "commentHeight": 0.0,
@@ -1857,7 +1896,7 @@
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
             "x": 6292.0,
-            "y": 245.0
+            "y": 245.599991
           },
           "comment": "",
           "commentHeight": 0.0,
@@ -1868,7 +1907,7 @@
           "guid": 1982946242,
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
-            "x": 4237.0,
+            "x": 4236.8,
             "y": 0.0
           },
           "comment": null,
@@ -1880,7 +1919,7 @@
           "guid": 48934546,
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
-            "x": 8289.5,
+            "x": 8289.6,
             "y": 0.0
           },
           "comment": null,
@@ -1892,7 +1931,7 @@
           "guid": 2461461171,
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
-            "x": 2534.0,
+            "x": 2534.4,
             "y": 204.0
           },
           "comment": "",
@@ -1904,8 +1943,8 @@
           "guid": 3118301709,
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
-            "x": 7352.5,
-            "y": 639.0
+            "x": 7352.8,
+            "y": 639.2
           },
           "comment": "",
           "commentHeight": 0.0,
@@ -1917,7 +1956,7 @@
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
             "x": 7312.0,
-            "y": 267.0
+            "y": 267.2
           },
           "comment": "",
           "commentHeight": 0.0,
@@ -1928,7 +1967,7 @@
           "guid": 3608241195,
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
-            "x": 7339.0,
+            "x": 7339.2,
             "y": 0.0
           },
           "comment": "",
@@ -1940,8 +1979,8 @@
           "guid": 1225517985,
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
-            "x": 9785.5,
-            "y": 353.0
+            "x": 287.2,
+            "y": 662.4
           },
           "comment": "",
           "commentHeight": 0.0,
@@ -1973,10 +2012,22 @@
         },
         {
           "$type": "miHoYo.HYG.FGraph.FasterNodeEditorData, FGraphAsm",
+          "guid": 3847291051,
+          "pos": {
+            "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
+            "x": 576.0,
+            "y": 556.8
+          },
+          "comment": "",
+          "commentHeight": 0.0,
+          "foldout": false
+        },
+        {
+          "$type": "miHoYo.HYG.FGraph.FasterNodeEditorData, FGraphAsm",
           "guid": 778945038,
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
-            "x": 5841.0,
+            "x": 5840.8,
             "y": 204.0
           },
           "comment": "",
@@ -2000,7 +2051,7 @@
           "guid": 2526852459,
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
-            "x": 8757.5,
+            "x": 8757.6,
             "y": 0.0
           },
           "comment": null,
@@ -2012,7 +2063,7 @@
           "guid": 2948692231,
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
-            "x": 8775.5,
+            "x": 8775.2,
             "y": 204.0
           },
           "comment": null,
@@ -2024,8 +2075,8 @@
           "guid": 706251359,
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
-            "x": 8775.5,
-            "y": 387.0
+            "x": 8775.2,
+            "y": 387.2
           },
           "comment": null,
           "commentHeight": 0.0,
@@ -2036,7 +2087,7 @@
           "guid": 1653475758,
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
-            "x": 9225.5,
+            "x": 9225.6,
             "y": 0.0
           },
           "comment": "",
@@ -2048,8 +2099,8 @@
           "guid": 223097402,
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
-            "x": 9785.5,
-            "y": 0.0
+            "x": 9820.0,
+            "y": 180.0
           },
           "comment": "本能力已不再创建任何本地实体/球：露卡球的全部表现由玩家 ATL（Avatar_Player_PerformItem_LucaFruitInteract）承担，树上的真球由 lucaActivate 动画的 showball 事件刷出。此 OnDeactivate 入口保留为空，后续若再加演出实体请在这里兜底销毁（断线/打断时飞行任务不会走到 Destroy）。",
           "commentHeight": 80.0,
@@ -2158,8 +2209,8 @@
           },
           "size": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
-            "x": 480.0,
-            "y": 629.0
+            "x": 685.963,
+            "y": 944.380737
           }
         }
       ]

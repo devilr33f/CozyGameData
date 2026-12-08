@@ -1614,7 +1614,7 @@
         },
         "banPT": false,
         "positionInfo": null,
-        "_output": 114,
+        "_output": 170,
         "nodeId": 45,
         "index": 18,
         "parentIndex": 68,
@@ -1643,7 +1643,7 @@
         },
         "nodeId": 46,
         "index": 19,
-        "parentIndex": 262,
+        "parentIndex": 114,
         "Guid": "4d97fb6f-ccf2-4c21-a2df-0a7072cf708f"
       },
       {
@@ -4649,7 +4649,7 @@
         },
         "banPT": false,
         "positionInfo": null,
-        "_output": 114,
+        "_output": 170,
         "nodeId": 121,
         "index": 70,
         "parentIndex": 68,
@@ -7651,18 +7651,23 @@
             {
               "$type": "miHoYo.HYG.Performance.StringInOdinList, Assembly-CSharp",
               "content": "结束"
+            },
+            {
+              "$type": "miHoYo.HYG.Performance.StringInOdinList, Assembly-CSharp",
+              "content": "失败"
             }
           ]
         },
         "_branches": {
           "$type": "System.Int32[], mscorlib",
           "$values": [
-            170
+            19,
+            19
           ]
         },
         "nodeId": 178,
         "index": 114,
-        "parentIndex": 259,
+        "parentIndex": 262,
         "Guid": "54fb2681-8848-4df7-b1b9-92874f46c894"
       },
       {
@@ -9065,8 +9070,8 @@
         "_branches": {
           "$type": "System.Int32[], mscorlib",
           "$values": [
-            19,
-            -1
+            114,
+            114
           ]
         },
         "nodeId": 222,
@@ -9612,7 +9617,7 @@
         },
         "nodeId": 249,
         "index": 170,
-        "parentIndex": 114,
+        "parentIndex": 259,
         "Guid": "87a03fdf-c077-4294-9fdf-d6feb40498b4"
       },
       {
@@ -12290,8 +12295,8 @@
             "$type": "miHoYo.HYG.DataSharing.ConfigVarGetPerformanceTriggerConfigId, Assembly-CSharp"
           }
         },
-        "_successOut": 114,
-        "_failOut": 114,
+        "_successOut": 170,
+        "_failOut": 170,
         "nodeId": 376,
         "index": 259,
         "parentIndex": 76,
@@ -12356,7 +12361,7 @@
             "$type": "miHoYo.HYG.DataSharing.ConfigVarGetPerformanceTriggerConfigId, Assembly-CSharp"
           }
         },
-        "_successOut": 19,
+        "_successOut": 114,
         "_failOut": 148,
         "nodeId": 380,
         "index": 262,

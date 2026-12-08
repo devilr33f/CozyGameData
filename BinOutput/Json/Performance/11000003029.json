@@ -212,7 +212,7 @@
   },
   "selectItem_count": 0,
   "textNodeMaxIndex": 12,
-  "nodeMaxIndex": 61,
+  "nodeMaxIndex": 62,
   "testGMGroup": "",
   "desc": null,
   "NewNodesPlaceholder": {
@@ -607,7 +607,7 @@
         },
         "banPT": false,
         "positionInfo": null,
-        "_output": 9,
+        "_output": 26,
         "nodeId": 24,
         "index": 8,
         "parentIndex": 3,
@@ -646,7 +646,7 @@
         },
         "nodeId": 25,
         "index": 9,
-        "parentIndex": 8,
+        "parentIndex": 30,
         "Guid": "23bb9c79-00d8-4c7d-9ba8-79eb32bd6569"
       },
       {
@@ -715,11 +715,11 @@
                 "durationMap": null,
                 "chatType": 0
               },
-              "content": "[test]答应我的<style=Highlight>{作物}</style>你带了吗？",
+              "content": "<style=PlayerName>{玩家昵称}</style>，\n{A笑眯眯}<style=Highlight>{作物}</style>……",
               "content_l10n": {
                 "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
                 "textId": "Performance_11000003029_472117669_content",
-                "value": "[test]答应我的<style=Highlight>{作物}</style>你带了吗？",
+                "value": "<style=PlayerName>{玩家昵称}</style>，\n{A笑眯眯}<style=Highlight>{作物}</style>……",
                 "duration": null,
                 "durationMap": null,
                 "chatType": 0
@@ -1050,11 +1050,11 @@
                 "durationMap": null,
                 "chatType": 0
               },
-              "content": "[test]我打算做一道<style=Highlight>{菜肴}</style>\n没什么好感谢你的，这个<style=Highlight>{菜谱}</style>就送给你吧！",
+              "content": "{A笑眯眯}谢谢你，\n送给我这个<style=Highlight>{作物}</style>。",
               "content_l10n": {
                 "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
                 "textId": "Performance_11000003029_472117673_content",
-                "value": "[test]我打算做一道<style=Highlight>{菜肴}</style>\n没什么好感谢你的，这个<style=Highlight>{菜谱}</style>就送给你吧！",
+                "value": "{A笑眯眯}谢谢你，\n送给我这个<style=Highlight>{作物}</style>。",
                 "duration": null,
                 "durationMap": null,
                 "chatType": 0
@@ -1067,6 +1067,47 @@
               "phraseSelectionKey": "cfg:0",
               "phraseId": 0,
               "textGuid": 472117673,
+              "frameStyleId": 0
+            },
+            {
+              "$type": "miHoYo.HYG.Performance.DialogCfg, Assembly-CSharp",
+              "textId": 0,
+              "pTimelineId": "",
+              "speakerKey": "PerformTrigger",
+              "speakerKeys": {
+                "$type": "System.Collections.Generic.List`1[[System.String, mscorlib]], mscorlib",
+                "$values": [
+                  "PerformTrigger"
+                ]
+              },
+              "voiceId": "",
+              "voidOverride": 0,
+              "fakeName": null,
+              "fakeName_l10n": {
+                "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
+                "textId": "Performance_11000003029_1595501728_fakeName",
+                "value": null,
+                "duration": null,
+                "durationMap": null,
+                "chatType": 0
+              },
+              "content": "<style=Highlight>{作物}</style>，很适合用来做<style=Highlight>{菜肴}</style>。\n{A灵光一现}这个<style=Highlight>{菜谱}</style>，送给你，\n好吃的饭菜，一起分享。",
+              "content_l10n": {
+                "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
+                "textId": "Performance_11000003029_1595501728_content",
+                "value": "<style=Highlight>{作物}</style>，很适合用来做<style=Highlight>{菜肴}</style>。\n{A灵光一现}这个<style=Highlight>{菜谱}</style>，送给你，\n好吃的饭菜，一起分享。",
+                "duration": null,
+                "durationMap": null,
+                "chatType": 0
+              },
+              "nextRule": 0,
+              "guardPeriod": 0.0,
+              "desc": null,
+              "voiceText": null,
+              "expressiveDesc": null,
+              "phraseSelectionKey": "cfg:0",
+              "phraseId": 0,
+              "textGuid": 1595501728,
               "frameStyleId": 0
             }
           ]
@@ -1111,11 +1152,11 @@
                 "durationMap": null,
                 "chatType": 0
               },
-              "content": "[test]我仓库里有{数量}个<style=Highlight>{种子包}</style>，就送给你了！",
+              "content": "{A笑眯眯}谢谢你，送给我<style=Highlight>{作物}</style>。\n这{数量}个<style=Highlight>{种子包}</style>，送给你，是谢礼。",
               "content_l10n": {
                 "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
                 "textId": "Performance_11000003029_472117674_content",
-                "value": "[test]我仓库里有{数量}个<style=Highlight>{种子包}</style>，就送给你了！",
+                "value": "{A笑眯眯}谢谢你，送给我<style=Highlight>{作物}</style>。\n这{数量}个<style=Highlight>{种子包}</style>，送给你，是谢礼。",
                 "duration": null,
                 "durationMap": null,
                 "chatType": 0
@@ -1137,7 +1178,7 @@
         "_output": 28,
         "nodeId": 37,
         "index": 17,
-        "parentIndex": 26,
+        "parentIndex": 33,
         "Guid": "7a794139-d392-4976-9bde-22b8bfb3955a"
       },
       {
@@ -1273,7 +1314,7 @@
         "configVarId": null,
         "speakerKey": null,
         "topicIndex": 0,
-        "_output": 26,
+        "_output": 33,
         "nodeId": 47,
         "index": 24,
         "parentIndex": 23,
@@ -1380,12 +1421,12 @@
           "$type": "System.Int32[], mscorlib",
           "$values": [
             30,
-            17
+            9
           ]
         },
         "nodeId": 51,
         "index": 26,
-        "parentIndex": 24,
+        "parentIndex": 8,
         "Guid": "3c8a7c83-280a-47f2-a78f-c3fe95cc19e2"
       },
       {
@@ -1521,7 +1562,7 @@
         "_failedOut": -1,
         "nodeId": 54,
         "index": 29,
-        "parentIndex": 30,
+        "parentIndex": 33,
         "Guid": "b8d1caa4-3a6f-49e3-8c9e-ecd396cd8ca8"
       },
       {
@@ -1545,8 +1586,8 @@
         "_branches": {
           "$type": "System.Int32[], mscorlib",
           "$values": [
-            29,
-            -1
+            9,
+            9
           ]
         },
         "nodeId": 55,
@@ -1591,12 +1632,32 @@
         "index": 32,
         "parentIndex": 31,
         "Guid": "1f25be38-1dff-407e-a16e-117f46e03072"
+      },
+      {
+        "$type": "miHoYo.HYG.Performance.CfgBranch, Assembly-CSharp",
+        "condition": {
+          "$type": "miHoYo.HYG.DataSharing.ConfigVarConfigHasTag, Assembly-CSharp",
+          "_configId": {
+            "$type": "miHoYo.HYG.DataSharing.ConfigVarGetNpcSendGiftItemCfgId, Assembly-CSharp"
+          },
+          "_exactMatch": null,
+          "_tag": {
+            "$type": "miHoYo.HYG.GameplayTags.GameplayTag, Assembly-CSharp",
+            "TagId": 1631717068
+          }
+        },
+        "_successOut": 29,
+        "_failOut": 17,
+        "nodeId": 62,
+        "index": 33,
+        "parentIndex": 24,
+        "Guid": "3acd5199-4780-4400-b1cb-3ec6557ed7da"
       }
     ]
   },
   "containers": null,
   "rootIndex": 0,
-  "nodesHash": 1005549908,
+  "nodesHash": -2124147395,
   "editorData": {
     "$type": "miHoYo.HYG.JsonGraph.GraphEditorData, Assembly-CSharp",
     "danglingIndexes": {
@@ -1708,8 +1769,8 @@
         {
           "$type": "miHoYo.HYG.JsonGraph.NodeEditorData, Assembly-CSharp",
           "pos": {
-            "x": 3104.0,
-            "y": -144.0
+            "x": 4400.0,
+            "y": -304.0
           },
           "guid": "23bb9c79-00d8-4c7d-9ba8-79eb32bd6569",
           "comment": "流转到step1",
@@ -1785,8 +1846,8 @@
         {
           "$type": "miHoYo.HYG.JsonGraph.NodeEditorData, Assembly-CSharp",
           "pos": {
-            "x": 4944.0,
-            "y": 1168.0
+            "x": 5008.0,
+            "y": 656.0
           },
           "guid": "19f1bbee-8399-40b3-9610-a8b91eaea748",
           "comment": "送菜谱",
@@ -1895,8 +1956,8 @@
         {
           "$type": "miHoYo.HYG.JsonGraph.NodeEditorData, Assembly-CSharp",
           "pos": {
-            "x": 3808.0,
-            "y": 864.0
+            "x": 3232.0,
+            "y": -304.0
           },
           "guid": "3c8a7c83-280a-47f2-a78f-c3fe95cc19e2",
           "comment": "",
@@ -1928,8 +1989,8 @@
         {
           "$type": "miHoYo.HYG.JsonGraph.NodeEditorData, Assembly-CSharp",
           "pos": {
-            "x": 4384.0,
-            "y": 1088.0
+            "x": 4400.0,
+            "y": 640.0
           },
           "guid": "b8d1caa4-3a6f-49e3-8c9e-ecd396cd8ca8",
           "comment": "条件2",
@@ -1939,8 +2000,8 @@
         {
           "$type": "miHoYo.HYG.JsonGraph.NodeEditorData, Assembly-CSharp",
           "pos": {
-            "x": 4432.0,
-            "y": 800.0
+            "x": 3792.0,
+            "y": -352.0
           },
           "guid": "c1ca0ae3-0838-47ae-9bcb-a2092c8d1287",
           "comment": "",
@@ -1966,6 +2027,17 @@
           },
           "guid": "1f25be38-1dff-407e-a16e-117f46e03072",
           "comment": "",
+          "locked": false,
+          "collapse": false
+        },
+        {
+          "$type": "miHoYo.HYG.JsonGraph.NodeEditorData, Assembly-CSharp",
+          "pos": {
+            "x": 3920.0,
+            "y": 784.0
+          },
+          "guid": "3acd5199-4780-4400-b1cb-3ec6557ed7da",
+          "comment": null,
           "locked": false,
           "collapse": false
         }

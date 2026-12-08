@@ -228,6 +228,7 @@
     "creaturerestockintervalcount": "50:1",
     "initcount": 1,
     "regionld": 18,
+    "needreborninsceneugc": true,
     "seasonmodecheck": "Spring"
   },
   {
@@ -423,6 +424,7 @@
     "creaturerestockintervalcount": "50:1",
     "initcount": 1,
     "regionld": 14,
+    "needreborninsceneugc": true,
     "seasonmodecheck": "Spring"
   },
   {
@@ -599,6 +601,7 @@
     "creaturerestockintervalcount": "50:1",
     "initcount": 1,
     "regionld": 18,
+    "needreborninsceneugc": true,
     "seasonmodecheck": "Autumn"
   },
   {
@@ -794,6 +797,7 @@
     "creaturerestockintervalcount": "20:1",
     "initcount": 1,
     "regionld": 14,
+    "needreborninsceneugc": true,
     "seasonmodecheck": "Autumn"
   },
   {
@@ -970,6 +974,7 @@
     "creaturerestockintervalcount": "50:1",
     "initcount": 1,
     "regionld": 18,
+    "needreborninsceneugc": true,
     "seasonmodecheck": "Winter"
   },
   {
@@ -1165,6 +1170,7 @@
     "creaturerestockintervalcount": "20:1",
     "initcount": 1,
     "regionld": 14,
+    "needreborninsceneugc": true,
     "seasonmodecheck": "Winter"
   },
   {
