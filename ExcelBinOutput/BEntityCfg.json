@@ -9584,6 +9584,7 @@
     "sizex": 8,
     "sizez": 8,
     "planecfgid": 41,
+    "placecfgid": 400,
     "eicid": 90028
   },
   {
@@ -9600,6 +9601,7 @@
     "assetpath": "Entity/Furniture/6_Outd/699_WaiBaiJian/1979_Furn_YunGuoScarecrow",
     "sizex": 2,
     "sizez": 2,
+    "placecfgid": 400,
     "eicid": 4000011
   },
   {
@@ -9616,6 +9618,7 @@
     "assetpath": "Entity/Furniture/6_Outd/699_WaiBaiJian/1980_Furn_YunGuoSeedBox",
     "sizex": 2,
     "sizez": 2,
+    "placecfgid": 400,
     "eicid": 4000012
   },
   {
@@ -26843,8 +26846,8 @@
     "id": 27020,
     "type": 35,
     "assetpath": "Entity/Environment/9_Building/905_ConstrucBldg/27012_Env_905ConstructBldg_maopifangjianzhubao",
-    "sizex": 10,
-    "sizez": 8,
+    "sizex": 8,
+    "sizez": 10,
     "editpermission": 3,
     "eicid": 350001
   },

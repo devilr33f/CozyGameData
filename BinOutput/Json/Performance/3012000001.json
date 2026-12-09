@@ -119,7 +119,7 @@
   },
   "selectItem_count": 0,
   "textNodeMaxIndex": 25,
-  "nodeMaxIndex": 55,
+  "nodeMaxIndex": 56,
   "testGMGroup": "",
   "desc": null,
   "NewNodesPlaceholder": {
@@ -479,7 +479,7 @@
         "_failedOut": 15,
         "nodeId": 17,
         "index": 10,
-        "parentIndex": 35,
+        "parentIndex": 39,
         "Guid": "d8d7e35e-b8f4-43de-98bc-34ec00f7c17f"
       },
       {
@@ -606,7 +606,7 @@
         "_failedOut": 4,
         "nodeId": 20,
         "index": 13,
-        "parentIndex": 32,
+        "parentIndex": 39,
         "Guid": "6497f752-666e-46e1-b09a-1d587b1876f2"
       },
       {
@@ -1025,6 +1025,7 @@
               "desc": null,
               "voiceText": null,
               "expressiveDesc": null,
+              "phraseSelectionKey": "cfg:0",
               "phraseId": 0,
               "textGuid": 159116711,
               "frameStyleId": 0
@@ -1033,7 +1034,7 @@
         },
         "banPT": false,
         "positionInfo": null,
-        "_output": 13,
+        "_output": 39,
         "nodeId": 41,
         "index": 25,
         "parentIndex": 1,
@@ -1736,12 +1737,33 @@
         "index": 38,
         "parentIndex": 17,
         "Guid": "22be7bcc-5e2d-4020-ad13-ec69766fc6d0"
+      },
+      {
+        "$type": "miHoYo.HYG.Performance.CfgBranch, Assembly-CSharp",
+        "condition": {
+          "$type": "miHoYo.HYG.DataSharing.ConfigVarFixedLogicOr, Assembly-CSharp",
+          "_operands": {
+            "$type": "System.Collections.Generic.List`1[[miHoYo.HYG.DataSharing.IConfigVar`1[[System.Boolean, mscorlib]], Assembly-CSharp]], mscorlib",
+            "$values": [
+              {
+                "$type": "miHoYo.HYG.DataSharing.ConfigVarGetOpenStateIsUnlock, Assembly-CSharp",
+                "_openStateType": 84
+              }
+            ]
+          }
+        },
+        "_successOut": 13,
+        "_failOut": 10,
+        "nodeId": 56,
+        "index": 39,
+        "parentIndex": 25,
+        "Guid": "08c3ebf4-da6a-47b6-9be9-20f05a9b3a89"
       }
     ]
   },
   "containers": null,
   "rootIndex": 11,
-  "nodesHash": 146493407,
+  "nodesHash": 205064553,
   "editorData": {
     "$type": "miHoYo.HYG.JsonGraph.GraphEditorData, Assembly-CSharp",
     "danglingIndexes": {
@@ -2031,8 +2053,8 @@
         {
           "$type": "miHoYo.HYG.JsonGraph.NodeEditorData, Assembly-CSharp",
           "pos": {
-            "x": 768.0,
-            "y": -384.0
+            "x": 640.0,
+            "y": -368.0
           },
           "guid": "a28a1d51-e434-4c08-91dd-c802a041731b",
           "comment": "",
@@ -2097,7 +2119,7 @@
         {
           "$type": "miHoYo.HYG.JsonGraph.NodeEditorData, Assembly-CSharp",
           "pos": {
-            "x": 32.0,
+            "x": 48.0,
             "y": -1264.0
           },
           "guid": "53ca0aa4-06ec-4780-b1c4-6abf9c4de3d1",
@@ -2178,6 +2200,17 @@
             "y": 368.0
           },
           "guid": "22be7bcc-5e2d-4020-ad13-ec69766fc6d0",
+          "comment": "",
+          "locked": false,
+          "collapse": false
+        },
+        {
+          "$type": "miHoYo.HYG.JsonGraph.NodeEditorData, Assembly-CSharp",
+          "pos": {
+            "x": 1248.0,
+            "y": -352.0
+          },
+          "guid": "08c3ebf4-da6a-47b6-9be9-20f05a9b3a89",
           "comment": "",
           "locked": false,
           "collapse": false

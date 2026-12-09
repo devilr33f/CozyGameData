@@ -175,12 +175,32 @@
     "refreshpolicyid": 1
   },
   {
+    "id": 10021003,
+    "galaxypoolid": 1004,
+    "refreshpolicyid": 1000
+  },
+  {
+    "id": 10021003,
+    "galaxypoolid": 1003,
+    "refreshpolicyid": 1003
+  },
+  {
     "id": 10022000,
     "galaxypoolid": 1043,
     "refreshpolicyid": 1000
   },
   {
     "id": 10022000,
+    "galaxypoolid": 1044,
+    "refreshpolicyid": 1003
+  },
+  {
+    "id": 10022003,
+    "galaxypoolid": 1043,
+    "refreshpolicyid": 1000
+  },
+  {
+    "id": 10022003,
     "galaxypoolid": 1044,
     "refreshpolicyid": 1003
   },
@@ -235,12 +255,32 @@
     "refreshpolicyid": 1003
   },
   {
+    "id": 10041003,
+    "galaxypoolid": 1009,
+    "refreshpolicyid": 1000
+  },
+  {
+    "id": 10041003,
+    "galaxypoolid": 1008,
+    "refreshpolicyid": 1003
+  },
+  {
     "id": 10042000,
     "galaxypoolid": 1047,
     "refreshpolicyid": 1000
   },
   {
     "id": 10042000,
+    "galaxypoolid": 1048,
+    "refreshpolicyid": 1003
+  },
+  {
+    "id": 10042003,
+    "galaxypoolid": 1047,
+    "refreshpolicyid": 1000
+  },
+  {
+    "id": 10042003,
     "galaxypoolid": 1048,
     "refreshpolicyid": 1003
   },
@@ -575,12 +615,32 @@
     "refreshpolicyid": 1
   },
   {
+    "id": 40021003,
+    "galaxypoolid": 400210001,
+    "refreshpolicyid": 1000
+  },
+  {
+    "id": 40021003,
+    "galaxypoolid": 400210002,
+    "refreshpolicyid": 1003
+  },
+  {
     "id": 40022000,
     "galaxypoolid": 400220001,
     "refreshpolicyid": 1000
   },
   {
     "id": 40022000,
+    "galaxypoolid": 400220002,
+    "refreshpolicyid": 1003
+  },
+  {
+    "id": 40022003,
+    "galaxypoolid": 400220001,
+    "refreshpolicyid": 1000
+  },
+  {
+    "id": 40022003,
     "galaxypoolid": 400220002,
     "refreshpolicyid": 1003
   },
@@ -635,12 +695,32 @@
     "refreshpolicyid": 1003
   },
   {
+    "id": 40041003,
+    "galaxypoolid": 400410001,
+    "refreshpolicyid": 1000
+  },
+  {
+    "id": 40041003,
+    "galaxypoolid": 400410002,
+    "refreshpolicyid": 1003
+  },
+  {
     "id": 40042000,
     "galaxypoolid": 400420001,
     "refreshpolicyid": 1000
   },
   {
     "id": 40042000,
+    "galaxypoolid": 400420002,
+    "refreshpolicyid": 1003
+  },
+  {
+    "id": 40042003,
+    "galaxypoolid": 400420001,
+    "refreshpolicyid": 1000
+  },
+  {
+    "id": 40042003,
     "galaxypoolid": 400420002,
     "refreshpolicyid": 1003
   },

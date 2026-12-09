@@ -1,102 +1,74 @@
 [
   {
     "configid": 2010024,
-    "foodlist": "30169:1;50199:1"
-  },
-  {
-    "configid": 2010025,
-    "foodlist": "120008:1;50199:1"
+    "foodlist": "30161:1;50199:1"
   },
   {
     "configid": 2010026,
-    "foodlist": "30169:2"
+    "foodlist": "30161:2"
   },
   {
     "configid": 2010027,
     "foodlist": "41002:2"
   },
   {
+    "configid": 2010028,
+    "foodlist": "43029:2"
+  },
+  {
     "configid": 2010029,
-    "foodlist": "30220:2"
+    "foodlist": "120138:1;120068:1"
   },
   {
     "configid": 2010030,
-    "foodlist": "30215:2"
-  },
-  {
-    "configid": 2010031,
-    "foodlist": "41001:1;41270:1"
-  },
-  {
-    "configid": 2010033,
-    "foodlist": "30169:1;30220:1"
-  },
-  {
-    "configid": 2010034,
-    "foodlist": "30220:1;30215:1"
-  },
-  {
-    "configid": 2010035,
-    "foodlist": "41270:2"
-  },
-  {
-    "configid": 2010039,
-    "foodlist": "43029:1;30215:1"
-  },
-  {
-    "configid": 2010040,
-    "foodlist": "43014:1;43001:1"
-  },
-  {
-    "configid": 2010041,
-    "foodlist": "30207:1;41002:1"
-  },
-  {
-    "configid": 2010045,
-    "foodlist": "30217:1;41002:1"
-  },
-  {
-    "configid": 2010065,
-    "foodlist": "30207:2"
-  },
-  {
-    "configid": 2010100,
-    "foodlist": "30169:2"
-  },
-  {
-    "configid": 2010101,
-    "foodlist": "30169:1;30215:1"
-  },
-  {
-    "configid": 2010102,
-    "foodlist": "30169:1;120027:1"
-  },
-  {
-    "configid": 2010103,
-    "foodlist": "30169:1;30220:1"
-  },
-  {
-    "configid": 2010104,
-    "foodlist": "30215:2"
-  },
-  {
-    "configid": 2010105,
-    "foodlist": "30215:1;120027:1"
-  },
-  {
-    "configid": 2010106,
-    "foodlist": "30215:1;30220:1"
-  },
-  {
-    "configid": 2010107,
     "foodlist": "120027:2"
   },
   {
-    "configid": 2010108,
-    "foodlist": "120027:1;30220:1"
+    "configid": 2010034,
+    "foodlist": "120082:1;120027:1"
   },
   {
-    "configid": 2010109,
-    "foodlist": "30220:2"
+    "configid": 2010036,
+    "foodlist": "43007:1;43029:1"
+  },
+  {
+    "configid": 2010037,
+    "foodlist": "41251:1;43011:1"
+  },
+  {
+    "configid": 2010039,
+    "foodlist": "43029:1;120027:1"
+  },
+  {
+    "configid": 2010041,
+    "foodlist": "50130:1;41002:1"
+  },
+  {
+    "configid": 2010042,
+    "foodlist": "43029:1;120027:1"
+  },
+  {
+    "configid": 2010046,
+    "foodlist": "30220:1;41002:1"
+  },
+  {
+    "configid": 2010102,
+    "foodlist": "30161:1;120027:1"
+  },
+  {
+    "configid": 2010105,
+    "foodlist": "30215:1;120027:1;2000052:1"
+  },
+  {
+    "configid": 2010302,
+    "foodlist": "41002:1;120054:1"
+  },
+  {
+    "configid": 2010304,
+    "foodlist": "41002:1;120027:1"
+  },
+  {
+    "configid": 2010305,
+    "foodlist": "41002:1;120068:1"
   }
 ]

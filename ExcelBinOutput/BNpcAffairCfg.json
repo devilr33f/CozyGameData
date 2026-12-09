@@ -318,7 +318,6 @@
     "activemax": 1,
     "npccount": 1,
     "weight": 100,
-    "favorreward": 1,
     "affairtype": "AFFAIR_NPC_PRESENT_GIFT_TO_PLAYER",
     "autocleartime": 1,
     "affairdesigntype": 5,

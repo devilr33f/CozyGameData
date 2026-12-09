@@ -31026,7 +31026,8 @@
     "textid_level1medalgetdesc": 0,
     "textid_level2medalgetdesc": 0,
     "textid_level3medalgetdesc": 0,
-    "textid_scientificname": 1158675189
+    "textid_scientificname": 1158675189,
+    "activityid": 80004
   },
   {
     "id": 90079,
@@ -31039,7 +31040,8 @@
     "textid_level1medalgetdesc": 0,
     "textid_level2medalgetdesc": 0,
     "textid_level3medalgetdesc": 0,
-    "textid_scientificname": 1158675190
+    "textid_scientificname": 1158675190,
+    "activityid": 80001
   },
   {
     "id": 90086,

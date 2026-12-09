@@ -201,11 +201,11 @@
                 "durationMap": null,
                 "chatType": 0
               },
-              "content": "我刚刚就在想，\n如果一会儿<style=PlayerName>{玩家昵称}</style>来找我的话，\n一定要聊些不一样的……",
+              "content": "{A笑眯眯}<style=PlayerName>{玩家昵称}</style>，你好。\n和你一起聊天的时候，\n偶尔也会想玩点小游戏。",
               "content_l10n": {
                 "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
                 "textId": "Performance_11000003030_3183627168_content",
-                "value": "我刚刚就在想，\n如果一会儿<style=PlayerName>{玩家昵称}</style>来找我的话，\n一定要聊些不一样的……",
+                "value": "{A笑眯眯}<style=PlayerName>{玩家昵称}</style>，你好。\n和你一起聊天的时候，\n偶尔也会想玩点小游戏。",
                 "duration": null,
                 "durationMap": null,
                 "chatType": 0
@@ -242,11 +242,11 @@
                 "durationMap": null,
                 "chatType": 0
               },
-              "content": "所以，要不要玩<style=Highlight>{游戏名}</style>呢？",
+              "content": "所以，<style=PlayerName>{玩家昵称}</style>，\n想不想玩一局<style=Highlight>{游戏名}</style>？",
               "content_l10n": {
                 "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
                 "textId": "Performance_11000003030_3183627169_content",
-                "value": "所以，要不要玩<style=Highlight>{游戏名}</style>呢？",
+                "value": "所以，<style=PlayerName>{玩家昵称}</style>，\n想不想玩一局<style=Highlight>{游戏名}</style>？",
                 "duration": null,
                 "durationMap": null,
                 "chatType": 0
@@ -327,11 +327,11 @@
               "choiceContent": {
                 "$type": "miHoYo.HYG.Performance.ChoiceContent, Assembly-CSharp",
                 "useContentSelector": false,
-                "content": "我突然有点事",
+                "content": "我突然有点事。",
                 "content_l10n": {
                   "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
                   "textId": "Performance_11000003030_3183306657_content",
-                  "value": "我突然有点事",
+                  "value": "我突然有点事。",
                   "duration": null,
                   "durationMap": null,
                   "chatType": 0
@@ -372,7 +372,7 @@
         "configVarId": null,
         "speakerKey": null,
         "topicIndex": 0,
-        "_output": 7,
+        "_output": 5,
         "nodeId": 4,
         "index": 3,
         "parentIndex": 2,
@@ -410,11 +410,11 @@
                 "durationMap": null,
                 "chatType": 0
               },
-              "content": "[test]好哦！等你想玩的时候随时喊我~",
+              "content": "{A点头}好的，\n那下次我们再一起玩。",
               "content_l10n": {
                 "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
                 "textId": "Performance_11000003030_3183306658_content",
-                "value": "[test]好哦！等你想玩的时候随时喊我~",
+                "value": "{A点头}好的，\n那下次我们再一起玩。",
                 "duration": null,
                 "durationMap": null,
                 "chatType": 0
@@ -468,74 +468,12 @@
         "index": 5,
         "parentIndex": 4,
         "Guid": "82677205-0220-44a7-833f-216007e0ac31"
-      },
-      {
-        "$type": "miHoYo.HYG.Performance.CfgPerformAction, Assembly-CSharp",
-        "action": {
-          "$type": "miHoYo.HYG.Performance.SeizedNpcDailyEvent, Assembly-CSharp"
-        },
-        "infos": {
-          "$type": "System.Collections.Generic.List`1[[miHoYo.HYG.Performance.StringInOdinList, Assembly-CSharp]], mscorlib",
-          "$values": [
-            {
-              "$type": "miHoYo.HYG.Performance.StringInOdinList, Assembly-CSharp",
-              "content": "成功"
-            },
-            {
-              "$type": "miHoYo.HYG.Performance.StringInOdinList, Assembly-CSharp",
-              "content": "失败"
-            }
-          ]
-        },
-        "_branches": {
-          "$type": "System.Int32[], mscorlib",
-          "$values": [
-            -1,
-            -1
-          ]
-        },
-        "nodeId": 8,
-        "index": 6,
-        "parentIndex": 7,
-        "Guid": "88450e6d-5f77-4230-82f1-e7e05b6d297c"
-      },
-      {
-        "$type": "miHoYo.HYG.Performance.CfgPerformAction, Assembly-CSharp",
-        "action": {
-          "$type": "miHoYo.HYG.Performance.FinishNpcDailyEvent, Assembly-CSharp",
-          "configIdVar": null,
-          "affairId": null
-        },
-        "infos": {
-          "$type": "System.Collections.Generic.List`1[[miHoYo.HYG.Performance.StringInOdinList, Assembly-CSharp]], mscorlib",
-          "$values": [
-            {
-              "$type": "miHoYo.HYG.Performance.StringInOdinList, Assembly-CSharp",
-              "content": "成功"
-            },
-            {
-              "$type": "miHoYo.HYG.Performance.StringInOdinList, Assembly-CSharp",
-              "content": "失败"
-            }
-          ]
-        },
-        "_branches": {
-          "$type": "System.Int32[], mscorlib",
-          "$values": [
-            6,
-            -1
-          ]
-        },
-        "nodeId": 9,
-        "index": 7,
-        "parentIndex": 3,
-        "Guid": "8911bedb-4ae7-4330-bb05-64ee13bb494a"
       }
     ]
   },
   "containers": null,
   "rootIndex": 0,
-  "nodesHash": 261725473,
+  "nodesHash": 2001891868,
   "editorData": {
     "$type": "miHoYo.HYG.JsonGraph.GraphEditorData, Assembly-CSharp",
     "danglingIndexes": {
@@ -603,33 +541,11 @@
         {
           "$type": "miHoYo.HYG.JsonGraph.NodeEditorData, Assembly-CSharp",
           "pos": {
-            "x": 2272.0,
-            "y": 448.0
+            "x": 2320.0,
+            "y": 48.0
           },
           "guid": "82677205-0220-44a7-833f-216007e0ac31",
           "comment": "清除事件",
-          "locked": false,
-          "collapse": false
-        },
-        {
-          "$type": "miHoYo.HYG.JsonGraph.NodeEditorData, Assembly-CSharp",
-          "pos": {
-            "x": 2272.0,
-            "y": 32.0
-          },
-          "guid": "88450e6d-5f77-4230-82f1-e7e05b6d297c",
-          "comment": "",
-          "locked": false,
-          "collapse": false
-        },
-        {
-          "$type": "miHoYo.HYG.JsonGraph.NodeEditorData, Assembly-CSharp",
-          "pos": {
-            "x": 1936.0,
-            "y": 16.0
-          },
-          "guid": "8911bedb-4ae7-4330-bb05-64ee13bb494a",
-          "comment": "",
           "locked": false,
           "collapse": false
         }

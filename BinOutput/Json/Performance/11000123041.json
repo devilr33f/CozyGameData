@@ -126,7 +126,7 @@
   },
   "selectItem_count": 0,
   "textNodeMaxIndex": 13,
-  "nodeMaxIndex": 27,
+  "nodeMaxIndex": 31,
   "testGMGroup": "",
   "desc": null,
   "NewNodesPlaceholder": {
@@ -158,7 +158,7 @@
           "$values": [
             1,
             7,
-            12
+            23
           ]
         },
         "nodeId": 3,
@@ -951,7 +951,7 @@
         "_output": 14,
         "nodeId": 15,
         "index": 12,
-        "parentIndex": 0,
+        "parentIndex": 24,
         "Guid": "fd312f59-9ece-4fb9-bb10-5eb2112ddc9b"
       },
       {
@@ -986,7 +986,7 @@
         },
         "nodeId": 16,
         "index": 13,
-        "parentIndex": 20,
+        "parentIndex": 26,
         "Guid": "a1f67511-295a-433b-a208-8b27ccb7c996"
       },
       {
@@ -1207,7 +1207,7 @@
         "_output": 21,
         "nodeId": 20,
         "index": 17,
-        "parentIndex": 15,
+        "parentIndex": 25,
         "Guid": "96027684-2081-4796-b36f-ec06b50340e4"
       },
       {
@@ -1303,7 +1303,7 @@
         },
         "nodeId": 23,
         "index": 20,
-        "parentIndex": 21,
+        "parentIndex": 26,
         "Guid": "227cb027-715c-4402-94da-64286f5433d1"
       },
       {
@@ -1318,7 +1318,7 @@
         "configVarValue": {
           "$type": "miHoYo.HYG.DataSharing.ConfigVarGetNpcAffairStepConditionPoolId, Assembly-CSharp"
         },
-        "_output": 20,
+        "_output": 26,
         "_failedOut": -1,
         "nodeId": 24,
         "index": 21,
@@ -1394,12 +1394,115 @@
         "index": 22,
         "parentIndex": 13,
         "Guid": "f5193f10-9341-453a-830c-cfdbe9ff4845"
+      },
+      {
+        "$type": "miHoYo.HYG.Performance.CfgBranch, Assembly-CSharp",
+        "condition": {
+          "$type": "miHoYo.HYG.DataSharing.ConfigVarCompareUInt32, Assembly-CSharp",
+          "_lhs": {
+            "$type": "miHoYo.HYG.DataSharing.ConfigVarGetNpcAffairStepCustomData, Assembly-CSharp",
+            "_key": 7
+          },
+          "_operatorType": 5,
+          "_rhs": {
+            "$type": "miHoYo.HYG.DataSharing.ConfigVarGetNpcAffairStepCustomData, Assembly-CSharp",
+            "_key": 8
+          }
+        },
+        "_successOut": 25,
+        "_failOut": 24,
+        "nodeId": 28,
+        "index": 23,
+        "parentIndex": 0,
+        "Guid": "ea49f213-edf2-45aa-9146-a9753a390396"
+      },
+      {
+        "$type": "miHoYo.HYG.Performance.CfgPerformAction, Assembly-CSharp",
+        "action": {
+          "$type": "miHoYo.HYG.Performance.SaveToCache, Assembly-CSharp",
+          "key": "是否直接完成",
+          "value": {
+            "$type": "miHoYo.HYG.DataSharing.ConfigVarFixedInt32, Assembly-CSharp",
+            "_value": 0
+          },
+          "forceOverride": true
+        },
+        "infos": {
+          "$type": "System.Collections.Generic.List`1[[miHoYo.HYG.Performance.StringInOdinList, Assembly-CSharp]], mscorlib",
+          "$values": [
+            {
+              "$type": "miHoYo.HYG.Performance.StringInOdinList, Assembly-CSharp",
+              "content": "默认"
+            }
+          ]
+        },
+        "_branches": {
+          "$type": "System.Int32[], mscorlib",
+          "$values": [
+            12
+          ]
+        },
+        "nodeId": 29,
+        "index": 24,
+        "parentIndex": 23,
+        "Guid": "4bc87311-4e7c-40fb-aeb8-d67b029ae2b0"
+      },
+      {
+        "$type": "miHoYo.HYG.Performance.CfgPerformAction, Assembly-CSharp",
+        "action": {
+          "$type": "miHoYo.HYG.Performance.SaveToCache, Assembly-CSharp",
+          "key": "是否直接完成",
+          "value": {
+            "$type": "miHoYo.HYG.DataSharing.ConfigVarFixedInt32, Assembly-CSharp",
+            "_value": 1
+          },
+          "forceOverride": true
+        },
+        "infos": {
+          "$type": "System.Collections.Generic.List`1[[miHoYo.HYG.Performance.StringInOdinList, Assembly-CSharp]], mscorlib",
+          "$values": [
+            {
+              "$type": "miHoYo.HYG.Performance.StringInOdinList, Assembly-CSharp",
+              "content": "默认"
+            }
+          ]
+        },
+        "_branches": {
+          "$type": "System.Int32[], mscorlib",
+          "$values": [
+            17
+          ]
+        },
+        "nodeId": 30,
+        "index": 25,
+        "parentIndex": 23,
+        "Guid": "7dd2532c-833c-480d-905e-fb8d4974cdd5"
+      },
+      {
+        "$type": "miHoYo.HYG.Performance.CfgBranch, Assembly-CSharp",
+        "condition": {
+          "$type": "miHoYo.HYG.DataSharing.ConfigVarEqualToInt32, Assembly-CSharp",
+          "_lhs": {
+            "$type": "miHoYo.HYG.DataSharing.ConfigVarGetCacheInt, Assembly-CSharp",
+            "_key": "是否直接完成"
+          },
+          "_rhs": {
+            "$type": "miHoYo.HYG.DataSharing.ConfigVarFixedUnmanaged`1[[System.Int32, mscorlib]], Assembly-CSharp",
+            "_value": 1
+          }
+        },
+        "_successOut": 13,
+        "_failOut": 20,
+        "nodeId": 31,
+        "index": 26,
+        "parentIndex": 21,
+        "Guid": "aff29019-9274-46ba-850c-360c688435fa"
       }
     ]
   },
   "containers": null,
   "rootIndex": 0,
-  "nodesHash": -128703055,
+  "nodesHash": 689316287,
   "editorData": {
     "$type": "miHoYo.HYG.JsonGraph.GraphEditorData, Assembly-CSharp",
     "danglingIndexes": {
@@ -1423,8 +1526,8 @@
         {
           "$type": "miHoYo.HYG.JsonGraph.NodeEditorData, Assembly-CSharp",
           "pos": {
-            "x": 32.0,
-            "y": -528.0
+            "x": 16.0,
+            "y": -1152.0
           },
           "guid": "48635f25-5aff-41d4-87ac-711d0c505a68",
           "comment": "首次对话引出任务",
@@ -1434,8 +1537,8 @@
         {
           "$type": "miHoYo.HYG.JsonGraph.NodeEditorData, Assembly-CSharp",
           "pos": {
-            "x": 704.0,
-            "y": -880.0
+            "x": 688.0,
+            "y": -1504.0
           },
           "guid": "bf99c7f5-0c0f-4b68-b3d9-233107368dc0",
           "comment": "",
@@ -1445,8 +1548,8 @@
         {
           "$type": "miHoYo.HYG.JsonGraph.NodeEditorData, Assembly-CSharp",
           "pos": {
-            "x": 1376.0,
-            "y": -640.0
+            "x": 1360.0,
+            "y": -1264.0
           },
           "guid": "d0d78fe0-83e6-467b-aec9-5d3b3df8eeff",
           "comment": "玩家同意接任务后续",
@@ -1456,8 +1559,8 @@
         {
           "$type": "miHoYo.HYG.JsonGraph.NodeEditorData, Assembly-CSharp",
           "pos": {
-            "x": 2096.0,
-            "y": -672.0
+            "x": 2080.0,
+            "y": -1296.0
           },
           "guid": "c9e59942-cd4f-4a06-bbf3-0a3096557a4e",
           "comment": "跳转到下一步骤，进备忘录种植",
@@ -1467,8 +1570,8 @@
         {
           "$type": "miHoYo.HYG.JsonGraph.NodeEditorData, Assembly-CSharp",
           "pos": {
-            "x": 1376.0,
-            "y": -336.0
+            "x": 1360.0,
+            "y": -960.0
           },
           "guid": "2d45029b-5ff7-4fe1-b85d-353803bbf729",
           "comment": "玩家拒绝事件后续",
@@ -1478,8 +1581,8 @@
         {
           "$type": "miHoYo.HYG.JsonGraph.NodeEditorData, Assembly-CSharp",
           "pos": {
-            "x": 2080.0,
-            "y": -304.0
+            "x": 2064.0,
+            "y": -928.0
           },
           "guid": "bad94830-7f47-4e01-8872-74da14f20036",
           "comment": "清除事件",
@@ -1489,8 +1592,8 @@
         {
           "$type": "miHoYo.HYG.JsonGraph.NodeEditorData, Assembly-CSharp",
           "pos": {
-            "x": 48.0,
-            "y": 64.0
+            "x": 16.0,
+            "y": -352.0
           },
           "guid": "8090b691-5589-4967-8b79-20da788576fb",
           "comment": "任务进行过程中去对话。通过选项拉起对话",
@@ -1500,8 +1603,8 @@
         {
           "$type": "miHoYo.HYG.JsonGraph.NodeEditorData, Assembly-CSharp",
           "pos": {
-            "x": 720.0,
-            "y": -16.0
+            "x": 688.0,
+            "y": -432.0
           },
           "guid": "8236b8e6-15f9-4254-89b3-f0d50df613d7",
           "comment": "",
@@ -1511,7 +1614,7 @@
         {
           "$type": "miHoYo.HYG.JsonGraph.NodeEditorData, Assembly-CSharp",
           "pos": {
-            "x": 1408.0,
+            "x": 1440.0,
             "y": 16.0
           },
           "guid": "c9cef88a-9a8d-445d-a96a-c7c3e5ffa25d",
@@ -1522,8 +1625,8 @@
         {
           "$type": "miHoYo.HYG.JsonGraph.NodeEditorData, Assembly-CSharp",
           "pos": {
-            "x": 1456.0,
-            "y": 336.0
+            "x": 1440.0,
+            "y": -272.0
           },
           "guid": "b8250f78-ceba-45b0-ad4e-1773bf5ff8c4",
           "comment": "玩家放弃任务后续",
@@ -1533,8 +1636,8 @@
         {
           "$type": "miHoYo.HYG.JsonGraph.NodeEditorData, Assembly-CSharp",
           "pos": {
-            "x": 2192.0,
-            "y": 336.0
+            "x": 2176.0,
+            "y": -272.0
           },
           "guid": "de435d16-7ade-4f41-bbfa-0df0261c4b7d",
           "comment": "清除事件",
@@ -1544,8 +1647,8 @@
         {
           "$type": "miHoYo.HYG.JsonGraph.NodeEditorData, Assembly-CSharp",
           "pos": {
-            "x": 32.0,
-            "y": 672.0
+            "x": 992.0,
+            "y": 864.0
           },
           "guid": "fd312f59-9ece-4fb9-bb10-5eb2112ddc9b",
           "comment": "任务已经完成，对话领奖励",
@@ -1555,8 +1658,8 @@
         {
           "$type": "miHoYo.HYG.JsonGraph.NodeEditorData, Assembly-CSharp",
           "pos": {
-            "x": 3664.0,
-            "y": 832.0
+            "x": 4832.0,
+            "y": 944.0
           },
           "guid": "a1f67511-295a-433b-a208-8b27ccb7c996",
           "comment": "",
@@ -1566,8 +1669,8 @@
         {
           "$type": "miHoYo.HYG.JsonGraph.NodeEditorData, Assembly-CSharp",
           "pos": {
-            "x": 688.0,
-            "y": 656.0
+            "x": 1648.0,
+            "y": 848.0
           },
           "guid": "083b0aa1-9204-4a8f-a06b-75deac01e203",
           "comment": "",
@@ -1577,8 +1680,8 @@
         {
           "$type": "miHoYo.HYG.JsonGraph.NodeEditorData, Assembly-CSharp",
           "pos": {
-            "x": 1344.0,
-            "y": 672.0
+            "x": 2304.0,
+            "y": 864.0
           },
           "guid": "1895c2c8-b5bd-4c61-8442-c9355b6649c0",
           "comment": "",
@@ -1588,8 +1691,8 @@
         {
           "$type": "miHoYo.HYG.JsonGraph.NodeEditorData, Assembly-CSharp",
           "pos": {
-            "x": 1712.0,
-            "y": 608.0
+            "x": 2672.0,
+            "y": 800.0
           },
           "guid": "652b17ec-d1a0-499e-b11e-96e36c40ba45",
           "comment": "玩家放弃任务后续",
@@ -1599,8 +1702,8 @@
         {
           "$type": "miHoYo.HYG.JsonGraph.NodeEditorData, Assembly-CSharp",
           "pos": {
-            "x": 1744.0,
-            "y": 944.0
+            "x": 2704.0,
+            "y": 1136.0
           },
           "guid": "96027684-2081-4796-b36f-ec06b50340e4",
           "comment": "玩家放弃任务后续",
@@ -1610,8 +1713,8 @@
         {
           "$type": "miHoYo.HYG.JsonGraph.NodeEditorData, Assembly-CSharp",
           "pos": {
-            "x": 2544.0,
-            "y": -656.0
+            "x": 2528.0,
+            "y": -1280.0
           },
           "guid": "44a38b89-f53b-4f36-8501-809c750b55d7",
           "comment": "",
@@ -1621,8 +1724,8 @@
         {
           "$type": "miHoYo.HYG.JsonGraph.NodeEditorData, Assembly-CSharp",
           "pos": {
-            "x": 2115.225,
-            "y": -15.8259888
+            "x": 2160.0,
+            "y": -16.0
           },
           "guid": "e76043e5-0c2a-4a16-93fa-a144557e42d6",
           "comment": "",
@@ -1632,8 +1735,8 @@
         {
           "$type": "miHoYo.HYG.JsonGraph.NodeEditorData, Assembly-CSharp",
           "pos": {
-            "x": 3152.0,
-            "y": 864.0
+            "x": 4448.0,
+            "y": 1040.0
           },
           "guid": "227cb027-715c-4402-94da-64286f5433d1",
           "comment": "",
@@ -1643,8 +1746,8 @@
         {
           "$type": "miHoYo.HYG.JsonGraph.NodeEditorData, Assembly-CSharp",
           "pos": {
-            "x": 2432.0,
-            "y": 880.0
+            "x": 3392.0,
+            "y": 1072.0
           },
           "guid": "5bc9a4c0-ed0a-4789-8d57-f65ed64ea9f1",
           "comment": "",
@@ -1654,11 +1757,55 @@
         {
           "$type": "miHoYo.HYG.JsonGraph.NodeEditorData, Assembly-CSharp",
           "pos": {
-            "x": 4032.0,
-            "y": 752.0
+            "x": 5216.0,
+            "y": 912.0
           },
           "guid": "f5193f10-9341-453a-830c-cfdbe9ff4845",
           "comment": "记录Log",
+          "locked": false,
+          "collapse": false
+        },
+        {
+          "$type": "miHoYo.HYG.JsonGraph.NodeEditorData, Assembly-CSharp",
+          "pos": {
+            "x": 32.0,
+            "y": 816.0
+          },
+          "guid": "ea49f213-edf2-45aa-9146-a9753a390396",
+          "comment": "",
+          "locked": false,
+          "collapse": false
+        },
+        {
+          "$type": "miHoYo.HYG.JsonGraph.NodeEditorData, Assembly-CSharp",
+          "pos": {
+            "x": 528.0,
+            "y": 944.0
+          },
+          "guid": "4bc87311-4e7c-40fb-aeb8-d67b029ae2b0",
+          "comment": "",
+          "locked": false,
+          "collapse": false
+        },
+        {
+          "$type": "miHoYo.HYG.JsonGraph.NodeEditorData, Assembly-CSharp",
+          "pos": {
+            "x": 592.0,
+            "y": 608.0
+          },
+          "guid": "7dd2532c-833c-480d-905e-fb8d4974cdd5",
+          "comment": "",
+          "locked": false,
+          "collapse": false
+        },
+        {
+          "$type": "miHoYo.HYG.JsonGraph.NodeEditorData, Assembly-CSharp",
+          "pos": {
+            "x": 4000.0,
+            "y": 928.0
+          },
+          "guid": "aff29019-9274-46ba-850c-360c688435fa",
+          "comment": "",
           "locked": false,
           "collapse": false
         }
