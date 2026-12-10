@@ -103,8 +103,33 @@
       "nameHistory": [
         "StartEndJiaoNangPosRange-5134aacb5deb300408ce44b99720e2ac-0"
       ]
+    },
+    {
+      "isStatic": false,
+      "mustNoSharing": false,
+      "showName": "CookerPosition",
+      "DataType": 11,
+      "sharingStrategy": 2,
+      "category": null,
+      "comment": "烹饪台初始化点位",
+      "nameHistory": [
+        "CookerPostion-5134aacb5deb300408ce44b99720e2ac-0",
+        "CookerPosition-5134aacb5deb300408ce44b99720e2ac-0"
+      ]
+    },
+    {
+      "isStatic": false,
+      "mustNoSharing": false,
+      "showName": "WorkBenchPosition",
+      "DataType": 11,
+      "sharingStrategy": 2,
+      "category": null,
+      "comment": "工具台初始化点位",
+      "nameHistory": [
+        "WorkBenchPosition-5134aacb5deb300408ce44b99720e2ac-0"
+      ]
     }
   ],
-  "keysHash": -1944486170,
+  "keysHash": 293973905,
   "genCodePath": null
 }

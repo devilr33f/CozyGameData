@@ -7,7 +7,7 @@ Game data of the **Petit Planet** client (`live_1.0`), exported automatically by
 
 No licence is granted for the game data: it belongs to its owners. No game binaries, textures, audio, or personal data are included — structured text/JSON game configuration data only.
 
-This snapshot: **`6985807-d1788999-r1788999`** (client build 6985807, data revision 1788999, resource revision 1788999).
+This snapshot: **`6985807-d1799978-r1796635`** (client build 6985807, data revision 1799978, resource revision 1796635).
 
 ## Updates
 
@@ -15,7 +15,7 @@ Starcove's pipeline checks the game's launcher and dispatch servers every 30 min
 
 ### Version key
 
-`<build>-d<dataRevision>-r<resRevision>`, for example `6985807-d1788999-r1788999`:
+`<build>-d<dataRevision>-r<resRevision>`, for example `6985807-d1799978-r1796635`:
 
 | Part | What it is |
 |---|---|
@@ -30,18 +30,18 @@ A new revision on either track is a new key. The silence track is not part of th
 | Field | This snapshot | What it is |
 |---|---|---|
 | `build` | 6985807 | client build |
-| `dataBranch`, `dataRevision`, `dataSuffix` | `live_1.0`, 1788999, `7e4bf525f6` | design-data track: branch, revision, suffix |
-| `resBranch`, `resRevision`, `resSuffix` | `live_1.0`, 1788999, `7e4bf525f6` | resource track: branch, revision, suffix |
-| `silenceBranch`, `silenceRevision`, `silenceSuffix` | `live_1.0`, 1788999, `7e4bf525f6` | silence track: branch, revision, suffix |
+| `dataBranch`, `dataRevision`, `dataSuffix` | `live_1.0`, 1799978, `29bb39030c` | design-data track: branch, revision, suffix |
+| `resBranch`, `resRevision`, `resSuffix` | `live_1.0`, 1796635, `7135026d65` | resource track: branch, revision, suffix |
+| `silenceBranch`, `silenceRevision`, `silenceSuffix` | `live_1.0`, 1796635, `7135026d65` | silence track: branch, revision, suffix |
 | `counts.excel.tables` | 724 | files in `ExcelBinOutput/` |
-| `counts.excel.rows` | 79,817 | rows in those files |
+| `counts.excel.rows` | 79,831 | rows in those files |
 | `counts.textMap.<LANG>` | table below | strings per language |
-| `counts.binOutput.files` | 29,414 | files in `BinOutput/` |
-| `counts.binOutput.bytes` | 576,452,138 (576 MB) | size of those files |
+| `counts.binOutput.files` | 29,416 | files in `BinOutput/` |
+| `counts.binOutput.bytes` | 576,521,804 (577 MB) | size of those files |
 
 | Language | File | Strings |
 |---|---|---|
-| `CHS` | `TextMap/TextMapCHS.json` | 129,156 |
+| `CHS` | `TextMap/TextMapCHS.json` | 129,159 |
 | `CHT` | `TextMap/TextMapCHT.json` | 117,490 |
 | `DE` | `TextMap/TextMapDE.json` | 117,471 |
 | `EN` | `TextMap/TextMapEN.json` | 129,007 |
@@ -61,9 +61,9 @@ A new revision on either track is a new key. The silence track is not part of th
 
 | Path | Contents |
 |---|---|
-| `ExcelBinOutput/<Class>.json` | 724 non-empty ExcelData tables (79,817 rows), one JSON array of row objects per client class |
+| `ExcelBinOutput/<Class>.json` | 724 non-empty ExcelData tables (79,831 rows), one JSON array of row objects per client class |
 | `TextMap/TextMap<LANG>.json` | the text of one language, keyed by TextMap hash; 15 languages: `CHS`, `CHT`, `DE`, `EN`, `ES`, `FR`, `ID`, `IT`, `JP`, `KR`, `PT`, `RU`, `TH`, `TR`, `VI` |
-| `BinOutput/<path>` | 29,414 JSON, SRT and TXT configs from the client's data bundle, at their client path without the leading `Data/`; lip-sync data (`PerformLipData/`) is left out |
+| `BinOutput/<path>` | 29,416 JSON, SRT and TXT configs from the client's data bundle, at their client path without the leading `Data/`; lip-sync data (`PerformLipData/`) is left out |
 | `version.json` | build, revisions and counts of this snapshot (above) |
 
 ### ExcelBinOutput
@@ -95,7 +95,7 @@ cd CozyGameData
 git sparse-checkout set ExcelBinOutput TextMap
 ```
 
-- Most of a full checkout is `BinOutput/`: 576 MB in 29,414 files. The sparse checkout above leaves it out.
+- Most of a full checkout is `BinOutput/`: 577 MB in 29,416 files. The sparse checkout above leaves it out.
 - On Windows, a clone in a deep folder can pass the 260-character path limit in `BinOutput/`. Clone into a short path, run `git config --global core.longpaths true` before cloning, or leave `BinOutput/` out.
 - The text of a table row, in Python:
 

@@ -45,7 +45,7 @@
       }
     }
   },
-  "UseFakeAvatar": true,
+  "UseFakeAvatar": false,
   "ManualHideBlackScreen": false,
   "PostFinishBlackScreenDelay": 0.0,
   "UseStagingDummy": false,

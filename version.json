@@ -1,21 +1,21 @@
 {
   "build": 6985807,
   "dataBranch": "live_1.0",
-  "dataRevision": 1788999,
-  "dataSuffix": "7e4bf525f6",
+  "dataRevision": 1799978,
+  "dataSuffix": "29bb39030c",
   "resBranch": "live_1.0",
-  "resRevision": 1788999,
-  "resSuffix": "7e4bf525f6",
+  "resRevision": 1796635,
+  "resSuffix": "7135026d65",
   "silenceBranch": "live_1.0",
-  "silenceRevision": 1788999,
-  "silenceSuffix": "7e4bf525f6",
+  "silenceRevision": 1796635,
+  "silenceSuffix": "7135026d65",
   "counts": {
     "excel": {
       "tables": 724,
-      "rows": 79817
+      "rows": 79831
     },
     "textMap": {
-      "CHS": 129156,
+      "CHS": 129159,
       "CHT": 117490,
       "DE": 117471,
       "EN": 129007,
@@ -32,8 +32,8 @@
       "VI": 117503
     },
     "binOutput": {
-      "files": 29414,
-      "bytes": 576452138
+      "files": 29416,
+      "bytes": 576521804
     }
   }
 }

@@ -17387,8 +17387,9 @@
     "assetpath": "Entity/Furniture/16_DecorFurn/1606_Dimian/2447_Furn_1606dimian_xinglizhiyebilu",
     "sizex": 4,
     "sizez": 2,
+    "planecfgid": 37,
     "editpermission": -1,
-    "eicid": 2000003
+    "eicid": 9999232
   },
   {
     "id": 2447,

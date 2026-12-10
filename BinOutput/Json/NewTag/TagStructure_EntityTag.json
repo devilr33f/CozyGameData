@@ -312,7 +312,8 @@
         1159655990,
         328760843,
         1007244510,
-        598185624
+        598185624,
+        562168896
       ],
       "InferredIds": []
     },
@@ -4611,6 +4612,15 @@
       "EnumName": "TafaSeaFish",
       "IsVirtual": false,
       "ParentId": 293632457,
+      "Children": [],
+      "InferredIds": []
+    },
+    "562168896": {
+      "TagId": 562168896,
+      "TagName": "NPC送的生日礼物",
+      "EnumName": "NPCBirthdayGift",
+      "IsVirtual": false,
+      "ParentId": 40,
       "Children": [],
       "InferredIds": []
     },
