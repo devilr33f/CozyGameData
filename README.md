@@ -7,7 +7,7 @@ Game data of the **Petit Planet** client (`live_1.0`), exported automatically by
 
 No licence is granted for the game data: it belongs to its owners. No game binaries, textures, audio, or personal data are included — structured text/JSON game configuration data only.
 
-This snapshot: **`6985807-d1799978-r1804170`** (client build 6985807, data revision 1799978, resource revision 1804170).
+This snapshot: **`6985807-d1807739-r1804170`** (client build 6985807, data revision 1807739, resource revision 1804170).
 
 ## Updates
 
@@ -15,7 +15,7 @@ Starcove's pipeline checks the game's launcher and dispatch servers every 30 min
 
 ### Version key
 
-`<build>-d<dataRevision>-r<resRevision>`, for example `6985807-d1799978-r1804170`:
+`<build>-d<dataRevision>-r<resRevision>`, for example `6985807-d1807739-r1804170`:
 
 | Part | What it is |
 |---|---|
@@ -30,14 +30,14 @@ A new revision on either track is a new key. The silence track is not part of th
 | Field | This snapshot | What it is |
 |---|---|---|
 | `build` | 6985807 | client build |
-| `dataBranch`, `dataRevision`, `dataSuffix` | `live_1.0`, 1799978, `29bb39030c` | design-data track: branch, revision, suffix |
+| `dataBranch`, `dataRevision`, `dataSuffix` | `live_1.0`, 1807739, `633d04a6d4` | design-data track: branch, revision, suffix |
 | `resBranch`, `resRevision`, `resSuffix` | `live_1.0`, 1804170, `3abea90950` | resource track: branch, revision, suffix |
 | `silenceBranch`, `silenceRevision`, `silenceSuffix` | `live_1.0`, 1796635, `7135026d65` | silence track: branch, revision, suffix |
 | `counts.excel.tables` | 724 | files in `ExcelBinOutput/` |
 | `counts.excel.rows` | 79,831 | rows in those files |
 | `counts.textMap.<LANG>` | table below | strings per language |
 | `counts.binOutput.files` | 29,416 | files in `BinOutput/` |
-| `counts.binOutput.bytes` | 576,521,804 (577 MB) | size of those files |
+| `counts.binOutput.bytes` | 576,521,781 (577 MB) | size of those files |
 
 | Language | File | Strings |
 |---|---|---|

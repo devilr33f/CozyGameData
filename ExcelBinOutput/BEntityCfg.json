@@ -23375,7 +23375,6 @@
     "assetpath": "Entity/GameplayEntity/13_Station/1073901_GameplayEntity_Station_seasonentry_Decoration_S1/Prefab/1073901_Station_seasonentry_Decoration_Snow_S1",
     "sizex": 2,
     "sizez": 2,
-    "editpermission": -1,
     "eicid": 1100002
   },
   {
@@ -23384,7 +23383,6 @@
     "assetpath": "Entity/GameplayEntity/13_Station/1073902_GameplayEntity_Station_seasonentry_Decoration_S2/Prefab/1073902_Station_seasonentry_Decoration_Moss_S2",
     "sizex": 2,
     "sizez": 2,
-    "editpermission": -1,
     "eicid": 1100002
   },
   {
@@ -23519,7 +23517,6 @@
     "assetpath": "Entity/GameplayEntity/11_StarMessage/10739_GameplayEntity_StarMessage_seasonentry/10739_GameplayEntity_StarMessage_seasonentry",
     "sizex": 6,
     "sizez": 2,
-    "editpermission": -1,
     "eicid": 1100011
   },
   {
@@ -23528,7 +23525,6 @@
     "assetpath": "Scene/Model/Station/10740_GameplayEntity_Station_lighthouse",
     "sizex": 4,
     "sizez": 4,
-    "editpermission": -1,
     "eicid": 9999213
   },
   {
@@ -23537,7 +23533,6 @@
     "assetpath": "Entity/GameplayEntity/21_Scene/10741_GameplayEntity_Station_management",
     "sizex": 4,
     "sizez": 2,
-    "editpermission": -1,
     "eicid": 90204
   },
   {
@@ -23546,7 +23541,6 @@
     "assetpath": "Entity/GameplayEntity/13_Station/10742_10742_GameplayEntity_Station_stationsignboard",
     "sizex": 4,
     "sizez": 2,
-    "editpermission": -1,
     "eicid": 9999227
   },
   {

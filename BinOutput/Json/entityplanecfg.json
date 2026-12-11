@@ -3051,8 +3051,8 @@
           "length": 0,
           "count": 0
         },
-        "planeEntityEditPermission": -1,
-        "applyEditPermissonToOwnedEntities": false,
+        "planeEntityEditPermission": 0,
+        "applyEditPermissonToOwnedEntities": true,
         "pivotWorldPosition": {
           "x": -3.382,
           "y": 0.17,
@@ -3093,8 +3093,8 @@
           "length": 0,
           "count": 0
         },
-        "planeEntityEditPermission": -1,
-        "applyEditPermissonToOwnedEntities": false,
+        "planeEntityEditPermission": 0,
+        "applyEditPermissonToOwnedEntities": true,
         "pivotWorldPosition": {
           "x": -2.695,
           "y": 0.17,
@@ -3135,8 +3135,8 @@
           "length": 0,
           "count": 0
         },
-        "planeEntityEditPermission": -1,
-        "applyEditPermissonToOwnedEntities": false,
+        "planeEntityEditPermission": 0,
+        "applyEditPermissonToOwnedEntities": true,
         "pivotWorldPosition": {
           "x": 1.208,
           "y": 0.17,
@@ -3183,7 +3183,7 @@
           "count": 0
         },
         "planeEntityEditPermission": 0,
-        "applyEditPermissonToOwnedEntities": false,
+        "applyEditPermissonToOwnedEntities": true,
         "pivotWorldPosition": {
           "x": -3.106,
           "y": 0.714,
@@ -3224,8 +3224,8 @@
           "length": 0,
           "count": 0
         },
-        "planeEntityEditPermission": -1,
-        "applyEditPermissonToOwnedEntities": false,
+        "planeEntityEditPermission": 0,
+        "applyEditPermissonToOwnedEntities": true,
         "pivotWorldPosition": {
           "x": 3.781,
           "y": 1.334,
@@ -3781,7 +3781,7 @@
           "count": 0
         },
         "planeEntityEditPermission": 0,
-        "applyEditPermissonToOwnedEntities": false,
+        "applyEditPermissonToOwnedEntities": true,
         "pivotWorldPosition": {
           "x": -4.52,
           "y": 0.0549,
@@ -3822,8 +3822,8 @@
           "length": 0,
           "count": 0
         },
-        "planeEntityEditPermission": -1,
-        "applyEditPermissonToOwnedEntities": false,
+        "planeEntityEditPermission": 0,
+        "applyEditPermissonToOwnedEntities": true,
         "pivotWorldPosition": {
           "x": 4.835,
           "y": 0.163,
@@ -3864,8 +3864,8 @@
           "length": 0,
           "count": 0
         },
-        "planeEntityEditPermission": -1,
-        "applyEditPermissonToOwnedEntities": false,
+        "planeEntityEditPermission": 0,
+        "applyEditPermissonToOwnedEntities": true,
         "pivotWorldPosition": {
           "x": -8.901,
           "y": 0.0,
@@ -3906,8 +3906,8 @@
           "length": 0,
           "count": 0
         },
-        "planeEntityEditPermission": -1,
-        "applyEditPermissonToOwnedEntities": false,
+        "planeEntityEditPermission": 0,
+        "applyEditPermissonToOwnedEntities": true,
         "pivotWorldPosition": {
           "x": -8.906,
           "y": 0.0,
@@ -3999,7 +3999,7 @@
           "count": 0
         },
         "planeEntityEditPermission": 0,
-        "applyEditPermissonToOwnedEntities": false,
+        "applyEditPermissonToOwnedEntities": true,
         "pivotWorldPosition": {
           "x": -4.35,
           "y": 0.16,
@@ -4040,8 +4040,8 @@
           "length": 0,
           "count": 0
         },
-        "planeEntityEditPermission": -1,
-        "applyEditPermissonToOwnedEntities": false,
+        "planeEntityEditPermission": 0,
+        "applyEditPermissonToOwnedEntities": true,
         "pivotWorldPosition": {
           "x": -0.625,
           "y": 0.0,
@@ -4082,8 +4082,8 @@
           "length": 0,
           "count": 0
         },
-        "planeEntityEditPermission": -1,
-        "applyEditPermissonToOwnedEntities": false,
+        "planeEntityEditPermission": 0,
+        "applyEditPermissonToOwnedEntities": true,
         "pivotWorldPosition": {
           "x": -0.612,
           "y": 0.254,
@@ -4124,8 +4124,8 @@
           "length": 0,
           "count": 0
         },
-        "planeEntityEditPermission": -1,
-        "applyEditPermissonToOwnedEntities": false,
+        "planeEntityEditPermission": 0,
+        "applyEditPermissonToOwnedEntities": true,
         "pivotWorldPosition": {
           "x": 3.974,
           "y": 1.08,

@@ -1,8 +1,8 @@
 {
   "build": 6985807,
   "dataBranch": "live_1.0",
-  "dataRevision": 1799978,
-  "dataSuffix": "29bb39030c",
+  "dataRevision": 1807739,
+  "dataSuffix": "633d04a6d4",
   "resBranch": "live_1.0",
   "resRevision": 1804170,
   "resSuffix": "3abea90950",
@@ -33,7 +33,7 @@
     },
     "binOutput": {
       "files": 29416,
-      "bytes": 576521804
+      "bytes": 576521781
     }
   }
 }
