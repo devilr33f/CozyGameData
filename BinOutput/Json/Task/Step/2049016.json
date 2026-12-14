@@ -19,7 +19,7 @@
   },
   "FinishConditionTree": {
     "childList": {
-      "operator": 0,
+      "operator": 1,
       "isNot": false,
       "nodeList": [
         {
