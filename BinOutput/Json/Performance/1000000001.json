@@ -2601,6 +2601,10 @@
                             "parameters": []
                           }
                         }
+                      },
+                      {
+                        "$type": "miHoYo.HYG.DataSharing.ConfigVarFixedBool, Assembly-CSharp",
+                        "_value": false
                       }
                     ]
                   }

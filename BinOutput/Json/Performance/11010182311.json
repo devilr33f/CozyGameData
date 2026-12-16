@@ -180,11 +180,11 @@
                 "durationMap": null,
                 "chatType": 0
               },
-              "content": "{A缇卡成熟}<style=PlayerName>{玩家昵称}</style>，我知道的，\n像你我这样的成熟大人，\n都会留下一些有意义的时刻，对吧？",
+              "content": "{A缇卡成熟}<style=PlayerName>{me}</style>，我知道的，\n像你我这样的成熟大人，\n都会留下一些有意义的时刻，对吧？",
               "content_l10n": {
                 "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
                 "textId": "Performance_11010182311_4292129462_content",
-                "value": "{A缇卡成熟}<style=PlayerName>{玩家昵称}</style>，我知道的，\n像你我这样的成熟大人，\n都会留下一些有意义的时刻，对吧？",
+                "value": "{A缇卡成熟}<style=PlayerName>{me}</style>，我知道的，\n像你我这样的成熟大人，\n都会留下一些有意义的时刻，对吧？",
                 "duration": null,
                 "durationMap": null,
                 "chatType": 0

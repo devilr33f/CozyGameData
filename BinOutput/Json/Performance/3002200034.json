@@ -133,11 +133,11 @@
                 "durationMap": null,
                 "chatType": 0
               },
-              "content": "宝剑赠英雄，小花赠棋子——{短暂停}\n追随悬崖上的士兵，将<style=Highlight>合适颜色</style>的花种在棋子前，\n可以得到星海的护佑！",
+              "content": "沿途需观察，小心勿摘花！——{短暂停}\n观察悬崖上的棋子，查看颜色与外形，\n猜测<style=Highlight>对应种类</style>的花，并种在守卫桩前。",
               "content_l10n": {
                 "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
                 "textId": "Performance_3002200034_3215426720_content",
-                "value": "宝剑赠英雄，小花赠棋子——{短暂停}\n追随悬崖上的士兵，将<style=Highlight>合适颜色</style>的花种在棋子前，\n可以得到星海的护佑！",
+                "value": "沿途需观察，小心勿摘花！——{短暂停}\n观察悬崖上的棋子，查看颜色与外形，\n猜测<style=Highlight>对应种类</style>的花，并种在守卫桩前。",
                 "duration": null,
                 "durationMap": null,
                 "chatType": 0

@@ -1818,17 +1818,17 @@
               "fakeName": null,
               "fakeName_l10n": {
                 "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
-                "textId": "Performance_1010132201_1959605921_fakeName",
+                "textId": "Performance_1010132201_2592069792_fakeName",
                 "value": null,
                 "duration": null,
                 "durationMap": null,
                 "chatType": 0
               },
-              "content": "对了，我会等到<style=Highlight>晚上</style>合适的时间再<style=Highlight>出发</style>，\n{A点头}在那之前，你可以随时找我调整计划。\n有其他需要我的地方，也尽管告诉我。",
+              "content": "对了，我会等到<style=Highlight>晚上</style>合适的时间再<style=Highlight>出发</style>。",
               "content_l10n": {
                 "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
-                "textId": "Performance_1010132201_1959605921_content",
-                "value": "对了，我会等到<style=Highlight>晚上</style>合适的时间再<style=Highlight>出发</style>，\n{A点头}在那之前，你可以随时找我调整计划。\n有其他需要我的地方，也尽管告诉我。",
+                "textId": "Performance_1010132201_2592069792_content",
+                "value": "对了，我会等到<style=Highlight>晚上</style>合适的时间再<style=Highlight>出发</style>。",
                 "duration": null,
                 "durationMap": null,
                 "chatType": 0
@@ -1840,7 +1840,7 @@
               "expressiveDesc": null,
               "phraseSelectionKey": "cfg:0",
               "phraseId": 0,
-              "textGuid": 1959605921,
+              "textGuid": 2592069792,
               "frameStyleId": 0
             }
           ]

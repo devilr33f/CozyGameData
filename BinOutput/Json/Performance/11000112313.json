@@ -205,11 +205,11 @@
                 "durationMap": null,
                 "chatType": 0
               },
-              "content": "{A蛮蛮抱拳}<style=PlayerName>{玩家昵称}</style>，\n你骨骼惊奇，实属武学奇才。\n这套<style=Highlight>咏春</style>，我在此正式传授与你。",
+              "content": "{A蛮蛮抱拳}<style=PlayerName>{me}</style>，\n你骨骼惊奇，实属武学奇才。\n这套<style=Highlight>咏春</style>，我在此正式传授与你。",
               "content_l10n": {
                 "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
                 "textId": "Performance_11000112313_4292125391_content",
-                "value": "{A蛮蛮抱拳}<style=PlayerName>{玩家昵称}</style>，\n你骨骼惊奇，实属武学奇才。\n这套<style=Highlight>咏春</style>，我在此正式传授与你。",
+                "value": "{A蛮蛮抱拳}<style=PlayerName>{me}</style>，\n你骨骼惊奇，实属武学奇才。\n这套<style=Highlight>咏春</style>，我在此正式传授与你。",
                 "duration": null,
                 "durationMap": null,
                 "chatType": 0

@@ -180,11 +180,11 @@
                 "durationMap": null,
                 "chatType": 0
               },
-              "content": "不知不觉，和<style=PlayerName>{玩家昵称}</style>师匠，\n经历了这么——多的冒险。",
+              "content": "不知不觉，和<style=PlayerName>{me}</style>师匠，\n经历了这么——多的冒险。",
               "content_l10n": {
                 "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
                 "textId": "Performance_11010092319_2824181175_content",
-                "value": "不知不觉，和<style=PlayerName>{玩家昵称}</style>师匠，\n经历了这么——多的冒险。",
+                "value": "不知不觉，和<style=PlayerName>{me}</style>师匠，\n经历了这么——多的冒险。",
                 "duration": null,
                 "durationMap": null,
                 "chatType": 0

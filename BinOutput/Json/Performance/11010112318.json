@@ -164,11 +164,11 @@
                 "durationMap": null,
                 "chatType": 0
               },
-              "content": "{A看我的}<style=PlayerName>{玩家昵称}</style>，来！碰个头。\n我感觉到一种前所未有的力量……\n这<style=Highlight>露卡果实：云霞织崖</style>，我想送给你。",
+              "content": "{A看我的}<style=PlayerName>{me}</style>，来！碰个头。\n我感觉到一种前所未有的力量……\n这<style=Highlight>露卡果实：云霞织崖</style>，我想送给你。",
               "content_l10n": {
                 "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
                 "textId": "Performance_11010112318_2824177081_content",
-                "value": "{A看我的}<style=PlayerName>{玩家昵称}</style>，来！碰个头。\n我感觉到一种前所未有的力量……\n这<style=Highlight>露卡果实：云霞织崖</style>，我想送给你。",
+                "value": "{A看我的}<style=PlayerName>{me}</style>，来！碰个头。\n我感觉到一种前所未有的力量……\n这<style=Highlight>露卡果实：云霞织崖</style>，我想送给你。",
                 "duration": null,
                 "durationMap": null,
                 "chatType": 0

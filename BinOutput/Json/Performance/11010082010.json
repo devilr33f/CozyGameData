@@ -1558,7 +1558,8 @@
         "$type": "miHoYo.HYG.Performance.CfgPerformAction, Assembly-CSharp",
         "action": {
           "$type": "miHoYo.HYG.Performance.SendGiftDone, Assembly-CSharp",
-          "reason": 0
+          "reason": 0,
+          "npcIdConfigVar": null
         },
         "infos": {
           "$type": "System.Collections.Generic.List`1[[miHoYo.HYG.Performance.StringInOdinList, Assembly-CSharp]], mscorlib",
@@ -2874,6 +2875,26 @@
             {
               "$type": "miHoYo.HYG.GameplayTags.GameplayTag, Assembly-CSharp",
               "TagId": 20026
+            },
+            {
+              "$type": "miHoYo.HYG.GameplayTags.GameplayTag, Assembly-CSharp",
+              "TagId": 1271351173
+            },
+            {
+              "$type": "miHoYo.HYG.GameplayTags.GameplayTag, Assembly-CSharp",
+              "TagId": 20018
+            },
+            {
+              "$type": "miHoYo.HYG.GameplayTags.GameplayTag, Assembly-CSharp",
+              "TagId": 112960833
+            },
+            {
+              "$type": "miHoYo.HYG.GameplayTags.GameplayTag, Assembly-CSharp",
+              "TagId": 20019
+            },
+            {
+              "$type": "miHoYo.HYG.GameplayTags.GameplayTag, Assembly-CSharp",
+              "TagId": 20038
             }
           ]
         },
@@ -2964,6 +2985,10 @@
             {
               "$type": "miHoYo.HYG.GameplayTags.GameplayTag, Assembly-CSharp",
               "TagId": 30089
+            },
+            {
+              "$type": "miHoYo.HYG.GameplayTags.GameplayTag, Assembly-CSharp",
+              "TagId": 852963396
             }
           ]
         },
@@ -3038,7 +3063,12 @@
         },
         "avoidTagsNew": {
           "$type": "System.Collections.Generic.List`1[[miHoYo.HYG.GameplayTags.GameplayTag, Assembly-CSharp]], mscorlib",
-          "$values": []
+          "$values": [
+            {
+              "$type": "miHoYo.HYG.GameplayTags.GameplayTag, Assembly-CSharp",
+              "TagId": 1085052301
+            }
+          ]
         },
         "additionTagsNew": {
           "$type": "System.Collections.Generic.List`1[[miHoYo.HYG.GameplayTags.GameplayTag, Assembly-CSharp]], mscorlib",
@@ -3894,8 +3924,8 @@
         {
           "$type": "miHoYo.HYG.JsonGraph.NodeEditorData, Assembly-CSharp",
           "pos": {
-            "x": 1904.0,
-            "y": -1904.0
+            "x": 1920.0,
+            "y": -2032.0
           },
           "guid": "01481338-6acd-4cc0-b2b1-e6ee45a43ea1",
           "comment": "",

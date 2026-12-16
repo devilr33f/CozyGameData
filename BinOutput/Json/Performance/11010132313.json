@@ -164,11 +164,11 @@
                 "durationMap": null,
                 "chatType": 0
               },
-              "content": "{A歪头}说起来，<style=PlayerName>{玩家昵称}</style>有没有过这种情况？\n嘴上说着要勇敢面对困难，但行动上……\n还是非常诚实地逃避。",
+              "content": "{A歪头}说起来，<style=PlayerName>{me}</style>有没有过这种情况？\n嘴上说着要勇敢面对困难，但行动上……\n还是非常诚实地逃避。",
               "content_l10n": {
                 "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
                 "textId": "Performance_11010132313_4098891170_content",
-                "value": "{A歪头}说起来，<style=PlayerName>{玩家昵称}</style>有没有过这种情况？\n嘴上说着要勇敢面对困难，但行动上……\n还是非常诚实地逃避。",
+                "value": "{A歪头}说起来，<style=PlayerName>{me}</style>有没有过这种情况？\n嘴上说着要勇敢面对困难，但行动上……\n还是非常诚实地逃避。",
                 "duration": null,
                 "durationMap": null,
                 "chatType": 0

@@ -164,11 +164,11 @@
                 "durationMap": null,
                 "chatType": 0
               },
-              "content": "{A八段锦}<style=PlayerName>{玩家昵称}</style>，我打<style=Highlight>八段锦</style>吓到你了嘛？\n刚刚田地里趴久了，\n觉得脖子和膝盖好酸好酸……",
+              "content": "{A八段锦}<style=PlayerName>{me}</style>，我打<style=Highlight>八段锦</style>吓到你了嘛？\n刚刚田地里趴久了，\n觉得脖子和膝盖好酸好酸……",
               "content_l10n": {
                 "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
                 "textId": "Performance_11010102313_2824193442_content",
-                "value": "{A八段锦}<style=PlayerName>{玩家昵称}</style>，我打<style=Highlight>八段锦</style>吓到你了嘛？\n刚刚田地里趴久了，\n觉得脖子和膝盖好酸好酸……",
+                "value": "{A八段锦}<style=PlayerName>{me}</style>，我打<style=Highlight>八段锦</style>吓到你了嘛？\n刚刚田地里趴久了，\n觉得脖子和膝盖好酸好酸……",
                 "duration": null,
                 "durationMap": null,
                 "chatType": 0

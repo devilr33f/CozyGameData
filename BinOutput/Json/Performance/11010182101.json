@@ -1416,11 +1416,11 @@
                 "durationMap": null,
                 "chatType": 0
               },
-              "content": "{A笑哈哈}哇！<style=PlayerName>{玩家昵称}</style>也来这里玩？\n我告诉你一个超级大的秘密——\n这里有闪闪发亮的宝藏！",
+              "content": "{A笑哈哈}哇！<style=PlayerName>{玩家昵称}</style>也来这里玩？\n我告诉你一个超级大的秘密——\n这里超级好看的！",
               "content_l10n": {
                 "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
                 "textId": "Performance_11010182101_1432459186_content",
-                "value": "{A笑哈哈}哇！<style=PlayerName>{玩家昵称}</style>也来这里玩？\n我告诉你一个超级大的秘密——\n这里有闪闪发亮的宝藏！",
+                "value": "{A笑哈哈}哇！<style=PlayerName>{玩家昵称}</style>也来这里玩？\n我告诉你一个超级大的秘密——\n这里超级好看的！",
                 "duration": null,
                 "durationMap": null,
                 "chatType": 0

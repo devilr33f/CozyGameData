@@ -180,11 +180,11 @@
                 "durationMap": null,
                 "chatType": 0
               },
-              "content": "<style=PlayerName>{玩家昵称}</style>，向你致意。\n请收下这些礼物——\n{A点头}不必客气，你值得一切。",
+              "content": "<style=PlayerName>{me}</style>，向你致意。\n请收下这些礼物——\n{A点头}不必客气，你值得一切。",
               "content_l10n": {
                 "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
                 "textId": "Performance_11010172319_3456599200_content",
-                "value": "<style=PlayerName>{玩家昵称}</style>，向你致意。\n请收下这些礼物——\n{A点头}不必客气，你值得一切。",
+                "value": "<style=PlayerName>{me}</style>，向你致意。\n请收下这些礼物——\n{A点头}不必客气，你值得一切。",
                 "duration": null,
                 "durationMap": null,
                 "chatType": 0

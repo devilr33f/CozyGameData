@@ -4,41 +4,6 @@
       "baseData": {
         "guid": "1001",
         "sceneType": 9,
-        "configId": 1628,
-        "location": {
-          "plane": {
-            "x": 7,
-            "z": 6,
-            "dir": 2
-          }
-        },
-        "count": 1,
-        "portalComponent": {},
-        "slotsData": {},
-        "treeInfo": {},
-        "plantInfo": {
-          "fruitsInfo": {
-            "fruits": {}
-          }
-        },
-        "dropItem": {},
-        "entitySize": {
-          "x": 4,
-          "y": 2
-        },
-        "ownership": {},
-        "clientTmpGuid": "1001",
-        "entityFurnitureInfo": {},
-        "snowmanInfo": {}
-      },
-      "editorData": {
-        "clientGuid": "1001"
-      }
-    },
-    {
-      "baseData": {
-        "guid": "1002",
-        "sceneType": 9,
         "configId": 1629,
         "location": {
           "plane": {
@@ -62,8 +27,45 @@
           "y": 2
         },
         "ownership": {},
+        "clientTmpGuid": "1001",
+        "entityFurnitureInfo": {},
+        "snowballInfo": {},
+        "snowmanInfo": {}
+      },
+      "editorData": {
+        "clientGuid": "1001"
+      }
+    },
+    {
+      "baseData": {
+        "guid": "1002",
+        "sceneType": 9,
+        "configId": 1628,
+        "location": {
+          "plane": {
+            "x": 7,
+            "z": 6,
+            "dir": 2
+          }
+        },
+        "count": 1,
+        "portalComponent": {},
+        "slotsData": {},
+        "treeInfo": {},
+        "plantInfo": {
+          "fruitsInfo": {
+            "fruits": {}
+          }
+        },
+        "dropItem": {},
+        "entitySize": {
+          "x": 4,
+          "y": 2
+        },
+        "ownership": {},
         "clientTmpGuid": "1002",
         "entityFurnitureInfo": {},
+        "snowballInfo": {},
         "snowmanInfo": {}
       },
       "editorData": {
@@ -99,6 +101,7 @@
         "ownership": {},
         "clientTmpGuid": "1003",
         "entityFurnitureInfo": {},
+        "snowballInfo": {},
         "snowmanInfo": {}
       },
       "editorData": {
@@ -108,41 +111,6 @@
     {
       "baseData": {
         "guid": "1004",
-        "sceneType": 9,
-        "configId": 1632,
-        "location": {
-          "plane": {
-            "x": 8,
-            "z": 1,
-            "dir": 1
-          }
-        },
-        "count": 1,
-        "portalComponent": {},
-        "slotsData": {},
-        "treeInfo": {},
-        "plantInfo": {
-          "fruitsInfo": {
-            "fruits": {}
-          }
-        },
-        "dropItem": {},
-        "entitySize": {
-          "x": 4,
-          "y": 2
-        },
-        "ownership": {},
-        "clientTmpGuid": "1004",
-        "entityFurnitureInfo": {},
-        "snowmanInfo": {}
-      },
-      "editorData": {
-        "clientGuid": "1004"
-      }
-    },
-    {
-      "baseData": {
-        "guid": "1005",
         "sceneType": 9,
         "configId": 1627,
         "location": {
@@ -165,8 +133,45 @@
           "y": 4
         },
         "ownership": {},
+        "clientTmpGuid": "1004",
+        "entityFurnitureInfo": {},
+        "snowballInfo": {},
+        "snowmanInfo": {}
+      },
+      "editorData": {
+        "clientGuid": "1004"
+      }
+    },
+    {
+      "baseData": {
+        "guid": "1005",
+        "sceneType": 9,
+        "configId": 1632,
+        "location": {
+          "plane": {
+            "x": 12,
+            "z": 2,
+            "dir": 2
+          }
+        },
+        "count": 1,
+        "portalComponent": {},
+        "slotsData": {},
+        "treeInfo": {},
+        "plantInfo": {
+          "fruitsInfo": {
+            "fruits": {}
+          }
+        },
+        "dropItem": {},
+        "entitySize": {
+          "x": 6,
+          "y": 2
+        },
+        "ownership": {},
         "clientTmpGuid": "1005",
         "entityFurnitureInfo": {},
+        "snowballInfo": {},
         "snowmanInfo": {}
       },
       "editorData": {

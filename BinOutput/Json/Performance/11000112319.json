@@ -180,11 +180,11 @@
                 "durationMap": null,
                 "chatType": 0
               },
-              "content": "{A挑衅坏笑}已经，同<style=PlayerName>{玩家昵称}</style>走过了，\n这么久的漫漫人生路。\n怎么可以没有一点表示？",
+              "content": "{A挑衅坏笑}已经，同<style=PlayerName>{me}</style>走过了，\n这么久的漫漫人生路。\n怎么可以没有一点表示？",
               "content_l10n": {
                 "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
                 "textId": "Performance_11000112319_2824181169_content",
-                "value": "{A挑衅坏笑}已经，同<style=PlayerName>{玩家昵称}</style>走过了，\n这么久的漫漫人生路。\n怎么可以没有一点表示？",
+                "value": "{A挑衅坏笑}已经，同<style=PlayerName>{me}</style>走过了，\n这么久的漫漫人生路。\n怎么可以没有一点表示？",
                 "duration": null,
                 "durationMap": null,
                 "chatType": 0
@@ -221,11 +221,11 @@
                 "durationMap": null,
                 "chatType": 0
               },
-              "content": "我准备了一些<style=Highlight>礼物</style>，\n{A蛮蛮抱拳}<style=PlayerName>{玩家昵称}</style>，请笑纳。",
+              "content": "我准备了一些<style=Highlight>礼物</style>，\n{A蛮蛮抱拳}<style=PlayerName>{me}</style>，请笑纳。",
               "content_l10n": {
                 "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
                 "textId": "Performance_11000112319_2824181170_content",
-                "value": "我准备了一些<style=Highlight>礼物</style>，\n{A蛮蛮抱拳}<style=PlayerName>{玩家昵称}</style>，请笑纳。",
+                "value": "我准备了一些<style=Highlight>礼物</style>，\n{A蛮蛮抱拳}<style=PlayerName>{me}</style>，请笑纳。",
                 "duration": null,
                 "durationMap": null,
                 "chatType": 0

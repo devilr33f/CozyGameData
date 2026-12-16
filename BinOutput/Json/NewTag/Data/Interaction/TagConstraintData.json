@@ -9566,18 +9566,6 @@
           {
             "$type": "miHoYo.HYG.Entities.Interaction.StandableSocketConstraint, Assembly-CSharp",
             "socketName": ""
-          },
-          {
-            "$type": "miHoYo.HYG.Entities.Interaction.ConfigVarConstraint, Assembly-CSharp",
-            "isLocationConstraintConfig": true,
-            "ConfigVarCallerTarget": {
-              "$type": "miHoYo.HYG.DataSharing.ConfigVarIsStandableSocketTerrainHeightConsistent, Assembly-CSharp",
-              "_socketName": null
-            },
-            "ConfigVarOnlyWithTarget": {
-              "$type": "miHoYo.HYG.DataSharing.ConfigVarIsStandableSocketTerrainHeightConsistent, Assembly-CSharp",
-              "_socketName": null
-            }
           }
         ]
       },

@@ -697,7 +697,7 @@
     "galaxyidasnpcstar": 2,
     "ecologyvaluelimit": 35,
     "scenetag": "赶海",
-    "displaybiologyicon": "42016,43004,43018,43020,43032,43043,43054,43055,43057,43059,43060",
+    "displaybiologyicon": "43004,43018,43020,43032,43043,43054,43055,43057,43059,43060",
     "displayspecialtyicon": "52046,52049,52052",
     "islandshotcut": "UISprite/Load/StarExplore/Img_StarExplore_Islet10000219.png"
   },

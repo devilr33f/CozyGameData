@@ -20631,7 +20631,7 @@
     "textid_getpath": 0,
     "textid_getdescribe": 0,
     "textid_itemdescribe": 3872413119,
-    "forbiddenactionsid": 4
+    "forbiddenactionsid": 7
   },
   {
     "id": 11102,
@@ -20647,7 +20647,7 @@
     "textid_getpath": 0,
     "textid_getdescribe": 0,
     "textid_itemdescribe": 3872413120,
-    "forbiddenactionsid": 4
+    "forbiddenactionsid": 7
   },
   {
     "id": 11103,
@@ -20663,7 +20663,7 @@
     "textid_getpath": 0,
     "textid_getdescribe": 0,
     "textid_itemdescribe": 3872413121,
-    "forbiddenactionsid": 4
+    "forbiddenactionsid": 7
   },
   {
     "id": 11104,
@@ -20679,7 +20679,7 @@
     "textid_getpath": 0,
     "textid_getdescribe": 0,
     "textid_itemdescribe": 3872413122,
-    "forbiddenactionsid": 4
+    "forbiddenactionsid": 7
   },
   {
     "id": 11105,
@@ -20695,7 +20695,7 @@
     "textid_getpath": 0,
     "textid_getdescribe": 0,
     "textid_itemdescribe": 3872413123,
-    "forbiddenactionsid": 4
+    "forbiddenactionsid": 7
   },
   {
     "id": 11106,
@@ -20711,7 +20711,7 @@
     "textid_getpath": 0,
     "textid_getdescribe": 0,
     "textid_itemdescribe": 3872413124,
-    "forbiddenactionsid": 4
+    "forbiddenactionsid": 7
   },
   {
     "id": 11107,
@@ -20727,7 +20727,7 @@
     "textid_getpath": 0,
     "textid_getdescribe": 0,
     "textid_itemdescribe": 3872413125,
-    "forbiddenactionsid": 4
+    "forbiddenactionsid": 7
   },
   {
     "id": 11108,
@@ -20743,7 +20743,7 @@
     "textid_getpath": 0,
     "textid_getdescribe": 0,
     "textid_itemdescribe": 3872413126,
-    "forbiddenactionsid": 4
+    "forbiddenactionsid": 7
   },
   {
     "id": 11109,
@@ -20759,7 +20759,7 @@
     "textid_getpath": 0,
     "textid_getdescribe": 0,
     "textid_itemdescribe": 3872413127,
-    "forbiddenactionsid": 4
+    "forbiddenactionsid": 7
   },
   {
     "id": 11110,
@@ -20775,7 +20775,7 @@
     "textid_getpath": 0,
     "textid_getdescribe": 0,
     "textid_itemdescribe": 3872413149,
-    "forbiddenactionsid": 4
+    "forbiddenactionsid": 7
   },
   {
     "id": 11111,
@@ -20791,7 +20791,7 @@
     "textid_getpath": 0,
     "textid_getdescribe": 0,
     "textid_itemdescribe": 3872413150,
-    "forbiddenactionsid": 4
+    "forbiddenactionsid": 7
   },
   {
     "id": 15558,
@@ -56080,7 +56080,7 @@
     "textid_getpath": 0,
     "textid_getdescribe": 0,
     "textid_itemdescribe": 3877033831,
-    "forbiddenactionsid": 1,
+    "forbiddenactionsid": 7,
     "npcclothrecyclenum": 205
   },
   {
@@ -56180,7 +56180,7 @@
     "textid_getpath": 0,
     "textid_getdescribe": 0,
     "textid_itemdescribe": 3877036646,
-    "forbiddenactionsid": 1,
+    "forbiddenactionsid": 7,
     "npcclothrecyclenum": 205
   },
   {
@@ -73411,7 +73411,7 @@
     "textid_getpath": 0,
     "textid_getdescribe": 0,
     "textid_itemdescribe": 4081613236,
-    "forbiddenactionsid": 3
+    "forbiddenactionsid": 1
   },
   {
     "id": 121002,
@@ -73430,7 +73430,7 @@
     "textid_getpath": 0,
     "textid_getdescribe": 0,
     "textid_itemdescribe": 4081613237,
-    "forbiddenactionsid": 3
+    "forbiddenactionsid": 1
   },
   {
     "id": 121003,
@@ -73449,7 +73449,7 @@
     "textid_getpath": 0,
     "textid_getdescribe": 0,
     "textid_itemdescribe": 4081613238,
-    "forbiddenactionsid": 3
+    "forbiddenactionsid": 1
   },
   {
     "id": 121004,
@@ -73468,7 +73468,7 @@
     "textid_getpath": 0,
     "textid_getdescribe": 0,
     "textid_itemdescribe": 4081613239,
-    "forbiddenactionsid": 3
+    "forbiddenactionsid": 1
   },
   {
     "id": 121005,
@@ -73484,7 +73484,7 @@
     "textid_getpath": 0,
     "textid_getdescribe": 0,
     "textid_itemdescribe": 4081613240,
-    "forbiddenactionsid": 3
+    "forbiddenactionsid": 1
   },
   {
     "id": 121006,
@@ -73500,7 +73500,7 @@
     "textid_getpath": 0,
     "textid_getdescribe": 0,
     "textid_itemdescribe": 4081613241,
-    "forbiddenactionsid": 3
+    "forbiddenactionsid": 1
   },
   {
     "id": 121007,
@@ -73516,7 +73516,7 @@
     "textid_getpath": 0,
     "textid_getdescribe": 0,
     "textid_itemdescribe": 4081613242,
-    "forbiddenactionsid": 3
+    "forbiddenactionsid": 1
   },
   {
     "id": 121008,
@@ -73532,7 +73532,7 @@
     "textid_getpath": 0,
     "textid_getdescribe": 0,
     "textid_itemdescribe": 4081613243,
-    "forbiddenactionsid": 3
+    "forbiddenactionsid": 1
   },
   {
     "id": 121009,
@@ -73548,7 +73548,7 @@
     "textid_getpath": 0,
     "textid_getdescribe": 0,
     "textid_itemdescribe": 4081613244,
-    "forbiddenactionsid": 3
+    "forbiddenactionsid": 1
   },
   {
     "id": 121010,
@@ -73564,7 +73564,7 @@
     "textid_getpath": 0,
     "textid_getdescribe": 0,
     "textid_itemdescribe": 4081613266,
-    "forbiddenactionsid": 3
+    "forbiddenactionsid": 1
   },
   {
     "id": 121011,
@@ -73580,7 +73580,7 @@
     "textid_getpath": 0,
     "textid_getdescribe": 0,
     "textid_itemdescribe": 4081613267,
-    "forbiddenactionsid": 3
+    "forbiddenactionsid": 1
   },
   {
     "id": 121012,
@@ -73596,7 +73596,7 @@
     "textid_getpath": 0,
     "textid_getdescribe": 0,
     "textid_itemdescribe": 4081613268,
-    "forbiddenactionsid": 3
+    "forbiddenactionsid": 1
   },
   {
     "id": 121013,
@@ -73615,7 +73615,7 @@
     "textid_getpath": 0,
     "textid_getdescribe": 0,
     "textid_itemdescribe": 4081613269,
-    "forbiddenactionsid": 3
+    "forbiddenactionsid": 1
   },
   {
     "id": 121014,
@@ -73634,7 +73634,7 @@
     "textid_getpath": 0,
     "textid_getdescribe": 0,
     "textid_itemdescribe": 4081613270,
-    "forbiddenactionsid": 3
+    "forbiddenactionsid": 1
   },
   {
     "id": 121015,
@@ -73653,7 +73653,7 @@
     "textid_getpath": 0,
     "textid_getdescribe": 0,
     "textid_itemdescribe": 4081613271,
-    "forbiddenactionsid": 3
+    "forbiddenactionsid": 1
   },
   {
     "id": 121016,
@@ -73672,7 +73672,7 @@
     "textid_getpath": 0,
     "textid_getdescribe": 0,
     "textid_itemdescribe": 4081613272,
-    "forbiddenactionsid": 3
+    "forbiddenactionsid": 1
   },
   {
     "id": 121017,
@@ -73688,7 +73688,7 @@
     "textid_getpath": 0,
     "textid_getdescribe": 0,
     "textid_itemdescribe": 4081613273,
-    "forbiddenactionsid": 3
+    "forbiddenactionsid": 1
   },
   {
     "id": 121018,
@@ -73704,7 +73704,7 @@
     "textid_getpath": 0,
     "textid_getdescribe": 0,
     "textid_itemdescribe": 4081613274,
-    "forbiddenactionsid": 3
+    "forbiddenactionsid": 1
   },
   {
     "id": 121019,
@@ -73720,7 +73720,7 @@
     "textid_getpath": 0,
     "textid_getdescribe": 0,
     "textid_itemdescribe": 4081613275,
-    "forbiddenactionsid": 3
+    "forbiddenactionsid": 1
   },
   {
     "id": 121020,
@@ -73736,7 +73736,7 @@
     "textid_getpath": 0,
     "textid_getdescribe": 0,
     "textid_itemdescribe": 4081613297,
-    "forbiddenactionsid": 3
+    "forbiddenactionsid": 1
   },
   {
     "id": 121021,
@@ -73752,7 +73752,7 @@
     "textid_getpath": 0,
     "textid_getdescribe": 0,
     "textid_itemdescribe": 4081613298,
-    "forbiddenactionsid": 3
+    "forbiddenactionsid": 1
   },
   {
     "id": 121022,
@@ -73768,7 +73768,7 @@
     "textid_getpath": 0,
     "textid_getdescribe": 0,
     "textid_itemdescribe": 4081613299,
-    "forbiddenactionsid": 3
+    "forbiddenactionsid": 1
   },
   {
     "id": 121023,
@@ -73784,7 +73784,7 @@
     "textid_getpath": 0,
     "textid_getdescribe": 0,
     "textid_itemdescribe": 4081613300,
-    "forbiddenactionsid": 3
+    "forbiddenactionsid": 1
   },
   {
     "id": 121024,
@@ -73800,7 +73800,7 @@
     "textid_getpath": 0,
     "textid_getdescribe": 0,
     "textid_itemdescribe": 4081613301,
-    "forbiddenactionsid": 3
+    "forbiddenactionsid": 1
   },
   {
     "id": 121025,
@@ -73816,7 +73816,7 @@
     "textid_getpath": 0,
     "textid_getdescribe": 0,
     "textid_itemdescribe": 4081613302,
-    "forbiddenactionsid": 3
+    "forbiddenactionsid": 1
   },
   {
     "id": 121026,
@@ -73832,7 +73832,7 @@
     "textid_getpath": 0,
     "textid_getdescribe": 0,
     "textid_itemdescribe": 4081613303,
-    "forbiddenactionsid": 3
+    "forbiddenactionsid": 1
   },
   {
     "id": 121027,
@@ -73848,7 +73848,7 @@
     "textid_getpath": 0,
     "textid_getdescribe": 0,
     "textid_itemdescribe": 4081613304,
-    "forbiddenactionsid": 3
+    "forbiddenactionsid": 1
   },
   {
     "id": 121028,
@@ -73864,7 +73864,7 @@
     "textid_getpath": 0,
     "textid_getdescribe": 0,
     "textid_itemdescribe": 4081613305,
-    "forbiddenactionsid": 3
+    "forbiddenactionsid": 1
   },
   {
     "id": 121029,
@@ -73883,7 +73883,7 @@
     "textid_getpath": 0,
     "textid_getdescribe": 0,
     "textid_itemdescribe": 4081613306,
-    "forbiddenactionsid": 3
+    "forbiddenactionsid": 1
   },
   {
     "id": 121030,
@@ -73902,7 +73902,7 @@
     "textid_getpath": 0,
     "textid_getdescribe": 0,
     "textid_itemdescribe": 4081613328,
-    "forbiddenactionsid": 3
+    "forbiddenactionsid": 1
   },
   {
     "id": 121031,
@@ -73921,7 +73921,7 @@
     "textid_getpath": 0,
     "textid_getdescribe": 0,
     "textid_itemdescribe": 4081613329,
-    "forbiddenactionsid": 3
+    "forbiddenactionsid": 1
   },
   {
     "id": 121032,
@@ -73940,7 +73940,7 @@
     "textid_getpath": 0,
     "textid_getdescribe": 0,
     "textid_itemdescribe": 4081613330,
-    "forbiddenactionsid": 3
+    "forbiddenactionsid": 1
   },
   {
     "id": 121033,
@@ -73956,7 +73956,7 @@
     "textid_getpath": 0,
     "textid_getdescribe": 0,
     "textid_itemdescribe": 4081613331,
-    "forbiddenactionsid": 3
+    "forbiddenactionsid": 1
   },
   {
     "id": 121034,
@@ -73972,7 +73972,7 @@
     "textid_getpath": 0,
     "textid_getdescribe": 0,
     "textid_itemdescribe": 4081613332,
-    "forbiddenactionsid": 3
+    "forbiddenactionsid": 1
   },
   {
     "id": 121035,
@@ -73988,7 +73988,7 @@
     "textid_getpath": 0,
     "textid_getdescribe": 0,
     "textid_itemdescribe": 4081613333,
-    "forbiddenactionsid": 3
+    "forbiddenactionsid": 1
   },
   {
     "id": 121036,
@@ -74004,7 +74004,7 @@
     "textid_getpath": 0,
     "textid_getdescribe": 0,
     "textid_itemdescribe": 4081613334,
-    "forbiddenactionsid": 3
+    "forbiddenactionsid": 1
   },
   {
     "id": 121037,
@@ -74020,7 +74020,7 @@
     "textid_getpath": 0,
     "textid_getdescribe": 0,
     "textid_itemdescribe": 4081613335,
-    "forbiddenactionsid": 3
+    "forbiddenactionsid": 1
   },
   {
     "id": 121038,
@@ -74036,7 +74036,7 @@
     "textid_getpath": 0,
     "textid_getdescribe": 0,
     "textid_itemdescribe": 4081613336,
-    "forbiddenactionsid": 3
+    "forbiddenactionsid": 1
   },
   {
     "id": 121039,
@@ -74052,7 +74052,7 @@
     "textid_getpath": 0,
     "textid_getdescribe": 0,
     "textid_itemdescribe": 4081613337,
-    "forbiddenactionsid": 3
+    "forbiddenactionsid": 1
   },
   {
     "id": 121040,
@@ -74068,7 +74068,7 @@
     "textid_getpath": 0,
     "textid_getdescribe": 0,
     "textid_itemdescribe": 4081613359,
-    "forbiddenactionsid": 3
+    "forbiddenactionsid": 1
   },
   {
     "id": 121041,
@@ -74084,7 +74084,7 @@
     "textid_getpath": 0,
     "textid_getdescribe": 0,
     "textid_itemdescribe": 4081613360,
-    "forbiddenactionsid": 3
+    "forbiddenactionsid": 1
   },
   {
     "id": 121042,
@@ -74100,7 +74100,7 @@
     "textid_getpath": 0,
     "textid_getdescribe": 0,
     "textid_itemdescribe": 4081613361,
-    "forbiddenactionsid": 3
+    "forbiddenactionsid": 1
   },
   {
     "id": 121043,
@@ -74116,7 +74116,7 @@
     "textid_getpath": 0,
     "textid_getdescribe": 0,
     "textid_itemdescribe": 4081613362,
-    "forbiddenactionsid": 3
+    "forbiddenactionsid": 1
   },
   {
     "id": 121044,
@@ -74132,7 +74132,7 @@
     "textid_getpath": 0,
     "textid_getdescribe": 0,
     "textid_itemdescribe": 4081613363,
-    "forbiddenactionsid": 3
+    "forbiddenactionsid": 1
   },
   {
     "id": 121045,
@@ -74148,7 +74148,7 @@
     "textid_getpath": 0,
     "textid_getdescribe": 0,
     "textid_itemdescribe": 4081613364,
-    "forbiddenactionsid": 3
+    "forbiddenactionsid": 1
   },
   {
     "id": 121046,
@@ -74164,7 +74164,7 @@
     "textid_getpath": 0,
     "textid_getdescribe": 0,
     "textid_itemdescribe": 4081613365,
-    "forbiddenactionsid": 3
+    "forbiddenactionsid": 1
   },
   {
     "id": 121047,
@@ -74180,7 +74180,7 @@
     "textid_getpath": 0,
     "textid_getdescribe": 0,
     "textid_itemdescribe": 4081613366,
-    "forbiddenactionsid": 3
+    "forbiddenactionsid": 1
   },
   {
     "id": 121048,
@@ -74196,7 +74196,7 @@
     "textid_getpath": 0,
     "textid_getdescribe": 0,
     "textid_itemdescribe": 4081613367,
-    "forbiddenactionsid": 3
+    "forbiddenactionsid": 1
   },
   {
     "id": 121049,
@@ -74215,7 +74215,7 @@
     "textid_getpath": 0,
     "textid_getdescribe": 0,
     "textid_itemdescribe": 4081613368,
-    "forbiddenactionsid": 3
+    "forbiddenactionsid": 1
   },
   {
     "id": 121050,
@@ -74234,7 +74234,7 @@
     "textid_getpath": 0,
     "textid_getdescribe": 0,
     "textid_itemdescribe": 4081613390,
-    "forbiddenactionsid": 3
+    "forbiddenactionsid": 1
   },
   {
     "id": 121051,
@@ -74253,7 +74253,7 @@
     "textid_getpath": 0,
     "textid_getdescribe": 0,
     "textid_itemdescribe": 4081613391,
-    "forbiddenactionsid": 3
+    "forbiddenactionsid": 1
   },
   {
     "id": 121052,
@@ -74272,7 +74272,7 @@
     "textid_getpath": 0,
     "textid_getdescribe": 0,
     "textid_itemdescribe": 4081613392,
-    "forbiddenactionsid": 3
+    "forbiddenactionsid": 1
   },
   {
     "id": 121053,
@@ -74291,7 +74291,7 @@
     "textid_getpath": 0,
     "textid_getdescribe": 0,
     "textid_itemdescribe": 4081613393,
-    "forbiddenactionsid": 3
+    "forbiddenactionsid": 1
   },
   {
     "id": 121054,
@@ -74310,7 +74310,7 @@
     "textid_getpath": 0,
     "textid_getdescribe": 0,
     "textid_itemdescribe": 4081613394,
-    "forbiddenactionsid": 3
+    "forbiddenactionsid": 1
   },
   {
     "id": 121055,
@@ -74329,7 +74329,7 @@
     "textid_getpath": 0,
     "textid_getdescribe": 0,
     "textid_itemdescribe": 4081613395,
-    "forbiddenactionsid": 3
+    "forbiddenactionsid": 1
   },
   {
     "id": 121056,
@@ -74348,7 +74348,7 @@
     "textid_getpath": 0,
     "textid_getdescribe": 0,
     "textid_itemdescribe": 4081613396,
-    "forbiddenactionsid": 3
+    "forbiddenactionsid": 1
   },
   {
     "id": 121057,
@@ -74364,7 +74364,7 @@
     "textid_getpath": 0,
     "textid_getdescribe": 0,
     "textid_itemdescribe": 4081613397,
-    "forbiddenactionsid": 3
+    "forbiddenactionsid": 1
   },
   {
     "id": 121058,
@@ -74380,7 +74380,7 @@
     "textid_getpath": 0,
     "textid_getdescribe": 0,
     "textid_itemdescribe": 4081613398,
-    "forbiddenactionsid": 3
+    "forbiddenactionsid": 1
   },
   {
     "id": 121059,
@@ -74396,7 +74396,7 @@
     "textid_getpath": 0,
     "textid_getdescribe": 0,
     "textid_itemdescribe": 4081613399,
-    "forbiddenactionsid": 3
+    "forbiddenactionsid": 1
   },
   {
     "id": 121060,
@@ -74412,7 +74412,7 @@
     "textid_getpath": 0,
     "textid_getdescribe": 0,
     "textid_itemdescribe": 4081613421,
-    "forbiddenactionsid": 3
+    "forbiddenactionsid": 1
   },
   {
     "id": 121061,
@@ -74431,7 +74431,7 @@
     "textid_getpath": 0,
     "textid_getdescribe": 0,
     "textid_itemdescribe": 4081613422,
-    "forbiddenactionsid": 3
+    "forbiddenactionsid": 1
   },
   {
     "id": 121062,
@@ -74450,7 +74450,7 @@
     "textid_getpath": 0,
     "textid_getdescribe": 0,
     "textid_itemdescribe": 4081613423,
-    "forbiddenactionsid": 3
+    "forbiddenactionsid": 1
   },
   {
     "id": 121063,
@@ -74469,7 +74469,7 @@
     "textid_getpath": 0,
     "textid_getdescribe": 0,
     "textid_itemdescribe": 4081613424,
-    "forbiddenactionsid": 3
+    "forbiddenactionsid": 1
   },
   {
     "id": 121064,
@@ -74488,7 +74488,7 @@
     "textid_getpath": 0,
     "textid_getdescribe": 0,
     "textid_itemdescribe": 4081613425,
-    "forbiddenactionsid": 3
+    "forbiddenactionsid": 1
   },
   {
     "id": 121065,
@@ -74507,7 +74507,7 @@
     "textid_getpath": 0,
     "textid_getdescribe": 0,
     "textid_itemdescribe": 4081613426,
-    "forbiddenactionsid": 3
+    "forbiddenactionsid": 1
   },
   {
     "id": 121066,
@@ -74526,7 +74526,7 @@
     "textid_getpath": 0,
     "textid_getdescribe": 0,
     "textid_itemdescribe": 4081613427,
-    "forbiddenactionsid": 3
+    "forbiddenactionsid": 1
   },
   {
     "id": 121067,
@@ -74545,7 +74545,7 @@
     "textid_getpath": 0,
     "textid_getdescribe": 0,
     "textid_itemdescribe": 4081613428,
-    "forbiddenactionsid": 3
+    "forbiddenactionsid": 1
   },
   {
     "id": 121068,
@@ -74564,7 +74564,7 @@
     "textid_getpath": 0,
     "textid_getdescribe": 0,
     "textid_itemdescribe": 4081613429,
-    "forbiddenactionsid": 3
+    "forbiddenactionsid": 1
   },
   {
     "id": 122001,

@@ -367,6 +367,29 @@
     "delayCancel": 0,
     "disablePerception": false
   },
+  "11006": {
+    "id": 11006,
+    "desc": "收购大会嘴替开关(一次性,后者替换前者)",
+    "cate": "收购大会",
+    "limitNpcs": [],
+    "bt": {
+      "parameters": {
+        "parameters": []
+      },
+      "_assetGuid": null,
+      "_assetPath": null
+    },
+    "args": [],
+    "priority": 0,
+    "canInterruptSameLevel": false,
+    "ignoreAbility": true,
+    "isReaction": false,
+    "canRunReaction": true,
+    "interruptRule": 1,
+    "allowSync": false,
+    "delayCancel": 0,
+    "disablePerception": false
+  },
   "10004": {
     "id": 10004,
     "desc": "开局(收购相关)",
@@ -1290,6 +1313,29 @@
     "isReaction": false,
     "canRunReaction": true,
     "interruptRule": 0,
+    "allowSync": false,
+    "delayCancel": 0,
+    "disablePerception": false
+  },
+  "20094": {
+    "id": 20094,
+    "desc": "房间语言(一次性,后者替换前者)",
+    "cate": "排队与过载",
+    "limitNpcs": [],
+    "bt": {
+      "parameters": {
+        "parameters": []
+      },
+      "_assetGuid": null,
+      "_assetPath": null
+    },
+    "args": [],
+    "priority": 0,
+    "canInterruptSameLevel": false,
+    "ignoreAbility": true,
+    "isReaction": false,
+    "canRunReaction": true,
+    "interruptRule": 1,
     "allowSync": false,
     "delayCancel": 0,
     "disablePerception": false

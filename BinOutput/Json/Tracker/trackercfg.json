@@ -18069,7 +18069,7 @@
     "isdailyrefresh": false,
     "isrecordfinishtime": false,
     "trackertype": 5,
-    "conditionjson": "{ \"bagItemChange\": { \"reasonList\": [ 42 ], \"filterList\": { \"filterList\": [ { \"byRank\": { \"rankList\": [ 2 ] } } ] }, \"sceneFilterList\": { } } }",
+    "conditionjson": "{ \"bagItemChange\": { \"reasonList\": [ 42 ], \"filterList\": { \"filterList\": [ { \"byRank\": { \"rankList\": [ 2 ] } } ] }, \"sceneFilterList\": { }, \"ignoreBagManagerType\": true } }",
     "_condition": null,
     "trackingNode": null
   },
@@ -18225,7 +18225,7 @@
     "isdailyrefresh": false,
     "isrecordfinishtime": false,
     "trackertype": 5,
-    "conditionjson": "{ \"bagItemChange\": { \"filterList\": { \"filterList\": [ { \"byIdTag\": { \"tagEnumValue\": [ 34 ] } } ] }, \"sceneFilterList\": { } } }",
+    "conditionjson": "{ \"bagItemChange\": { \"filterList\": { \"filterList\": [ { \"byIdTag\": { \"tagEnumValue\": [ 34 ] } } ] }, \"sceneFilterList\": { }, \"ignoreBagManagerType\": true } }",
     "_condition": null,
     "trackingNode": null
   },
@@ -18719,7 +18719,7 @@
     "isdailyrefresh": false,
     "isrecordfinishtime": false,
     "trackertype": 5,
-    "conditionjson": "{ \"bagItemChange\": { \"filterList\": { \"filterList\": [ { \"byIdTag\": { \"tagEnumValue\": [ 34 ] } } ] }, \"sceneFilterList\": { } } }",
+    "conditionjson": "{ \"bagItemChange\": { \"filterList\": { \"filterList\": [ { \"byIdTag\": { \"tagEnumValue\": [ 34 ] } } ] }, \"sceneFilterList\": { }, \"ignoreBagManagerType\": true } }",
     "_condition": null,
     "trackingNode": null
   },
@@ -18745,7 +18745,7 @@
     "isdailyrefresh": false,
     "isrecordfinishtime": false,
     "trackertype": 5,
-    "conditionjson": "{ \"thresh\": 5, \"bagItemChange\": { \"filterList\": { \"filterList\": [ { \"byId\": { \"itemIdList\": [ 30050, 30051 ] } } ] }, \"sceneFilterList\": { } } }",
+    "conditionjson": "{ \"thresh\": 5, \"bagItemChange\": { \"filterList\": { \"filterList\": [ { \"byId\": { \"itemIdList\": [ 30050, 30051 ] } } ] }, \"sceneFilterList\": { }, \"ignoreBagManagerType\": true } }",
     "_condition": null,
     "trackingNode": null
   },
@@ -18979,7 +18979,7 @@
     "isdailyrefresh": false,
     "isrecordfinishtime": false,
     "trackertype": 5,
-    "conditionjson": "{ \"bagItemChange\": { \"filterList\": { \"filterList\": [ { \"byIdTag\": { \"tagEnumValue\": [ 34 ] } } ] }, \"sceneFilterList\": { } } }",
+    "conditionjson": "{ \"bagItemChange\": { \"filterList\": { \"filterList\": [ { \"byIdTag\": { \"tagEnumValue\": [ 34 ] } } ] }, \"sceneFilterList\": { }, \"ignoreBagManagerType\": true } }",
     "_condition": null,
     "trackingNode": null
   },

@@ -180,11 +180,11 @@
                 "durationMap": null,
                 "chatType": 0
               },
-              "content": "{A笑哈哈}<style=PlayerName>{玩家昵称}</style>，你——好——\n这些礼物，都是我特地挑选的，\n请收下嗯嗯~！",
+              "content": "{A笑哈哈}<style=PlayerName>{me}</style>，你——好——\n这些礼物，都是我特地挑选的，\n请收下嗯嗯~！",
               "content_l10n": {
                 "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
                 "textId": "Performance_11010182319_2829200544_content",
-                "value": "{A笑哈哈}<style=PlayerName>{玩家昵称}</style>，你——好——\n这些礼物，都是我特地挑选的，\n请收下嗯嗯~！",
+                "value": "{A笑哈哈}<style=PlayerName>{me}</style>，你——好——\n这些礼物，都是我特地挑选的，\n请收下嗯嗯~！",
                 "duration": null,
                 "durationMap": null,
                 "chatType": 0

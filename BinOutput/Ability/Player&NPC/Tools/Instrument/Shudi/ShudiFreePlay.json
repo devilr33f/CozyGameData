@@ -142,7 +142,7 @@
     "configs": null,
     "noSharingKeys": null
   },
-  "nodesHash": 1210047503,
+  "nodesHash": -667416214,
   "_nodes": {
     "$type": "System.Collections.Generic.List`1[[miHoYo.HYG.Scripting.Node, Assembly-CSharp]], mscorlib",
     "$values": [
@@ -770,6 +770,96 @@
           "Guid": 1711370009
         },
         "Guid": 3732568617
+      },
+      {
+        "$type": "miHoYo.HYG.GameplayAbilities.TryActivateAbilityByNameNode, Assembly-CSharp",
+        "inDataEntity": {
+          "$type": "miHoYo.HYG.Scripting.InDataEntityPort, Assembly-CSharp",
+          "_label": "",
+          "Guid": 4135942747
+        },
+        "inDataAbilityName": {
+          "$type": "miHoYo.HYG.Scripting.InDataPortWithField`1[[System.String, mscorlib]], Assembly-CSharp",
+          "_value": "ShudiFreePlaySelect",
+          "_label": "",
+          "Guid": 3677564403
+        },
+        "inDataTriggerByEvent": {
+          "$type": "miHoYo.HYG.Scripting.InDataPortWithField`1[[System.Boolean, mscorlib]], Assembly-CSharp",
+          "_value": false,
+          "_label": "",
+          "Guid": 380964706
+        },
+        "inDataTriggerEventData": {
+          "$type": "miHoYo.HYG.Scripting.InDataGameplayEventDataPort, Assembly-CSharp",
+          "inDataEventTag": {
+            "$type": "miHoYo.HYG.Scripting.InDataPortWithField`1[[miHoYo.HYG.GameplayTags.GameplayTag, Assembly-CSharp]], Assembly-CSharp",
+            "_value": {
+              "$type": "miHoYo.HYG.GameplayTags.GameplayTag, Assembly-CSharp",
+              "TagId": 0
+            },
+            "_label": "",
+            "Guid": 0
+          },
+          "inDataInstigator": {
+            "$type": "miHoYo.HYG.Scripting.InDataEntityPort, Assembly-CSharp",
+            "_label": "",
+            "Guid": 0
+          },
+          "inDataTarget": {
+            "$type": "miHoYo.HYG.Scripting.InDataEntityPort, Assembly-CSharp",
+            "_label": "",
+            "Guid": 0
+          },
+          "inDataCustomData": {
+            "$type": "miHoYo.HYG.Scripting.InDataPort`1[[miHoYo.HYG.Entities.GameplayEvents.IGameplayEventCustomData, Assembly-CSharp]], Assembly-CSharp",
+            "_label": "",
+            "Guid": 0
+          },
+          "_label": "",
+          "Mode": 0,
+          "Guid": 3043631520
+        },
+        "outDataActivateSuccess": {
+          "$type": "miHoYo.HYG.Scripting.OutDataPort`1[[System.Boolean, mscorlib]], Assembly-CSharp",
+          "Guid": 3088313190
+        },
+        "outDataAbilityHandle": {
+          "$type": "miHoYo.HYG.Scripting.OutDataPort`1[[miHoYo.HYG.GameplayAbilities.GameplayAbilityHandle, Assembly-CSharp]], Assembly-CSharp",
+          "Guid": 3628088913
+        },
+        "OutExec": {
+          "$type": "miHoYo.HYG.Scripting.OutExecPort, Assembly-CSharp",
+          "Guid": 940197011
+        },
+        "inExec": {
+          "$type": "miHoYo.HYG.Scripting.InExecPort, Assembly-CSharp",
+          "Guid": 3740828013
+        },
+        "Guid": 2860691224
+      },
+      {
+        "$type": "miHoYo.HYG.GameplayAbilities.CancelAbilityByNameNode, Assembly-CSharp",
+        "inDataEntity": {
+          "$type": "miHoYo.HYG.Scripting.InDataEntityPort, Assembly-CSharp",
+          "_label": "",
+          "Guid": 982293147
+        },
+        "inDataAbilityName": {
+          "$type": "miHoYo.HYG.Scripting.InDataPortWithField`1[[System.String, mscorlib]], Assembly-CSharp",
+          "_value": "ShudiFreePlaySelect",
+          "_label": "",
+          "Guid": 1279599765
+        },
+        "OutExec": {
+          "$type": "miHoYo.HYG.Scripting.OutExecPort, Assembly-CSharp",
+          "Guid": 3186663301
+        },
+        "inExec": {
+          "$type": "miHoYo.HYG.Scripting.InExecPort, Assembly-CSharp",
+          "Guid": 838617623
+        },
+        "Guid": 127284070
       }
     ]
   },
@@ -869,12 +959,6 @@
       },
       {
         "$type": "miHoYo.HYG.FGraph.FasterGraphEdge, FGraphAsm",
-        "inputPort": 3330222692,
-        "outputPort": 3284458592,
-        "castHint": null
-      },
-      {
-        "$type": "miHoYo.HYG.FGraph.FasterGraphEdge, FGraphAsm",
         "inputPort": 433601645,
         "outputPort": 2814366159,
         "castHint": null
@@ -907,12 +991,6 @@
         "$type": "miHoYo.HYG.FGraph.FasterGraphEdge, FGraphAsm",
         "inputPort": 2957483564,
         "outputPort": 1448674039,
-        "castHint": null
-      },
-      {
-        "$type": "miHoYo.HYG.FGraph.FasterGraphEdge, FGraphAsm",
-        "inputPort": 1999065603,
-        "outputPort": 3941184247,
         "castHint": null
       },
       {
@@ -962,6 +1040,30 @@
         "inputPort": 4199489807,
         "outputPort": 3291479091,
         "castHint": null
+      },
+      {
+        "$type": "miHoYo.HYG.FGraph.FasterGraphEdge, FGraphAsm",
+        "inputPort": 3740828013,
+        "outputPort": 3284458592,
+        "castHint": null
+      },
+      {
+        "$type": "miHoYo.HYG.FGraph.FasterGraphEdge, FGraphAsm",
+        "inputPort": 3330222692,
+        "outputPort": 940197011,
+        "castHint": null
+      },
+      {
+        "$type": "miHoYo.HYG.FGraph.FasterGraphEdge, FGraphAsm",
+        "inputPort": 838617623,
+        "outputPort": 3941184247,
+        "castHint": null
+      },
+      {
+        "$type": "miHoYo.HYG.FGraph.FasterGraphEdge, FGraphAsm",
+        "inputPort": 1999065603,
+        "outputPort": 3186663301,
+        "castHint": null
       }
     ]
   },
@@ -976,7 +1078,7 @@
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
             "x": -945.6,
-            "y": -614.399963
+            "y": -614.4
           },
           "comment": null,
           "commentHeight": 0.0,
@@ -988,7 +1090,7 @@
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
             "x": 811.2,
-            "y": -577.6
+            "y": -577.600037
           },
           "comment": "",
           "commentHeight": 0.0,
@@ -999,8 +1101,8 @@
           "guid": 486717078,
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
-            "x": -363.2,
-            "y": -590.399963
+            "x": -363.199982,
+            "y": -590.4
           },
           "comment": null,
           "commentHeight": 0.0,
@@ -1011,8 +1113,8 @@
           "guid": 1319460818,
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
-            "x": 2130.4,
-            "y": -420.8
+            "x": 2696.0,
+            "y": -450.400024
           },
           "comment": null,
           "commentHeight": 0.0,
@@ -1035,8 +1137,8 @@
           "guid": 1916867119,
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
-            "x": 1112.8,
-            "y": -577.6
+            "x": 1112.79993,
+            "y": -577.600037
           },
           "comment": "",
           "commentHeight": 0.0,
@@ -1071,7 +1173,7 @@
           "guid": 2230389277,
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
-            "x": 306.4,
+            "x": 306.400024,
             "y": 238.400009
           },
           "comment": "",
@@ -1083,7 +1185,7 @@
           "guid": 657313080,
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
-            "x": 898.4,
+            "x": 992.0,
             "y": 91.2
           },
           "comment": "",
@@ -1095,8 +1197,8 @@
           "guid": 2631482799,
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
-            "x": 1298.4,
-            "y": 98.3999939
+            "x": 1290.3999,
+            "y": 91.2
           },
           "comment": "",
           "commentHeight": 0.0,
@@ -1119,8 +1221,8 @@
           "guid": 641285536,
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
-            "x": 1848.8,
-            "y": -586.399963
+            "x": 2414.4,
+            "y": -616.0
           },
           "comment": "",
           "commentHeight": 0.0,
@@ -1131,8 +1233,8 @@
           "guid": 3520561318,
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
-            "x": 1832.8,
-            "y": -420.8
+            "x": 2398.4,
+            "y": -450.400024
           },
           "comment": "",
           "commentHeight": 0.0,
@@ -1143,8 +1245,8 @@
           "guid": 2557899557,
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
-            "x": 1512.8,
-            "y": -348.8
+            "x": 2078.4,
+            "y": -378.400024
           },
           "comment": null,
           "commentHeight": 0.0,
@@ -1179,8 +1281,8 @@
           "guid": 2617538202,
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
-            "x": 1426.4,
-            "y": -577.6
+            "x": 1992.0,
+            "y": -607.2
           },
           "comment": "",
           "commentHeight": 0.0,
@@ -1204,7 +1306,7 @@
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
             "x": 500.0,
-            "y": 465.6
+            "y": 465.599976
           },
           "comment": "",
           "commentHeight": 0.0,
@@ -1215,8 +1317,8 @@
           "guid": 2532487154,
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
-            "x": 1690.4,
-            "y": 466.400024
+            "x": 1690.3999,
+            "y": 466.4
           },
           "comment": "",
           "commentHeight": 0.0,
@@ -1228,7 +1330,7 @@
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
             "x": 1435.2,
-            "y": 689.600037
+            "y": 689.6
           },
           "comment": null,
           "commentHeight": 0.0,
@@ -1240,7 +1342,7 @@
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
             "x": 1079.2,
-            "y": 466.400024
+            "y": 466.4
           },
           "comment": "",
           "commentHeight": 0.0,
@@ -1251,7 +1353,7 @@
           "guid": 1297029854,
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
-            "x": 68.8,
+            "x": 68.7999954,
             "y": -584.0
           },
           "comment": "",
@@ -1264,7 +1366,7 @@
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
             "x": 340.0,
-            "y": -372.8
+            "y": -372.800018
           },
           "comment": null,
           "commentHeight": 0.0,
@@ -1288,7 +1390,31 @@
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
             "x": -47.2,
-            "y": -838.399963
+            "y": -838.4
+          },
+          "comment": "",
+          "commentHeight": 0.0,
+          "foldout": false
+        },
+        {
+          "$type": "miHoYo.HYG.FGraph.FasterNodeEditorData, FGraphAsm",
+          "guid": 2860691224,
+          "pos": {
+            "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
+            "x": 1443.2,
+            "y": -607.2
+          },
+          "comment": "",
+          "commentHeight": 0.0,
+          "foldout": false
+        },
+        {
+          "$type": "miHoYo.HYG.FGraph.FasterNodeEditorData, FGraphAsm",
+          "guid": 127284070,
+          "pos": {
+            "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
+            "x": -375.199982,
+            "y": 85.6000061
           },
           "comment": "",
           "commentHeight": 0.0,
@@ -1300,13 +1426,7 @@
       "$type": "System.Collections.Generic.List`1[[miHoYo.HYG.FGraph.FasterCommentNodeViewData, FGraphAsm]], mscorlib",
       "$values": []
     },
-    "comment": null,
-    "position": {
-      "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
-      "x": 333.6,
-      "y": 725.6
-    },
-    "scale": 0.657516241
+    "comment": null
   },
   "FilePath": "Assets/MoleRes/Rel/SRes/Data/Ability/Player&NPC/Tools/Instrument/Shudi/ShudiFreePlay.json",
   "InputBindings": null,

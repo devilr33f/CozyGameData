@@ -42,10 +42,19 @@
             "thresh": 0,
             "isNeedInit": false,
             "forceBacktrackOnRegister": false,
-            "perform": {
-              "performanceId": 204210701
+            "performanceWatcherChangeExtension": {
+              "watcherId": 449,
+              "value": {
+                "valueInt": 0,
+                "valueBool": true,
+                "valueUlong": 0,
+                "valueFloat": 0.0,
+                "valueUint": 0,
+                "valueCase": 2
+              },
+              "onlyInSelfWorld": false
             },
-            "detailCase": 1002
+            "detailCase": 20044
           },
           "detailCase": 2
         }

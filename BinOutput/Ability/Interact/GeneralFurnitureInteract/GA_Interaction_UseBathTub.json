@@ -2166,7 +2166,7 @@
           "$type": "System.Collections.Generic.List`1[[System.UInt32, mscorlib]], mscorlib",
           "$values": [
             78110,
-            1161385
+            78116
           ]
         },
         "Guid": 2655965120
@@ -2356,6 +2356,10 @@
       },
       {
         "$type": "miHoYo.HYG.Scripting.CheckPositionAndUnstuckActionNode, Assembly-CSharp",
+        "owner": {
+          "$type": "miHoYo.HYG.Scripting.InDataEntityPort, Assembly-CSharp",
+          "Guid": 2178949287
+        },
         "OutExec": {
           "$type": "miHoYo.HYG.Scripting.OutExecPort, Assembly-CSharp",
           "Guid": 3991400002
