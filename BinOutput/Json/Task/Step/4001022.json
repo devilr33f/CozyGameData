@@ -33,7 +33,7 @@
   },
   "FinishConditionTree": {
     "childList": {
-      "operator": 0,
+      "operator": 1,
       "isNot": false,
       "nodeList": [
         {
@@ -47,6 +47,33 @@
               "onlyInSelfWorld": true
             },
             "detailCase": 20049
+          },
+          "detailCase": 2
+        },
+        {
+          "leaf": {
+            "isNot": false,
+            "thresh": 1,
+            "isNeedInit": false,
+            "forceBacktrackOnRegister": false,
+            "bagItemChange": {
+              "isExcludeReason": false,
+              "reasonList": [
+                273
+              ],
+              "isConsume": false,
+              "conditionText": "",
+              "conditionName": "",
+              "sceneFilterList": {
+                "filterList": [],
+                "onlyInSelfWorld": true,
+                "needInOtherWorld": false
+              },
+              "needInOtherMainLand": false,
+              "bagManagerType": 0,
+              "ignoreBagManagerType": false
+            },
+            "detailCase": 20019
           },
           "detailCase": 2
         }
@@ -64,7 +91,7 @@
   "lockDatas": [],
   "entitySpawnInfos": null,
   "clientEffects": [],
-  "finishconditionteackinfohash": -1055336368,
+  "finishconditionteackinfohash": -1853735522,
   "finishConditionTrackingTree": {
     "operation": true,
     "numType": 1,
@@ -168,6 +195,39 @@
           "npcInfos": [],
           "npcCfgIds": null
         },
+        "tutorialModuleId": 0,
+        "tutorialGroupId": 0,
+        "tutorialId": 0,
+        "isCompleted": null,
+        "trackingDesType": 2
+      },
+      {
+        "$type": "ConditionTrackingNode, Assembly-CSharp",
+        "conditionDes_l10n": {
+          "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
+          "textId": "quest_chapter_4001_task_4001022_step_0_finish_condition_tracking_des_1_conditionDes",
+          "value": "",
+          "duration": null,
+          "durationMap": null,
+          "chatType": 0
+        },
+        "conditionDes": null,
+        "isShowPlan": false,
+        "planStr_l10n": {
+          "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
+          "textId": "quest_chapter_4001_task_4001022_step_0_finish_condition_tracking_des_1_planStr",
+          "value": "",
+          "duration": null,
+          "durationMap": null,
+          "chatType": 0
+        },
+        "isShowIcon": false,
+        "isShowBagHasNum": false,
+        "itemId": 0,
+        "isShowTrackInfo": false,
+        "isEmpty": true,
+        "isOpenOwnerLock": false,
+        "trackinginfo": null,
         "tutorialModuleId": 0,
         "tutorialGroupId": 0,
         "tutorialId": 0,

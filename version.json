@@ -1,11 +1,11 @@
 {
   "build": 6985807,
   "dataBranch": "live_1.0",
-  "dataRevision": 1831493,
-  "dataSuffix": "7e940a3abc",
+  "dataRevision": 1839616,
+  "dataSuffix": "a7718a1e2f",
   "resBranch": "live_1.0",
-  "resRevision": 1829668,
-  "resSuffix": "02eeb3c972",
+  "resRevision": 1839616,
+  "resSuffix": "a7718a1e2f",
   "silenceBranch": "live_1.0",
   "silenceRevision": 1829668,
   "silenceSuffix": "02eeb3c972",
@@ -33,7 +33,7 @@
     },
     "binOutput": {
       "files": 29416,
-      "bytes": 576540357
+      "bytes": 576542301
     }
   }
 }
