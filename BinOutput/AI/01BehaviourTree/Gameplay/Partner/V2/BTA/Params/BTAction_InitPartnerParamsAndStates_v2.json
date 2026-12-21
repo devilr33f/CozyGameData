@@ -149,7 +149,7 @@
           "OverrideValue": false
         },
         "index": 6,
-        "parentIndex": 7,
+        "parentIndex": 11,
         "Guid": "5f8bbf47-bace-4a3d-af79-9f41ea405b1a"
       },
       {
@@ -158,7 +158,6 @@
           "$type": "System.Int32[], mscorlib",
           "$values": [
             5,
-            6,
             10,
             9
           ]
@@ -180,7 +179,7 @@
           "OverrideValue": false
         },
         "index": 8,
-        "parentIndex": 10,
+        "parentIndex": 11,
         "Guid": "8f94b878-91c1-480e-b558-a31c8b6b0121"
       },
       {
@@ -217,17 +216,30 @@
           "OverrideValue": false
         },
         "_defaultRes": true,
-        "_True": 8,
+        "_True": 11,
         "_False": -1,
         "index": 10,
         "parentIndex": 7,
         "Guid": "76055f74-1087-47b3-9dae-f61adf06d54b"
+      },
+      {
+        "$type": "miHoYo.HYG.AI.BT.CfgBTSequencerNode, Assembly-CSharp",
+        "_Children": {
+          "$type": "System.Int32[], mscorlib",
+          "$values": [
+            6,
+            8
+          ]
+        },
+        "index": 11,
+        "parentIndex": 10,
+        "Guid": "5792fd51-cb57-4734-be29-32883a8a00da"
       }
     ]
   },
   "containers": null,
   "rootIndex": 0,
-  "nodesHash": -566657459,
+  "nodesHash": -538227084,
   "editorData": {
     "$type": "miHoYo.HYG.JsonGraph.GraphEditorData, Assembly-CSharp",
     "danglingIndexes": {
@@ -306,8 +318,8 @@
         {
           "$type": "miHoYo.HYG.JsonGraph.NodeEditorData, Assembly-CSharp",
           "pos": {
-            "x": 416.0,
-            "y": 832.0
+            "x": 784.0,
+            "y": 1120.0
           },
           "guid": "5f8bbf47-bace-4a3d-af79-9f41ea405b1a",
           "comment": "",
@@ -328,8 +340,8 @@
         {
           "$type": "miHoYo.HYG.JsonGraph.NodeEditorData, Assembly-CSharp",
           "pos": {
-            "x": 848.0,
-            "y": 1248.0
+            "x": 1088.0,
+            "y": 1120.0
           },
           "guid": "8f94b878-91c1-480e-b558-a31c8b6b0121",
           "comment": "",
@@ -339,8 +351,8 @@
         {
           "$type": "miHoYo.HYG.JsonGraph.NodeEditorData, Assembly-CSharp",
           "pos": {
-            "x": 992.0,
-            "y": 832.0
+            "x": 144.0,
+            "y": 1456.0
           },
           "guid": "714d82de-305d-4486-a808-40933285f79c",
           "comment": "",
@@ -350,11 +362,22 @@
         {
           "$type": "miHoYo.HYG.JsonGraph.NodeEditorData, Assembly-CSharp",
           "pos": {
-            "x": 576.0,
-            "y": 1248.0
+            "x": 144.0,
+            "y": 1120.0
           },
           "guid": "76055f74-1087-47b3-9dae-f61adf06d54b",
           "comment": null,
+          "locked": false,
+          "collapse": false
+        },
+        {
+          "$type": "miHoYo.HYG.JsonGraph.NodeEditorData, Assembly-CSharp",
+          "pos": {
+            "x": 480.0,
+            "y": 1120.0
+          },
+          "guid": "5792fd51-cb57-4734-be29-32883a8a00da",
+          "comment": "结束模仿时一并关闭超时检查",
           "locked": false,
           "collapse": false
         }
