@@ -880,7 +880,8 @@
     "Npc/BehaviourRecord/玩家已经看过NPC生日小剧场_Bool": 68987912208,
     "Npc/BehaviourRecord/NPC已经跟玩家打过招呼_Bool": 68987912209,
     "Npc/Birthday/该NPC生日预热是否触发过Bool_Bool": 206896627713,
-    "Global/ChatTopic/别人生日预热已经讨论过_Bool": 563156380286978
+    "Global/ChatTopic/别人生日预热已经讨论过_Bool": 563156380286978,
+    "Global/Task/Task_NpcFavor_伊佐奇2020砍树轮数_Int": 563156380286979
   },
   "memoryInfos": {
     "1": {
@@ -17197,6 +17198,25 @@
       "initValue": null,
       "obtainedByOthers": false,
       "modifiedByOthers": false
+    },
+    "563156380286979": {
+      "key": 563156380286979,
+      "category": "Task",
+      "memoryType": "Global",
+      "valueType": "Int",
+      "memoryName": "Global/Task/Task_NpcFavor_伊佐奇2020砍树轮数_Int",
+      "structureType": "Single",
+      "capacity": 0,
+      "tips": "2020 伊佐奇任务砍树已触发轮数，累计上限5轮",
+      "mapKeyType": "Invalid",
+      "specialFlag": {
+        "timeSensitive": false,
+        "needBroadCast": false,
+        "modifyByServer": false
+      },
+      "initValue": null,
+      "obtainedByOthers": false,
+      "modifiedByOthers": false
     }
   },
   "modifiableKeys": [
@@ -17865,7 +17885,8 @@
     "Npc/BehaviourRecord/玩家已经看过NPC生日小剧场_Bool",
     "Npc/BehaviourRecord/NPC已经跟玩家打过招呼_Bool",
     "Npc/Birthday/该NPC生日预热是否触发过Bool_Bool",
-    "Global/ChatTopic/别人生日预热已经讨论过_Bool"
+    "Global/ChatTopic/别人生日预热已经讨论过_Bool",
+    "Global/Task/Task_NpcFavor_伊佐奇2020砍树轮数_Int"
   ],
   "viewableKeys": [
     "Global/Performance/任务分支测试_Int",
@@ -18638,6 +18659,7 @@
     "Npc/BehaviourRecord/玩家已经看过NPC生日小剧场_Bool",
     "Npc/BehaviourRecord/NPC已经跟玩家打过招呼_Bool",
     "Npc/Birthday/该NPC生日预热是否触发过Bool_Bool",
-    "Global/ChatTopic/别人生日预热已经讨论过_Bool"
+    "Global/ChatTopic/别人生日预热已经讨论过_Bool",
+    "Global/Task/Task_NpcFavor_伊佐奇2020砍树轮数_Int"
   ]
 }

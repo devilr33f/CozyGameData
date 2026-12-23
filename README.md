@@ -7,7 +7,7 @@ Game data of the **Petit Planet** client (`live_1.0`), exported automatically by
 
 No licence is granted for the game data: it belongs to its owners. No game binaries, textures, audio, or personal data are included — structured text/JSON game configuration data only.
 
-This snapshot: **`6985807-d1858312-r1839616`** (client build 6985807, data revision 1858312, resource revision 1839616).
+This snapshot: **`6985807-d1885934-r1882322`** (client build 6985807, data revision 1885934, resource revision 1882322).
 
 ## Updates
 
@@ -15,7 +15,7 @@ Starcove's pipeline checks the game's launcher and dispatch servers every 30 min
 
 ### Version key
 
-`<build>-d<dataRevision>-r<resRevision>`, for example `6985807-d1858312-r1839616`:
+`<build>-d<dataRevision>-r<resRevision>`, for example `6985807-d1885934-r1882322`:
 
 | Part | What it is |
 |---|---|
@@ -30,38 +30,38 @@ A new revision on either track is a new key. The silence track is not part of th
 | Field | This snapshot | What it is |
 |---|---|---|
 | `build` | 6985807 | client build |
-| `dataBranch`, `dataRevision`, `dataSuffix` | `live_1.0`, 1858312, `8add42c489` | design-data track: branch, revision, suffix |
-| `resBranch`, `resRevision`, `resSuffix` | `live_1.0`, 1839616, `a7718a1e2f` | resource track: branch, revision, suffix |
-| `silenceBranch`, `silenceRevision`, `silenceSuffix` | `live_1.0`, 1829668, `02eeb3c972` | silence track: branch, revision, suffix |
+| `dataBranch`, `dataRevision`, `dataSuffix` | `live_1.0`, 1885934, `3d5fcabc90` | design-data track: branch, revision, suffix |
+| `resBranch`, `resRevision`, `resSuffix` | `live_1.0`, 1882322, `904e8b4ec1` | resource track: branch, revision, suffix |
+| `silenceBranch`, `silenceRevision`, `silenceSuffix` | `live_1.0`, 1882322, `904e8b4ec1` | silence track: branch, revision, suffix |
 | `counts.excel.tables` | 724 | files in `ExcelBinOutput/` |
-| `counts.excel.rows` | 79,832 | rows in those files |
+| `counts.excel.rows` | 79,836 | rows in those files |
 | `counts.textMap.<LANG>` | table below | strings per language |
 | `counts.binOutput.files` | 29,416 | files in `BinOutput/` |
-| `counts.binOutput.bytes` | 576,542,981 (577 MB) | size of those files |
+| `counts.binOutput.bytes` | 576,610,739 (577 MB) | size of those files |
 
 | Language | File | Strings |
 |---|---|---|
-| `CHS` | `TextMap/TextMapCHS.json` | 129,171 |
-| `CHT` | `TextMap/TextMapCHT.json` | 117,504 |
-| `DE` | `TextMap/TextMapDE.json` | 117,485 |
-| `EN` | `TextMap/TextMapEN.json` | 129,021 |
-| `ES` | `TextMap/TextMapES.json` | 117,573 |
-| `FR` | `TextMap/TextMapFR.json` | 118,182 |
-| `ID` | `TextMap/TextMapID.json` | 118,187 |
-| `IT` | `TextMap/TextMapIT.json` | 117,555 |
-| `JP` | `TextMap/TextMapJP.json` | 129,037 |
-| `KR` | `TextMap/TextMapKR.json` | 117,492 |
-| `PT` | `TextMap/TextMapPT.json` | 117,503 |
-| `RU` | `TextMap/TextMapRU.json` | 118,186 |
-| `TH` | `TextMap/TextMapTH.json` | 118,243 |
-| `TR` | `TextMap/TextMapTR.json` | 117,500 |
-| `VI` | `TextMap/TextMapVI.json` | 117,517 |
+| `CHS` | `TextMap/TextMapCHS.json` | 129,178 |
+| `CHT` | `TextMap/TextMapCHT.json` | 117,511 |
+| `DE` | `TextMap/TextMapDE.json` | 117,492 |
+| `EN` | `TextMap/TextMapEN.json` | 129,028 |
+| `ES` | `TextMap/TextMapES.json` | 117,580 |
+| `FR` | `TextMap/TextMapFR.json` | 118,189 |
+| `ID` | `TextMap/TextMapID.json` | 118,194 |
+| `IT` | `TextMap/TextMapIT.json` | 117,562 |
+| `JP` | `TextMap/TextMapJP.json` | 129,044 |
+| `KR` | `TextMap/TextMapKR.json` | 117,499 |
+| `PT` | `TextMap/TextMapPT.json` | 117,510 |
+| `RU` | `TextMap/TextMapRU.json` | 118,193 |
+| `TH` | `TextMap/TextMapTH.json` | 118,250 |
+| `TR` | `TextMap/TextMapTR.json` | 117,507 |
+| `VI` | `TextMap/TextMapVI.json` | 117,524 |
 
 ## Layout
 
 | Path | Contents |
 |---|---|
-| `ExcelBinOutput/<Class>.json` | 724 non-empty ExcelData tables (79,832 rows), one JSON array of row objects per client class |
+| `ExcelBinOutput/<Class>.json` | 724 non-empty ExcelData tables (79,836 rows), one JSON array of row objects per client class |
 | `TextMap/TextMap<LANG>.json` | the text of one language, keyed by TextMap hash; 15 languages: `CHS`, `CHT`, `DE`, `EN`, `ES`, `FR`, `ID`, `IT`, `JP`, `KR`, `PT`, `RU`, `TH`, `TR`, `VI` |
 | `BinOutput/<path>` | 29,416 JSON, SRT and TXT configs from the client's data bundle, at their client path without the leading `Data/`; lip-sync data (`PerformLipData/`) is left out |
 | `version.json` | build, revisions and counts of this snapshot (above) |

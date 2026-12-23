@@ -716,7 +716,7 @@
   "43": {
     "id": 43,
     "desc": "粉色的风",
-    "canSkip": false,
+    "canSkip": true,
     "trackerID": 0,
     "path": "Cutscene/Prefab/Task/Cs_43_Task_LivelyPinkShaSha",
     "fadeinduration": 0.0,
@@ -733,7 +733,7 @@
   "44": {
     "id": 44,
     "desc": "白茶大卷毛",
-    "canSkip": false,
+    "canSkip": true,
     "trackerID": 0,
     "path": "Cutscene/Prefab/Task/Cs_44_Task_TealovingCurlyHairedMoBai",
     "fadeinduration": 0.3,
@@ -750,7 +750,7 @@
   "45": {
     "id": 45,
     "desc": "穿越小星球",
-    "canSkip": false,
+    "canSkip": true,
     "trackerID": 0,
     "path": "Cutscene/Prefab/Task/Cs_45_Task_CrossingtheLittlePlanets",
     "fadeinduration": 0.3,
@@ -784,7 +784,7 @@
   "47": {
     "id": 47,
     "desc": "长箱子的毛尾巴",
-    "canSkip": false,
+    "canSkip": true,
     "trackerID": 0,
     "path": "Cutscene/Prefab/Task/Cs_47_Task_PlushTailOnTheBoxGeLian",
     "fadeinduration": 0.01,
@@ -801,7 +801,7 @@
   "48": {
     "id": 48,
     "desc": "围炉煮茶",
-    "canSkip": false,
+    "canSkip": true,
     "trackerID": 0,
     "path": "Cutscene/Prefab/Task/Cs_48_Task_BoilTeaTogether",
     "fadeinduration": 0.3,
@@ -818,7 +818,7 @@
   "49": {
     "id": 49,
     "desc": "墨尔斯的伴星",
-    "canSkip": false,
+    "canSkip": true,
     "trackerID": 0,
     "path": "Cutscene/Prefab/Task/Cs_49_Task_MoersandCompanionStar",
     "fadeinduration": 0.3,
@@ -835,7 +835,7 @@
   "50": {
     "id": 50,
     "desc": "初见云果",
-    "canSkip": false,
+    "canSkip": true,
     "trackerID": 0,
     "path": "Cutscene/Prefab/Task/Cs_50_Task_FirstMeetYunGuo",
     "fadeinduration": 0.3,
@@ -920,7 +920,7 @@
   "55": {
     "id": 55,
     "desc": "开场奥陌陌出现",
-    "canSkip": false,
+    "canSkip": true,
     "trackerID": 0,
     "path": "Cutscene/Prefab/Task/Cs_55_Task_StarSeedAndAomomo",
     "fadeinduration": 0.0,
@@ -1005,7 +1005,7 @@
   "60": {
     "id": 60,
     "desc": "阿奇宝奥陌陌",
-    "canSkip": false,
+    "canSkip": true,
     "trackerID": 0,
     "path": "Cutscene/Prefab/Task/Cs_60_Task_TestAQiBao",
     "fadeinduration": 0.3,
@@ -1056,7 +1056,7 @@
   "63": {
     "id": 63,
     "desc": "欢迎仪式CS",
-    "canSkip": false,
+    "canSkip": true,
     "trackerID": 0,
     "path": "Cutscene/Prefab/Systems/Cs_63_Systems_HuanYingYiShi",
     "fadeinduration": 0.3,
@@ -1090,7 +1090,7 @@
   "64": {
     "id": 64,
     "desc": "给予星球种子",
-    "canSkip": false,
+    "canSkip": true,
     "trackerID": 0,
     "path": "Cutscene/Prefab/Task/Cs_64_Task_GivePlanetTreeSeed",
     "fadeinduration": 0.3,
@@ -1185,7 +1185,7 @@
   "66": {
     "id": 66,
     "desc": "树生潮落-星球树",
-    "canSkip": false,
+    "canSkip": true,
     "trackerID": 0,
     "path": "Cutscene/Prefab/Task/Cs_66_Task_PlanetTreeGrowLevel1",
     "fadeinduration": 0.3,
@@ -1202,7 +1202,7 @@
   "67": {
     "id": 67,
     "desc": "树升山起-星球树",
-    "canSkip": false,
+    "canSkip": true,
     "trackerID": 0,
     "path": "Cutscene/Prefab/Task/Cs_67_Task_PlanetTreeGrowLevel2",
     "fadeinduration": 0.3,
@@ -1248,7 +1248,7 @@
   "68": {
     "id": 68,
     "desc": "初遇星空街市",
-    "canSkip": false,
+    "canSkip": true,
     "trackerID": 0,
     "path": "Cutscene/Prefab/Task/Cs_68_Task_ChuYuXingKongJieShi",
     "fadeinduration": 0.3,
@@ -1265,7 +1265,7 @@
   "69": {
     "id": 69,
     "desc": "幻雪初见CutScene",
-    "canSkip": false,
+    "canSkip": true,
     "trackerID": 0,
     "path": "Cutscene/Prefab/Task/Cs_69_Task_HuanXueChuJianCS",
     "fadeinduration": 0.3,
@@ -1282,7 +1282,7 @@
   "70": {
     "id": 70,
     "desc": "伊佐奇初见CutScene",
-    "canSkip": false,
+    "canSkip": true,
     "trackerID": 0,
     "path": "Cutscene/Prefab/Task/Cs_70_Task_IsakiChuJianCS",
     "fadeinduration": 0.3,
@@ -1299,7 +1299,7 @@
   "71": {
     "id": 71,
     "desc": "云果初见CutScene",
-    "canSkip": false,
+    "canSkip": true,
     "trackerID": 0,
     "path": "Cutscene/Prefab/Task/Cs_71_Task_YunGuoChuJianCS",
     "fadeinduration": 0.3,
@@ -1316,7 +1316,7 @@
   "72": {
     "id": 72,
     "desc": "萨飞里初见CutScene",
-    "canSkip": false,
+    "canSkip": true,
     "trackerID": 0,
     "path": "Cutscene/Prefab/Task/Cs_72_Task_SaFeiLiChuJianCS.prefab",
     "fadeinduration": 0.3,
@@ -1333,7 +1333,7 @@
   "73": {
     "id": 73,
     "desc": "绵朵莉初见CutScene",
-    "canSkip": false,
+    "canSkip": true,
     "trackerID": 0,
     "path": "Cutscene/Prefab/Task/Cs_73_Task_MianDuoLiCS.prefab",
     "fadeinduration": 0.3,
@@ -1350,7 +1350,7 @@
   "74": {
     "id": 74,
     "desc": "多杰朗初见CutScene",
-    "canSkip": false,
+    "canSkip": true,
     "trackerID": 0,
     "path": "Cutscene/Prefab/Task/Cs_74_Task_DuoJieLangCS.prefab",
     "fadeinduration": 0.3,
@@ -1367,7 +1367,7 @@
   "75": {
     "id": 75,
     "desc": "热贝尔初见CutScene",
-    "canSkip": false,
+    "canSkip": true,
     "trackerID": 0,
     "path": "Cutscene/Prefab/Task/Cs_75_Task_ReBeiErCS.prefab",
     "fadeinduration": 0.3,
@@ -1384,7 +1384,7 @@
   "76": {
     "id": 76,
     "desc": "哈佩诺初见CutScene",
-    "canSkip": false,
+    "canSkip": true,
     "trackerID": 0,
     "path": "Cutscene/Prefab/Task/Cs_76_Task_HaPeiNuoCS.prefab",
     "fadeinduration": 0.3,
@@ -1401,7 +1401,7 @@
   "77": {
     "id": 77,
     "desc": "纳蕾娜初见CutScene",
-    "canSkip": false,
+    "canSkip": true,
     "trackerID": 0,
     "path": "Cutscene/Prefab/Task/Cs_77_Task_NaLeiNaCS.prefab",
     "fadeinduration": 0.3,
@@ -1418,7 +1418,7 @@
   "78": {
     "id": 78,
     "desc": "好友星球初见CutScene",
-    "canSkip": false,
+    "canSkip": true,
     "trackerID": 0,
     "path": "Cutscene/Prefab/Task/Cs_78_Task_FriendStar",
     "fadeinduration": 0.3,
@@ -1452,7 +1452,7 @@
   "81": {
     "id": 81,
     "desc": "一起去看流星雨",
-    "canSkip": false,
+    "canSkip": true,
     "trackerID": 0,
     "path": "Cutscene/Prefab/Task/Cs_81_Task_SeeMeteorShowerTogether",
     "fadeinduration": 0.3,
@@ -1469,7 +1469,7 @@
   "82": {
     "id": 82,
     "desc": "蛮蛮初见Cutscene",
-    "canSkip": false,
+    "canSkip": true,
     "trackerID": 0,
     "path": "Cutscene/Prefab/Task/Cs_82_Task_ManManCS",
     "fadeinduration": 0.3,
@@ -1486,7 +1486,7 @@
   "83": {
     "id": 83,
     "desc": "缇卡🌼初见Cutscene",
-    "canSkip": false,
+    "canSkip": true,
     "trackerID": 0,
     "path": "Cutscene/Prefab/Task/Cs_83_Task_TiKaCS",
     "fadeinduration": 0.3,
@@ -1503,7 +1503,7 @@
   "84": {
     "id": 84,
     "desc": "鹤玉初见Cutscene",
-    "canSkip": false,
+    "canSkip": true,
     "trackerID": 0,
     "path": "Cutscene/Prefab/Task/Cs_84_Task_HeYuCS",
     "fadeinduration": 0.3,
@@ -1520,7 +1520,7 @@
   "85": {
     "id": 85,
     "desc": "奥陌陌送礼物",
-    "canSkip": false,
+    "canSkip": true,
     "trackerID": 0,
     "path": "Cutscene/Prefab/Task/Cs_85_Task_AomomoSendGift",
     "fadeinduration": 0.3,
@@ -1639,7 +1639,7 @@
   "92": {
     "id": 92,
     "desc": "春节放灯表现CS",
-    "canSkip": false,
+    "canSkip": true,
     "trackerID": 0,
     "path": "Cutscene/Prefab/Task/Cs_92_Task_FestiveLantern",
     "fadeinduration": 0.2,

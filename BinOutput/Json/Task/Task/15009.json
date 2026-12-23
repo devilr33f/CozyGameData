@@ -12,7 +12,7 @@
   "name_l10n": {
     "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
     "textId": "quest_chapter_15_task_15009_0_name",
-    "value": "友邻合拍",
+    "value": "与协理员和友邻的合照",
     "duration": null,
     "durationMap": null,
     "chatType": 0
@@ -21,7 +21,7 @@
   "desc_l10n": {
     "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
     "textId": "quest_chapter_15_task_15009_0_desc",
-    "value": "与任意友邻，开启合拍。\n帮友邻挑选「笑眯眯」的表情，一起合拍。",
+    "value": "打开相机，在合拍中，帮任意一位星球协理员或友邻挑选表情：笑眯眯，一起合影。",
     "duration": null,
     "durationMap": null,
     "chatType": 0

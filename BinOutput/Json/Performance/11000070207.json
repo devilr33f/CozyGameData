@@ -501,11 +501,11 @@
                 "durationMap": null,
                 "chatType": 0
               },
-              "content": "{A点头}你的答案，正确。\n看来你对生物的了解，\n这是为你准备的<style=Highlight>礼品</style>，请收下。",
+              "content": "{A点头}你的答案，正确。\n看来你对生物的了解，已经相当深入了。\n这是为你准备的<style=Highlight>礼品</style>，请收下。",
               "content_l10n": {
                 "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
                 "textId": "Performance_11000070207_textmap_10",
-                "value": "{A点头}你的答案，正确。\n看来你对生物的了解，\n这是为你准备的<style=Highlight>礼品</style>，请收下。",
+                "value": "{A点头}你的答案，正确。\n看来你对生物的了解，已经相当深入了。\n这是为你准备的<style=Highlight>礼品</style>，请收下。",
                 "duration": null,
                 "durationMap": null,
                 "chatType": 0

@@ -123,9 +123,7 @@
   "finishconditionplayertrackerid": 0,
   "anypretaskfinishunlock": false,
   "sceneOccupyDiffId": 0,
-  "sceneOccupyChangeIds": [
-    70010
-  ],
+  "sceneOccupyChangeIds": [],
   "sceneOccupyAllowShare": false,
   "lucaBottleNum": 0
 }

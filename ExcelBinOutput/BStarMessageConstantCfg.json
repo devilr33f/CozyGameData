@@ -1,8 +1,8 @@
 [
   {
     "id": 1,
-    "messagecharslimit": 100,
-    "replycharslimit": 100,
+    "messagecharslimit": 300,
+    "replycharslimit": 300,
     "dailypublishlimit": 3,
     "expirationdays": 7,
     "dailypullfromotherslimit": 20,

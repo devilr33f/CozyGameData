@@ -2531,6 +2531,24 @@
           "Guid": 3764278051
         },
         "Guid": 3925422934
+      },
+      {
+        "$type": "miHoYo.HYG.Entities.PerformanceUnregisterSuspendedPerformsByNpcActionNode, Assembly-CSharp",
+        "npcConfigId": {
+          "$type": "miHoYo.HYG.Scripting.InDataPortWithField`1[[System.UInt32, mscorlib]], Assembly-CSharp",
+          "_value": 0,
+          "_label": "",
+          "Guid": 4191523989
+        },
+        "OutExec": {
+          "$type": "miHoYo.HYG.Scripting.OutExecPort, Assembly-CSharp",
+          "Guid": 3798236577
+        },
+        "inExec": {
+          "$type": "miHoYo.HYG.Scripting.InExecPort, Assembly-CSharp",
+          "Guid": 3062207786
+        },
+        "Guid": 3944459293
       }
     ]
   },
@@ -3184,6 +3202,18 @@
         "$type": "miHoYo.HYG.FGraph.FasterGraphEdge, FGraphAsm",
         "inputPort": 1295935348,
         "outputPort": 3764278051,
+        "castHint": null
+      },
+      {
+        "$type": "miHoYo.HYG.FGraph.FasterGraphEdge, FGraphAsm",
+        "inputPort": 3062207786,
+        "outputPort": 1040514816,
+        "castHint": null
+      },
+      {
+        "$type": "miHoYo.HYG.FGraph.FasterGraphEdge, FGraphAsm",
+        "inputPort": 4191523989,
+        "outputPort": 1150030014,
         "castHint": null
       }
     ]
@@ -4163,6 +4193,18 @@
           },
           "comment": null,
           "commentHeight": 0.0,
+          "foldout": false
+        },
+        {
+          "$type": "miHoYo.HYG.FGraph.FasterNodeEditorData, FGraphAsm",
+          "guid": 3944459293,
+          "pos": {
+            "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
+            "x": 4415.0,
+            "y": 979.0
+          },
+          "comment": "Completed 清理",
+          "commentHeight": 40.0,
           "foldout": false
         }
       ]

@@ -1178,13 +1178,13 @@
     },
     "2017667214": {
       "$type": "miHoYo.HYG.Entities.Interaction.TagDetectorConfig, Assembly-CSharp",
-      "radius": 0.9,
+      "radius": 1.1,
       "isSector": true,
       "sectorAngleRange": {
-        "x": -60.0,
-        "y": 60.0
+        "x": -75.0,
+        "y": 75.0
       },
-      "sectorTolerateDis": 0.2,
+      "sectorTolerateDis": 0.3,
       "autoTrigger": false,
       "autoTriggerDuration": 0.5
     },

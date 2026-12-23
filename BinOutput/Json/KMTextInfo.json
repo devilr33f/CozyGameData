@@ -27076,7 +27076,7 @@
       "文本": {
         "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
         "textId": "KMTextInfo_72042_235_content",
-        "value": "以下是星海天气消息：\n春天，即将到来。\n马上就能感受明媚春光，咕咕有什么想法？",
+        "value": "以下是星海天气消息：\n春季即将到来，虽然明年冬季才能与雪人再会，\n但马上就能感受明媚春光，咕咕有什么想法？",
         "duration": null,
         "durationMap": null,
         "chatType": 0
@@ -27384,7 +27384,7 @@
       "文本": {
         "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
         "textId": "KMTextInfo_72053_246_content",
-        "value": "以下是星海天气消息。\n冬天，即将结束。\n趁着最后的冬日时光，咕咕有什么打算？",
+        "value": "以下是星海天气消息。\n冬天即将结束，雪人即将融化。\n趁着最后的冬日时光，咕咕有什么打算？",
         "duration": null,
         "durationMap": null,
         "chatType": 0

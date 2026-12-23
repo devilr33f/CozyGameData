@@ -6943,7 +6943,7 @@
     }
   },
   "100314": {
-    "desc": "春季开启前7天",
+    "desc": "春季开启前3天",
     "ConfigVar": {
       "$type": "miHoYo.HYG.DataSharing.ConfigVarLogicAnd, Assembly-CSharp",
       "_operands": {
@@ -6951,17 +6951,17 @@
         "_values": [
           {
             "$type": "miHoYo.HYG.DataSharing.ConfigVarIsCurrentCalendarSeason, Assembly-CSharp",
-            "_targetSeason": 1
+            "_targetSeason": 4
           },
           {
             "$type": "miHoYo.HYG.DataSharing.ConfigVarCompareUInt32, Assembly-CSharp",
             "_lhs": {
-              "$type": "miHoYo.HYG.DataSharing.ConfigVarGetCurrentCalendarSeasonDays, Assembly-CSharp"
+              "$type": "miHoYo.HYG.DataSharing.ConfigVarGetCurrentCalendarSeasonRemainingDays, Assembly-CSharp"
             },
             "_operatorType": 4,
             "_rhs": {
               "$type": "miHoYo.HYG.DataSharing.ConfigVarFixedUInt32, Assembly-CSharp",
-              "_value": 7
+              "_value": 3
             }
           }
         ]
@@ -7047,7 +7047,7 @@
     }
   },
   "100318": {
-    "desc": "春季开启中（7天后",
+    "desc": "春季开启后",
     "ConfigVar": {
       "$type": "miHoYo.HYG.DataSharing.ConfigVarLogicAnd, Assembly-CSharp",
       "_operands": {
@@ -7062,10 +7062,10 @@
             "_lhs": {
               "$type": "miHoYo.HYG.DataSharing.ConfigVarGetCurrentCalendarSeasonDays, Assembly-CSharp"
             },
-            "_operatorType": 3,
+            "_operatorType": 5,
             "_rhs": {
               "$type": "miHoYo.HYG.DataSharing.ConfigVarFixedUInt32, Assembly-CSharp",
-              "_value": 7
+              "_value": 1
             }
           },
           {

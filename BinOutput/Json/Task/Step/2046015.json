@@ -183,7 +183,7 @@
   "lockDatas": [],
   "entitySpawnInfos": null,
   "clientEffects": [],
-  "finishconditionteackinfohash": -1057944650,
+  "finishconditionteackinfohash": 1418954389,
   "finishConditionTrackingTree": {
     "operation": true,
     "numType": 1,
@@ -210,7 +210,7 @@
         },
         "isShowIcon": true,
         "isShowBagHasNum": true,
-        "itemId": 0,
+        "itemId": 30128,
         "isShowTrackInfo": true,
         "isEmpty": false,
         "isOpenOwnerLock": false,
@@ -291,11 +291,59 @@
         },
         "isShowIcon": true,
         "isShowBagHasNum": true,
-        "itemId": 0,
-        "isShowTrackInfo": false,
+        "itemId": 30104,
+        "isShowTrackInfo": true,
         "isEmpty": false,
         "isOpenOwnerLock": false,
-        "trackinginfo": null,
+        "trackinginfo": {
+          "trackingTargetType": 2,
+          "isBlurry": false,
+          "isJump": false,
+          "trackingJumpInfo": null,
+          "isShowViewTrackingInPacketPage": true,
+          "viewTrackingInfos": null,
+          "triggerBlurryRange": 0.0,
+          "trackingLocationInfo": {
+            "trackingLocationType": 5,
+            "sceneRule": {
+              "$type": "miHoYo.HYG.AI.SelectSceneByConfig, Assembly-CSharp",
+              "sceneID": 210040,
+              "ignoreSceneInstanceId": false
+            },
+            "trackingInfos": null,
+            "galaxyTrackingInfo": {
+              "isEnableMultiGalaxy": false,
+              "defGalaxyInfo": {
+                "trackingLocationType": 5,
+                "infos": [
+                  {
+                    "$type": "EditorGuidInfo, Assembly-CSharp",
+                    "editorGuid": 14680095,
+                    "configVarContext": null
+                  }
+                ]
+              },
+              "hexiaGalaxyInfo": {
+                "trackingLocationType": 5,
+                "infos": []
+              },
+              "taffehGalaxyInfo": {
+                "trackingLocationType": 5,
+                "infos": []
+              },
+              "pashahGalaxyInfo": {
+                "trackingLocationType": 5,
+                "infos": []
+              },
+              "norvanyaGalaxyInfo": {
+                "trackingLocationType": 5,
+                "infos": []
+              }
+            }
+          },
+          "npcInfos": [],
+          "npcCfgIds": null
+        },
         "tutorialModuleId": 0,
         "tutorialGroupId": 0,
         "tutorialId": 0,

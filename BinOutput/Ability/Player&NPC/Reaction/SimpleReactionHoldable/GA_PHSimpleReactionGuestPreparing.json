@@ -1,7 +1,7 @@
 {
   "$type": "miHoYo.HYG.GameplayAbilities.MultiplayerReactionResponderPreparingAbility, Assembly-CSharp",
   "_layer": 1,
-  "_allowToolIdleLayerToContinue": false,
+  "_allowToolIdleLayerToContinue": true,
   "_stopHandler": {
     "$type": "miHoYo.HYG.GameplayAbilities.LifeStateAbilityStopHandler, Assembly-CSharp",
     "_stopPolicy": 1,

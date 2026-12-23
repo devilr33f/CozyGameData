@@ -26,7 +26,7 @@
   "isTop": false,
   "iconpath": "",
   "isshowintaskwindow": true,
-  "isneedautotracking": true,
+  "isneedautotracking": false,
   "isimmediatetracking": false,
   "FailConditionTree": {
     "childList": {

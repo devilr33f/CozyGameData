@@ -1,9 +1,9 @@
 {
   "$type": "miHoYo.HYG.DOAnimation.DOActionTimeline, Assembly-CSharp",
-  "layerName": "FullBody",
+  "layerName": "TwoHand",
   "useCustomLayer": false,
   "customLayerName": "FullBody",
-  "length": 1.91666675,
+  "length": 1.08333337,
   "playSpeed": 1.0,
   "gameplayTag": {
     "TagId": 1856969918
@@ -12,6 +12,7 @@
     "type": 0,
     "avatarType": 1,
     "configID": [],
+    "isRabbitAnim": false,
     "skeletonTag": {
       "TagId": 0
     }
@@ -57,15 +58,26 @@
       "useStringAsBinder": false,
       "binderString": null,
       "isMainTrackWithBinderString": false,
-      "layerName": "FullBody",
+      "layerName": "TwoHand",
       "isAdditive": false,
-      "maskOption": 0,
-      "useDynamicMask": false,
+      "maskOption": 126,
+      "useDynamicMask": true,
       "dynamicMask": {
-        "checkSit": false,
-        "sitMaskOption": 0
+        "checkSit": true,
+        "sitMaskOption": 126
       },
-      "meshSpaceBlend": false,
+      "useMultiDynamicMask": false,
+      "multiDynamicMask": {
+        "entries": null
+      },
+      "meshSpaceBlend": true,
+      "meshSpaceRotationOverrides": [
+        {
+          "humanBone": 7,
+          "boneName": null,
+          "weight": 1.0
+        }
+      ],
       "disableMDB": false,
       "mdbLerpTime": 0.3,
       "hairOnlyMDB": false,
@@ -120,6 +132,7 @@
       "useLeftHandIK": false,
       "leftHandIKBoneName": "root_daojv",
       "leftHandIKLerpTime": 0.3,
+      "leftHandIKFadeOutTime": 0.0,
       "leftHandIKPositionOnly": true,
       "leftHandIKHasBakedOffset": false,
       "leftHandIKLocalPosition": {
@@ -136,6 +149,7 @@
       "useRightHandIK": false,
       "rightHandIKBoneName": "root_daojv_L",
       "rightHandIKLerpTime": 0.3,
+      "rightHandIKFadeOutTime": 0.0,
       "rightHandIKPositionOnly": true,
       "rightHandIKHasBakedOffset": false,
       "rightHandIKLocalPosition": {
@@ -155,14 +169,12 @@
           "content": {
             "isClip": true,
             "clipPicker": {
-              "assetChanged": {},
               "assetPath": "Avatar/Animancer/Clips/Ani_Avatar_Player_PerformItem_DestroyTwohandItem.anim"
             },
             "mixerPicker": {
-              "assetChanged": {},
               "assetPath": null
             },
-            "length": 1.91666675,
+            "length": 1.08333337,
             "isLoop": false
           },
           "inBlend": {
@@ -172,7 +184,7 @@
           "useTagInBlend": false,
           "tagInBlendList": [],
           "outBlend": {
-            "duration": 0.2,
+            "duration": 0.4,
             "isInertia": false
           },
           "useTagOutBlend": false,
@@ -182,7 +194,7 @@
           "autoMatchClothAnim": false,
           "name": "DestroyTwohandItem",
           "start": 0.0,
-          "duration": 1.91666675
+          "duration": 1.08333337
         }
       ]
     },
@@ -196,16 +208,15 @@
           "content": {
             "isClip": true,
             "clipPicker": {
-              "assetChanged": {},
               "assetPath": "Avatar/Animancer/Clips/Ani_Avatar_Player_Face_PerformItem_DestroyTwohandItem.anim"
             },
             "mixerPicker": {
-              "assetChanged": {},
               "assetPath": null
             },
             "length": 1.91666675,
             "isLoop": false
           },
+          "enableCustomDefaultExpressionFilter": false,
           "inBlend": null,
           "useTagInBlend": false,
           "tagInBlendList": [],
@@ -214,7 +225,7 @@
           "tagOutBlendList": [],
           "name": "Default",
           "start": 0.0,
-          "duration": 1.91666675
+          "duration": 1.08333337
         }
       ]
     },
@@ -225,9 +236,13 @@
         {
           "$type": "miHoYo.HYG.DOParticleClipConfig, Assembly-CSharp",
           "isLoop": false,
+          "multiAssetMode": false,
           "assetPicker": {
             "assetPath": "Effects/Player/Perform/Eff_Holdable_Basic_XiaoSan_Twohand.prefab"
           },
+          "multiAssets": [],
+          "selectMode": 0,
+          "useHoldableConfigId": false,
           "playOnce": false,
           "useParticleAnimation": false,
           "animationMode": 0,
@@ -241,7 +256,7 @@
           "shouldSync": false,
           "name": "Default",
           "start": 0.0,
-          "duration": 1.91666663
+          "duration": 1.08333337
         }
       ]
     },
@@ -257,10 +272,10 @@
             "skeletonTag": 0,
             "stringTag": null,
             "boneTag": 0,
-            "referenceBoneTr": null,
             "boneName": null,
             "searchSubEntity": false
           },
+          "playbackMode": 0,
           "WEvent": 3049825273,
           "WSwitches": null,
           "FootPos": 0,
@@ -268,6 +283,8 @@
           "doNotStop": false,
           "useConfigIDEvents": false,
           "configIDEvents": null,
+          "systemVoiceId": 0,
+          "is3DDubbing": true,
           "name": "Default",
           "start": 0.0,
           "duration": 1.0
@@ -284,7 +301,7 @@
           "fadeOutTime": 0.0,
           "name": "Default",
           "start": 0.0,
-          "duration": 1.91666663
+          "duration": 1.08333337
         }
       ]
     }
@@ -308,7 +325,6 @@
         "skeletonTag": 0,
         "stringTag": null,
         "boneTag": 0,
-        "referenceBoneTr": null,
         "boneName": null,
         "searchSubEntity": false
       },
@@ -333,7 +349,6 @@
         "skeletonTag": 0,
         "stringTag": null,
         "boneTag": 0,
-        "referenceBoneTr": null,
         "boneName": null,
         "searchSubEntity": false
       },

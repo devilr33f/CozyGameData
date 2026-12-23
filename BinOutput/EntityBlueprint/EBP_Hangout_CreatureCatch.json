@@ -849,36 +849,6 @@
         "Guid": 1920000159
       },
       {
-        "$type": "miHoYo.HYG.Scripting.GetVariableNode, Assembly-CSharp",
-        "name": "exclusiveArmed",
-        "outDataResult": {
-          "$type": "miHoYo.HYG.Scripting.OutVariablePort, Assembly-CSharp",
-          "Guid": 1920000160
-        },
-        "Guid": 1920000161
-      },
-      {
-        "$type": "miHoYo.HYG.Scripting.BranchNode, Assembly-CSharp",
-        "outExecTrue": {
-          "$type": "miHoYo.HYG.Scripting.OutExecPort, Assembly-CSharp",
-          "Guid": 1920000162
-        },
-        "outExecFalse": {
-          "$type": "miHoYo.HYG.Scripting.OutExecPort, Assembly-CSharp",
-          "Guid": 1920000163
-        },
-        "inDataCondition": {
-          "$type": "miHoYo.HYG.Scripting.InDataPortWithField`1[[System.Boolean, mscorlib]], Assembly-CSharp",
-          "_value": false,
-          "Guid": 1920000164
-        },
-        "inExec": {
-          "$type": "miHoYo.HYG.Scripting.InExecPort, Assembly-CSharp",
-          "Guid": 1920000165
-        },
-        "Guid": 1920000166
-      },
-      {
         "$type": "miHoYo.HYG.Entities.HangoutGameEbpNodesTryGetHangoutNpcEntityPureNode, Assembly-CSharp",
         "autoGenResult": {
           "$type": "miHoYo.HYG.Scripting.OutDataPort`1[[System.Boolean, mscorlib]], Assembly-CSharp",
@@ -937,41 +907,6 @@
           "Guid": 1920000178
         },
         "Guid": 1920000179
-      },
-      {
-        "$type": "miHoYo.HYG.Scripting.BooleanLibraryMakeLiteralPureNode, Assembly-CSharp",
-        "autoGenResult": {
-          "$type": "miHoYo.HYG.Scripting.OutDataPort`1[[System.Boolean, mscorlib]], Assembly-CSharp",
-          "Guid": 1920000180
-        },
-        "value": {
-          "$type": "miHoYo.HYG.Scripting.InDataPortWithField`1[[System.Boolean, mscorlib]], Assembly-CSharp",
-          "_value": true,
-          "_label": "",
-          "Guid": 1920000181
-        },
-        "Guid": 1920000182
-      },
-      {
-        "$type": "miHoYo.HYG.Scripting.SetVariableNode, Assembly-CSharp",
-        "name": "exclusiveArmed",
-        "inDataValue": {
-          "$type": "miHoYo.HYG.Scripting.InDataPort, Assembly-CSharp",
-          "Guid": 1920000183
-        },
-        "outDataResult": {
-          "$type": "miHoYo.HYG.Scripting.OutVariablePort, Assembly-CSharp",
-          "Guid": 1920000184
-        },
-        "OutExec": {
-          "$type": "miHoYo.HYG.Scripting.OutExecPort, Assembly-CSharp",
-          "Guid": 1920000185
-        },
-        "inExec": {
-          "$type": "miHoYo.HYG.Scripting.InExecPort, Assembly-CSharp",
-          "Guid": 1920000186
-        },
-        "Guid": 1920000187
       },
       {
         "$type": "miHoYo.HYG.Scripting.GetVariableNode, Assembly-CSharp",
@@ -1689,6 +1624,24 @@
           "Guid": 1361424907
         },
         "Guid": 1951980120
+      },
+      {
+        "$type": "miHoYo.HYG.Entities.PerformanceUnregisterSuspendedPerformsByNpcActionNode, Assembly-CSharp",
+        "npcConfigId": {
+          "$type": "miHoYo.HYG.Scripting.InDataPortWithField`1[[System.UInt32, mscorlib]], Assembly-CSharp",
+          "_value": 0,
+          "_label": "",
+          "Guid": 2937633626
+        },
+        "OutExec": {
+          "$type": "miHoYo.HYG.Scripting.OutExecPort, Assembly-CSharp",
+          "Guid": 1440385788
+        },
+        "inExec": {
+          "$type": "miHoYo.HYG.Scripting.InExecPort, Assembly-CSharp",
+          "Guid": 1024435594
+        },
+        "Guid": 975331362
       }
     ]
   },
@@ -1884,12 +1837,6 @@
       },
       {
         "$type": "miHoYo.HYG.FGraph.FasterGraphEdge, FGraphAsm",
-        "inputPort": 1920000164,
-        "outputPort": 1920000160,
-        "castHint": null
-      },
-      {
-        "$type": "miHoYo.HYG.FGraph.FasterGraphEdge, FGraphAsm",
         "inputPort": 1920000168,
         "outputPort": 1920000145,
         "castHint": null
@@ -1904,24 +1851,6 @@
         "$type": "miHoYo.HYG.FGraph.FasterGraphEdge, FGraphAsm",
         "inputPort": 1920000174,
         "outputPort": 1920000171,
-        "castHint": null
-      },
-      {
-        "$type": "miHoYo.HYG.FGraph.FasterGraphEdge, FGraphAsm",
-        "inputPort": 1920000178,
-        "outputPort": 1920000163,
-        "castHint": null
-      },
-      {
-        "$type": "miHoYo.HYG.FGraph.FasterGraphEdge, FGraphAsm",
-        "inputPort": 1920000183,
-        "outputPort": 1920000180,
-        "castHint": null
-      },
-      {
-        "$type": "miHoYo.HYG.FGraph.FasterGraphEdge, FGraphAsm",
-        "inputPort": 1920000186,
-        "outputPort": 1920000177,
         "castHint": null
       },
       {
@@ -2148,12 +2077,6 @@
       },
       {
         "$type": "miHoYo.HYG.FGraph.FasterGraphEdge, FGraphAsm",
-        "inputPort": 1920000165,
-        "outputPort": 1920000152,
-        "castHint": null
-      },
-      {
-        "$type": "miHoYo.HYG.FGraph.FasterGraphEdge, FGraphAsm",
         "inputPort": 1920000327,
         "outputPort": 3815349827,
         "castHint": null
@@ -2196,8 +2119,26 @@
       },
       {
         "$type": "miHoYo.HYG.FGraph.FasterGraphEdge, FGraphAsm",
-        "inputPort": 1920000318,
+        "inputPort": 1920000178,
+        "outputPort": 1920000152,
+        "castHint": null
+      },
+      {
+        "$type": "miHoYo.HYG.FGraph.FasterGraphEdge, FGraphAsm",
+        "inputPort": 2937633626,
+        "outputPort": 1920000308,
+        "castHint": null
+      },
+      {
+        "$type": "miHoYo.HYG.FGraph.FasterGraphEdge, FGraphAsm",
+        "inputPort": 1024435594,
         "outputPort": 1920000155,
+        "castHint": null
+      },
+      {
+        "$type": "miHoYo.HYG.FGraph.FasterGraphEdge, FGraphAsm",
+        "inputPort": 1920000318,
+        "outputPort": 1440385788,
         "castHint": null
       }
     ]
@@ -2605,30 +2546,6 @@
         },
         {
           "$type": "miHoYo.HYG.FGraph.FasterNodeEditorData, FGraphAsm",
-          "guid": 1920000161,
-          "pos": {
-            "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
-            "x": 1981.0,
-            "y": -1485.0
-          },
-          "comment": "",
-          "commentHeight": 0.0,
-          "foldout": false
-        },
-        {
-          "$type": "miHoYo.HYG.FGraph.FasterNodeEditorData, FGraphAsm",
-          "guid": 1920000166,
-          "pos": {
-            "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
-            "x": 2291.0,
-            "y": -1413.0
-          },
-          "comment": "已装过独占?",
-          "commentHeight": 40.0,
-          "foldout": false
-        },
-        {
-          "$type": "miHoYo.HYG.FGraph.FasterNodeEditorData, FGraphAsm",
           "guid": 1920000170,
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
@@ -2661,30 +2578,6 @@
           },
           "comment": "独占:首次邀约对话",
           "commentHeight": 40.0,
-          "foldout": false
-        },
-        {
-          "$type": "miHoYo.HYG.FGraph.FasterNodeEditorData, FGraphAsm",
-          "guid": 1920000182,
-          "pos": {
-            "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
-            "x": 2843.0,
-            "y": -1364.0
-          },
-          "comment": "",
-          "commentHeight": 0.0,
-          "foldout": false
-        },
-        {
-          "$type": "miHoYo.HYG.FGraph.FasterNodeEditorData, FGraphAsm",
-          "guid": 1920000187,
-          "pos": {
-            "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
-            "x": 3232.0,
-            "y": -1474.0
-          },
-          "comment": "",
-          "commentHeight": 0.0,
           "foldout": false
         },
         {
@@ -2872,7 +2765,7 @@
           "guid": 1920000273,
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
-            "x": 2038.0,
+            "x": 2039.0,
             "y": -80.0
           },
           "comment": "Completed 清理",
@@ -3081,6 +2974,18 @@
           },
           "comment": "",
           "commentHeight": 0.0,
+          "foldout": false
+        },
+        {
+          "$type": "miHoYo.HYG.FGraph.FasterNodeEditorData, FGraphAsm",
+          "guid": 975331362,
+          "pos": {
+            "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
+            "x": 1277.0,
+            "y": 277.0
+          },
+          "comment": "Completed 清理",
+          "commentHeight": 40.0,
           "foldout": false
         }
       ]
