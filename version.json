@@ -1,18 +1,18 @@
 {
   "build": 6985807,
   "dataBranch": "live_1.0",
-  "dataRevision": 1885934,
-  "dataSuffix": "3d5fcabc90",
+  "dataRevision": 1911420,
+  "dataSuffix": "1b20e4969f",
   "resBranch": "live_1.0",
   "resRevision": 1882322,
   "resSuffix": "904e8b4ec1",
   "silenceBranch": "live_1.0",
-  "silenceRevision": 1882322,
-  "silenceSuffix": "904e8b4ec1",
+  "silenceRevision": 1911420,
+  "silenceSuffix": "1b20e4969f",
   "counts": {
     "excel": {
       "tables": 724,
-      "rows": 79836
+      "rows": 79837
     },
     "textMap": {
       "CHS": 129178,
