@@ -116,7 +116,7 @@
   },
   "selectItem_count": 0,
   "textNodeMaxIndex": 27,
-  "nodeMaxIndex": 115,
+  "nodeMaxIndex": 116,
   "testGMGroup": "",
   "desc": null,
   "NewNodesPlaceholder": {
@@ -1089,7 +1089,8 @@
             0,
             1,
             8,
-            9
+            9,
+            2
           ]
         },
         "_defaultOut": 39,
@@ -1099,7 +1100,8 @@
             58,
             56,
             55,
-            64
+            64,
+            74
           ]
         },
         "nodeId": 63,
@@ -1139,11 +1141,11 @@
                 "durationMap": null,
                 "chatType": 0
               },
-              "content": "[test]门铃响了，去门口看看是谁来了吧！",
+              "content": "门铃响了，是谁来了？\n去看看吧。",
               "content_l10n": {
                 "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
                 "textId": "Performance_11000003014_4149625248_content",
-                "value": "[test]门铃响了，去门口看看是谁来了吧！",
+                "value": "门铃响了，是谁来了？\n去看看吧。",
                 "duration": null,
                 "durationMap": null,
                 "chatType": 0
@@ -1308,11 +1310,11 @@
                 "durationMap": null,
                 "chatType": 0
               },
-              "content": "[test]诶，<style=PlayerName>{me}</style>有事要忙吗？",
+              "content": "{A歪头}<style=PlayerName>{玩家昵称}</style>，\n你要出门吗？\n那我就先……",
               "content_l10n": {
                 "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
                 "textId": "Performance_11000003014_4149625255_content",
-                "value": "[test]诶，<style=PlayerName>{me}</style>有事要忙吗？",
+                "value": "{A歪头}<style=PlayerName>{玩家昵称}</style>，\n你要出门吗？\n那我就先……",
                 "duration": null,
                 "durationMap": null,
                 "chatType": 0
@@ -1334,7 +1336,7 @@
         "_output": 47,
         "nodeId": 73,
         "index": 39,
-        "parentIndex": 34,
+        "parentIndex": 74,
         "Guid": "fbc286c4-8b1c-48da-be5a-c4bb38f2d46c"
       },
       {
@@ -1398,11 +1400,11 @@
               "choiceContent": {
                 "$type": "miHoYo.HYG.Performance.ChoiceContent, Assembly-CSharp",
                 "useContentSelector": false,
-                "content": "[test]打招呼",
+                "content": "我在家，有事吗？",
                 "content_l10n": {
                   "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
                   "textId": "Performance_11000003014_4149625250_content",
-                  "value": "[test]打招呼",
+                  "value": "我在家，有事吗？",
                   "duration": null,
                   "durationMap": null,
                   "chatType": 0
@@ -1523,11 +1525,11 @@
               "choiceContent": {
                 "$type": "miHoYo.HYG.Performance.ChoiceContent, Assembly-CSharp",
                 "useContentSelector": false,
-                "content": "请进~",
+                "content": "请进！",
                 "content_l10n": {
                   "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
                   "textId": "Performance_11000003014_4149625252_content",
-                  "value": "请进~",
+                  "value": "请进！",
                   "duration": null,
                   "durationMap": null,
                   "chatType": 0
@@ -1551,11 +1553,11 @@
               "choiceContent": {
                 "$type": "miHoYo.HYG.Performance.ChoiceContent, Assembly-CSharp",
                 "useContentSelector": false,
-                "content": "不太方便呢。",
+                "content": "现在有点忙……",
                 "content_l10n": {
                   "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
                   "textId": "Performance_11000003014_4149625253_content",
-                  "value": "不太方便呢。",
+                  "value": "现在有点忙……",
                   "duration": null,
                   "durationMap": null,
                   "chatType": 0
@@ -1731,11 +1733,11 @@
               "choiceContent": {
                 "$type": "miHoYo.HYG.Performance.ChoiceContent, Assembly-CSharp",
                 "useContentSelector": false,
-                "content": "是的呢",
+                "content": "对，有事出去。",
                 "content_l10n": {
                   "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
                   "textId": "Performance_11000003014_4149625256_content",
-                  "value": "是的呢",
+                  "value": "对，有事出去。",
                   "duration": null,
                   "durationMap": null,
                   "chatType": 0
@@ -1759,11 +1761,11 @@
               "choiceContent": {
                 "$type": "miHoYo.HYG.Performance.ChoiceContent, Assembly-CSharp",
                 "useContentSelector": false,
-                "content": "没有没有",
+                "content": "没，我就看看。",
                 "content_l10n": {
                   "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
                   "textId": "Performance_11000003014_4149625257_content",
-                  "value": "没有没有",
+                  "value": "没，我就看看。",
                   "duration": null,
                   "durationMap": null,
                   "chatType": 0
@@ -1828,11 +1830,11 @@
                 "durationMap": null,
                 "chatType": 0
               },
-              "content": "[test]那么，<style=PlayerName>{me}</style>再见！\n今天非常开心！\n我就先回去啦~",
+              "content": "{A打招呼}好的，那我今天就先告辞了，\n谢谢你的款待，我们回头见。",
               "content_l10n": {
                 "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
                 "textId": "Performance_11000003014_4149625258_content",
-                "value": "[test]那么，<style=PlayerName>{me}</style>再见！\n今天非常开心！\n我就先回去啦~",
+                "value": "{A打招呼}好的，那我今天就先告辞了，\n谢谢你的款待，我们回头见。",
                 "duration": null,
                 "durationMap": null,
                 "chatType": 0
@@ -1915,11 +1917,11 @@
                 "durationMap": null,
                 "chatType": 0
               },
-              "content": "[test]好的，<style=PlayerName>{me}</style>要忙的时候再叫我吧。",
+              "content": "{A笑眯眯}如果你有事，随时和我说。\n下次，我再来你家玩。",
               "content_l10n": {
                 "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
                 "textId": "Performance_11000003014_4149625259_content",
-                "value": "[test]好的，<style=PlayerName>{me}</style>要忙的时候再叫我吧。",
+                "value": "{A笑眯眯}如果你有事，随时和我说。\n下次，我再来你家玩。",
                 "duration": null,
                 "durationMap": null,
                 "chatType": 0
@@ -2103,11 +2105,11 @@
                 "durationMap": null,
                 "chatType": 0
               },
-              "content": "[test]好吧，真是很遗憾。\n那下次我再来。",
+              "content": "{A点头}好的，那你先忙。\n我下次再来拜访。",
               "content_l10n": {
                 "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
                 "textId": "Performance_11000003014_4149625254_content",
-                "value": "[test]好吧，真是很遗憾。\n那下次我再来。",
+                "value": "{A点头}好的，那你先忙。\n我下次再来拜访。",
                 "duration": null,
                 "durationMap": null,
                 "chatType": 0
@@ -2164,11 +2166,11 @@
                 "durationMap": null,
                 "chatType": 0
               },
-              "content": "[test]门铃没有继续响了，友人应该已经离开了。",
+              "content": "门铃没有继续响，\n友邻已经离开了……",
               "content_l10n": {
                 "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
                 "textId": "Performance_11000003014_26890656_content",
-                "value": "[test]门铃没有继续响了，友人应该已经离开了。",
+                "value": "门铃没有继续响，\n友邻已经离开了……",
                 "duration": null,
                 "durationMap": null,
                 "chatType": 0
@@ -2758,12 +2760,45 @@
         "index": 73,
         "parentIndex": -1,
         "Guid": "1f2bcfef-df50-44ff-b501-70cf58fe4755"
+      },
+      {
+        "$type": "miHoYo.HYG.Performance.CfgPerformAction, Assembly-CSharp",
+        "action": {
+          "$type": "miHoYo.HYG.Performance.ClientUpdateNpcAffairStep, Assembly-CSharp",
+          "affairId": 13,
+          "stepIdVar": null,
+          "fixedStepId": 3
+        },
+        "infos": {
+          "$type": "System.Collections.Generic.List`1[[miHoYo.HYG.Performance.StringInOdinList, Assembly-CSharp]], mscorlib",
+          "$values": [
+            {
+              "$type": "miHoYo.HYG.Performance.StringInOdinList, Assembly-CSharp",
+              "content": "成功"
+            },
+            {
+              "$type": "miHoYo.HYG.Performance.StringInOdinList, Assembly-CSharp",
+              "content": "失败"
+            }
+          ]
+        },
+        "_branches": {
+          "$type": "System.Int32[], mscorlib",
+          "$values": [
+            39,
+            -1
+          ]
+        },
+        "nodeId": 116,
+        "index": 74,
+        "parentIndex": 34,
+        "Guid": "3b24f19e-29e8-4e24-8c58-529f39afe22e"
       }
     ]
   },
   "containers": null,
   "rootIndex": 73,
-  "nodesHash": 617802871,
+  "nodesHash": -1946397648,
   "editorData": {
     "$type": "miHoYo.HYG.JsonGraph.GraphEditorData, Assembly-CSharp",
     "danglingIndexes": {
@@ -3589,6 +3624,17 @@
           },
           "guid": "1f2bcfef-df50-44ff-b501-70cf58fe4755",
           "comment": null,
+          "locked": false,
+          "collapse": false
+        },
+        {
+          "$type": "miHoYo.HYG.JsonGraph.NodeEditorData, Assembly-CSharp",
+          "pos": {
+            "x": -1600.0,
+            "y": 3424.0
+          },
+          "guid": "3b24f19e-29e8-4e24-8c58-529f39afe22e",
+          "comment": "流转到3",
           "locked": false,
           "collapse": false
         }

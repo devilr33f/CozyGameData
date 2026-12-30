@@ -2037,5 +2037,25 @@
         }
       }
     ]
+  },
+  "65": {
+    "viewType": 20,
+    "viewDesc": "情人节络米商店活动介绍",
+    "mainTitle": {
+      "effects": [],
+      "textId": "TVShop_LeadingStar_MainTitle"
+    },
+    "subIntroductionInfos": [
+      {
+        "title": {
+          "effects": [],
+          "textId": "TVShop_Event_Title1"
+        },
+        "desc": {
+          "effects": [],
+          "textId": "TVShop_LeadingStar_Content1"
+        }
+      }
+    ]
   }
 }

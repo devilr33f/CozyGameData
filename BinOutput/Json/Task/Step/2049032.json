@@ -68,6 +68,12 @@
       "planeId": 3
     },
     {
+      "$type": "miHoYo.HYG.HYGProtoTool.Effect_RemoveAllEntitiesOnPlane, Assembly-CSharp",
+      "sceneId": 210041,
+      "planeEntityEditorGuid": 0,
+      "planeId": 8
+    },
+    {
       "$type": "miHoYo.HYG.HYGProtoTool.BatchUpdateEntity, Assembly-CSharp",
       "appendFileName": "D:/workspace/HYG_dev_0.95_chenquanzhou/RawData/Excel/Excel2Json/Server/scene_pb_resource/210041/append_entity_210041_T_2049_HeYuWenQuanGuan.json",
       "isCreate": true,

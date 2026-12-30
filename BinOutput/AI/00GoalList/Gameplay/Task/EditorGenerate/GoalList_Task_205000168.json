@@ -15,7 +15,7 @@
         "goalId": 205000168,
         "goalName": "任务[2041069] 大家一起帮忙",
         "enabled": true,
-        "goalType": 1,
+        "goalType": 0,
         "behaviourTreeInitializer": {
           "$type": "miHoYo.HYG.AI.BT.BehaviourTreeInitializer, Assembly-CSharp",
           "parameters": {
@@ -207,7 +207,7 @@
           "$type": "miHoYo.HYG.GameplayAbilities.GameplayAbilityPicker, Assembly-CSharp",
           "abilityName": {
             "$type": "miHoYo.HYG.GameplayAbilities.GameplayAbilityName, Assembly-CSharp",
-            "_value": "GotoScene_2_Temp"
+            "_value": null
           },
           "parameters": {
             "$type": "miHoYo.HYG.DataSharing.BbVarParams, Assembly-CSharp",

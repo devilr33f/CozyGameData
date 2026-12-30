@@ -109,7 +109,7 @@
   },
   "selectItem_count": 0,
   "textNodeMaxIndex": 3,
-  "nodeMaxIndex": 12,
+  "nodeMaxIndex": 15,
   "testGMGroup": "",
   "desc": null,
   "NewNodesPlaceholder": {
@@ -214,7 +214,7 @@
         "_output": 6,
         "nodeId": 1,
         "index": 0,
-        "parentIndex": -1,
+        "parentIndex": 12,
         "Guid": "af532930-07c2-46bc-a507-d9109bd2e28e"
       },
       {
@@ -599,12 +599,52 @@
         "index": 11,
         "parentIndex": 10,
         "Guid": "a3a58496-7965-4551-9622-caa4bf485c9d"
+      },
+      {
+        "$type": "miHoYo.HYG.Performance.CfgBranch, Assembly-CSharp",
+        "condition": {
+          "$type": "miHoYo.HYG.DataSharing.ConfigVarEqualToInt32, Assembly-CSharp",
+          "_lhs": {
+            "$type": "miHoYo.HYG.DataSharing.ConfigVarGetWatcherInt32, Assembly-CSharp",
+            "key": {
+              "$type": "miHoYo.HYG.WatcherKey, Assembly-CSharp",
+              "key": 25,
+              "name": "NpcEvent_通用Int记忆值001",
+              "valueType": 1,
+              "temp": true
+            }
+          },
+          "_rhs": {
+            "$type": "miHoYo.HYG.DataSharing.ConfigVarFixedUnmanaged`1[[System.Int32, mscorlib]], Assembly-CSharp",
+            "_value": 999
+          }
+        },
+        "_successOut": 0,
+        "_failOut": 13,
+        "nodeId": 14,
+        "index": 12,
+        "parentIndex": -1,
+        "Guid": "5da074b7-b3f7-4fde-8651-85e79f5da51d"
+      },
+      {
+        "$type": "miHoYo.HYG.Performance.CfgPerformJumper, Assembly-CSharp",
+        "useStaticId": true,
+        "useConfigVarId": false,
+        "performId": 10000002511,
+        "configVarId": null,
+        "speakerKey": null,
+        "topicIndex": 0,
+        "_output": -1,
+        "nodeId": 15,
+        "index": 13,
+        "parentIndex": 12,
+        "Guid": "09174b50-a5c3-437d-821c-ed9884bda528"
       }
     ]
   },
   "containers": null,
-  "rootIndex": 0,
-  "nodesHash": -1212179223,
+  "rootIndex": 12,
+  "nodesHash": 156610342,
   "editorData": {
     "$type": "miHoYo.HYG.JsonGraph.GraphEditorData, Assembly-CSharp",
     "danglingIndexes": {
@@ -742,6 +782,28 @@
             "y": -416.0
           },
           "guid": "a3a58496-7965-4551-9622-caa4bf485c9d",
+          "comment": "",
+          "locked": false,
+          "collapse": false
+        },
+        {
+          "$type": "miHoYo.HYG.JsonGraph.NodeEditorData, Assembly-CSharp",
+          "pos": {
+            "x": -752.0,
+            "y": -176.0
+          },
+          "guid": "5da074b7-b3f7-4fde-8651-85e79f5da51d",
+          "comment": null,
+          "locked": false,
+          "collapse": false
+        },
+        {
+          "$type": "miHoYo.HYG.JsonGraph.NodeEditorData, Assembly-CSharp",
+          "pos": {
+            "x": -80.0,
+            "y": -368.0
+          },
+          "guid": "09174b50-a5c3-437d-821c-ed9884bda528",
           "comment": "",
           "locked": false,
           "collapse": false

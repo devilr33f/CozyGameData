@@ -172,7 +172,7 @@
   },
   "selectItem_count": 0,
   "textNodeMaxIndex": 59,
-  "nodeMaxIndex": 234,
+  "nodeMaxIndex": 235,
   "testGMGroup": "",
   "desc": null,
   "NewNodesPlaceholder": {
@@ -252,11 +252,11 @@
               "choiceContent": {
                 "$type": "miHoYo.HYG.Performance.ChoiceContent, Assembly-CSharp",
                 "useContentSelector": false,
-                "content": "要吃点什么吗？",
+                "content": "一起品尝美食！",
                 "content_l10n": {
                   "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
                   "textId": "Performance_11000003013_27595_content",
-                  "value": "要吃点什么吗？",
+                  "value": "一起品尝美食！",
                   "duration": null,
                   "durationMap": null,
                   "chatType": 0
@@ -280,11 +280,11 @@
               "choiceContent": {
                 "$type": "miHoYo.HYG.Performance.ChoiceContent, Assembly-CSharp",
                 "useContentSelector": false,
-                "content": "来做游戏吧！",
+                "content": "想和你玩个游戏。",
                 "content_l10n": {
                   "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
                   "textId": "Performance_11000003013_27596_content",
-                  "value": "来做游戏吧！",
+                  "value": "想和你玩个游戏。",
                   "duration": null,
                   "durationMap": null,
                   "chatType": 0
@@ -308,11 +308,11 @@
               "choiceContent": {
                 "$type": "miHoYo.HYG.Performance.ChoiceContent, Assembly-CSharp",
                 "useContentSelector": false,
-                "content": "想跟你聊聊天",
+                "content": "我们来聊天吧。",
                 "content_l10n": {
                   "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
                   "textId": "Performance_11000003013_27597_content",
-                  "value": "想跟你聊聊天",
+                  "value": "我们来聊天吧。",
                   "duration": null,
                   "durationMap": null,
                   "chatType": 0
@@ -378,11 +378,11 @@
                 "durationMap": null,
                 "chatType": 0
               },
-              "content": "[test]诶，<style=PlayerName>{玩家昵称}</style>好像要说些什么？",
+              "content": "{A疑惑}怎么了，<style=PlayerName>{玩家昵称}</style>？",
               "content_l10n": {
                 "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
                 "textId": "Performance_11000003013_27594_content",
-                "value": "[test]诶，<style=PlayerName>{玩家昵称}</style>好像要说些什么？",
+                "value": "{A疑惑}怎么了，<style=PlayerName>{玩家昵称}</style>？",
                 "duration": null,
                 "durationMap": null,
                 "chatType": 0
@@ -435,11 +435,11 @@
               "choiceContent": {
                 "$type": "miHoYo.HYG.Performance.ChoiceContent, Assembly-CSharp",
                 "useContentSelector": false,
-                "content": "请尝一尝！",
+                "content": "来尝尝口味？",
                 "content_l10n": {
                   "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
                   "textId": "Performance_11000003013_27607_content",
-                  "value": "请尝一尝！",
+                  "value": "来尝尝口味？",
                   "duration": null,
                   "durationMap": null,
                   "chatType": 0
@@ -463,11 +463,11 @@
               "choiceContent": {
                 "$type": "miHoYo.HYG.Performance.ChoiceContent, Assembly-CSharp",
                 "useContentSelector": false,
-                "content": "再等我一下下！",
+                "content": "请再等等。",
                 "content_l10n": {
                   "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
                   "textId": "Performance_11000003013_27608_content",
-                  "value": "再等我一下下！",
+                  "value": "请再等等。",
                   "duration": null,
                   "durationMap": null,
                   "chatType": 0
@@ -532,11 +532,11 @@
                 "durationMap": null,
                 "chatType": 0
               },
-              "content": "[test]我很想尝尝<style=PlayerName>{玩家昵称}</style>亲手做的<style=Highlight>{菜肴}</style>！\n我特意准备了食材，期待你大显身手！",
+              "content": "说到美食，\n你知道<style=Highlight>{菜肴}</style>这道菜吗？",
               "content_l10n": {
                 "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
                 "textId": "Performance_11000003013_27604_content",
-                "value": "[test]我很想尝尝<style=PlayerName>{玩家昵称}</style>亲手做的<style=Highlight>{菜肴}</style>！\n我特意准备了食材，期待你大显身手！",
+                "value": "说到美食，\n你知道<style=Highlight>{菜肴}</style>这道菜吗？",
                 "duration": null,
                 "durationMap": null,
                 "chatType": 0
@@ -549,6 +549,47 @@
               "phraseSelectionKey": "cfg:0",
               "phraseId": 0,
               "textGuid": 27604,
+              "frameStyleId": 0
+            },
+            {
+              "$type": "miHoYo.HYG.Performance.DialogCfg, Assembly-CSharp",
+              "textId": 0,
+              "pTimelineId": "",
+              "speakerKey": "PerformTrigger",
+              "speakerKeys": {
+                "$type": "System.Collections.Generic.List`1[[System.String, mscorlib]], mscorlib",
+                "$values": [
+                  "PerformTrigger"
+                ]
+              },
+              "voiceId": "",
+              "voidOverride": 0,
+              "fakeName": null,
+              "fakeName_l10n": {
+                "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
+                "textId": "Performance_11000003013_1595497632_fakeName",
+                "value": null,
+                "duration": null,
+                "durationMap": null,
+                "chatType": 0
+              },
+              "content": "{A笑眯眯}我带来了食材，请收下。\n等你做好这道菜，\n我们可以一起尝尝吗？",
+              "content_l10n": {
+                "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
+                "textId": "Performance_11000003013_1595497632_content",
+                "value": "{A笑眯眯}我带来了食材，请收下。\n等你做好这道菜，\n我们可以一起尝尝吗？",
+                "duration": null,
+                "durationMap": null,
+                "chatType": 0
+              },
+              "nextRule": 0,
+              "guardPeriod": 0.0,
+              "desc": null,
+              "voiceText": null,
+              "expressiveDesc": null,
+              "phraseSelectionKey": "cfg:0",
+              "phraseId": 0,
+              "textGuid": 1595497632,
               "frameStyleId": 0
             }
           ]
@@ -916,6 +957,47 @@
               "phraseId": 0,
               "textGuid": 27609,
               "frameStyleId": 0
+            },
+            {
+              "$type": "miHoYo.HYG.Performance.DialogCfg, Assembly-CSharp",
+              "textId": 0,
+              "pTimelineId": "",
+              "speakerKey": "PerformTrigger",
+              "speakerKeys": {
+                "$type": "System.Collections.Generic.List`1[[System.String, mscorlib]], mscorlib",
+                "$values": [
+                  "PerformTrigger"
+                ]
+              },
+              "voiceId": "",
+              "voidOverride": 0,
+              "fakeName": null,
+              "fakeName_l10n": {
+                "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
+                "textId": "Performance_11000003013_27610_fakeName",
+                "value": null,
+                "duration": null,
+                "durationMap": null,
+                "chatType": 0
+              },
+              "content": "[test]好幸福~\n<style=PlayerName>{玩家昵称}</style>的厨艺好赞！\n更爱你啦~mua~",
+              "content_l10n": {
+                "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
+                "textId": "Performance_11000003013_27610_content",
+                "value": "[test]好幸福~\n<style=PlayerName>{玩家昵称}</style>的厨艺好赞！\n更爱你啦~mua~",
+                "duration": null,
+                "durationMap": null,
+                "chatType": 0
+              },
+              "nextRule": 0,
+              "guardPeriod": 0.0,
+              "desc": null,
+              "voiceText": null,
+              "expressiveDesc": null,
+              "phraseSelectionKey": "cfg:0",
+              "phraseId": 0,
+              "textGuid": 27610,
+              "frameStyleId": 0
             }
           ]
         },
@@ -1109,11 +1191,11 @@
               "choiceContent": {
                 "$type": "miHoYo.HYG.Performance.ChoiceContent, Assembly-CSharp",
                 "useContentSelector": false,
-                "content": "我突然有点事",
+                "content": "算了，先不玩了。",
                 "content_l10n": {
                   "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
                   "textId": "Performance_11000003013_27617_content",
-                  "value": "我突然有点事",
+                  "value": "算了，先不玩了。",
                   "duration": null,
                   "durationMap": null,
                   "chatType": 0
@@ -1180,11 +1262,11 @@
                 "durationMap": null,
                 "chatType": 0
               },
-              "content": "[test]只要是玩游戏，我随时奉陪的说。\n<style=PlayerName>{玩家昵称}</style>想玩什么捏~",
+              "content": "{A歪头}还要玩游戏吗？我随时有空。\n<style=PlayerName>{玩家昵称}</style>，想玩什么游戏？",
               "content_l10n": {
                 "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
                 "textId": "Performance_11000003013_27616_content",
-                "value": "[test]只要是玩游戏，我随时奉陪的说。\n<style=PlayerName>{玩家昵称}</style>想玩什么捏~",
+                "value": "{A歪头}还要玩游戏吗？我随时有空。\n<style=PlayerName>{玩家昵称}</style>，想玩什么游戏？",
                 "duration": null,
                 "durationMap": null,
                 "chatType": 0
@@ -1241,11 +1323,11 @@
                 "durationMap": null,
                 "chatType": 0
               },
-              "content": "[test]好耶！喜欢做游戏！\n如果<style=PlayerName>{玩家昵称}</style>赢了我就送你一个小礼物！\n那么，<style=PlayerName>{玩家昵称}</style>想玩什么呢？",
+              "content": "{A歪头}原来你想玩游戏，\n那等你赢了，\n我就把准备的小礼物送给你。",
               "content_l10n": {
                 "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
                 "textId": "Performance_11000003013_27615_content",
-                "value": "[test]好耶！喜欢做游戏！\n如果<style=PlayerName>{玩家昵称}</style>赢了我就送你一个小礼物！\n那么，<style=PlayerName>{玩家昵称}</style>想玩什么呢？",
+                "value": "{A歪头}原来你想玩游戏，\n那等你赢了，\n我就把准备的小礼物送给你。",
                 "duration": null,
                 "durationMap": null,
                 "chatType": 0
@@ -1258,6 +1340,47 @@
               "phraseSelectionKey": "cfg:0",
               "phraseId": 0,
               "textGuid": 27615,
+              "frameStyleId": 0
+            },
+            {
+              "$type": "miHoYo.HYG.Performance.DialogCfg, Assembly-CSharp",
+              "textId": 0,
+              "pTimelineId": "",
+              "speakerKey": "PerformTrigger",
+              "speakerKeys": {
+                "$type": "System.Collections.Generic.List`1[[System.String, mscorlib]], mscorlib",
+                "$values": [
+                  "PerformTrigger"
+                ]
+              },
+              "voiceId": "",
+              "voidOverride": 0,
+              "fakeName": null,
+              "fakeName_l10n": {
+                "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
+                "textId": "Performance_11000003013_1595497633_fakeName",
+                "value": null,
+                "duration": null,
+                "durationMap": null,
+                "chatType": 0
+              },
+              "content": "那么，<style=PlayerName>{玩家昵称}</style>想玩什么游戏？",
+              "content_l10n": {
+                "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
+                "textId": "Performance_11000003013_1595497633_content",
+                "value": "那么，<style=PlayerName>{玩家昵称}</style>想玩什么游戏？",
+                "duration": null,
+                "durationMap": null,
+                "chatType": 0
+              },
+              "nextRule": 0,
+              "guardPeriod": 0.0,
+              "desc": null,
+              "voiceText": null,
+              "expressiveDesc": null,
+              "phraseSelectionKey": "cfg:0",
+              "phraseId": 0,
+              "textGuid": 1595497633,
               "frameStyleId": 0
             }
           ]
@@ -1302,11 +1425,11 @@
                 "durationMap": null,
                 "chatType": 0
               },
-              "content": "[test]好哦！等你想玩的时候随时喊我~",
+              "content": "{A点头}好，等你想玩了，\n随时来和我说。",
               "content_l10n": {
                 "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
                 "textId": "Performance_11000003013_27618_content",
-                "value": "[test]好哦！等你想玩的时候随时喊我~",
+                "value": "{A点头}好，等你想玩了，\n随时来和我说。",
                 "duration": null,
                 "durationMap": null,
                 "chatType": 0
@@ -1363,11 +1486,11 @@
                 "durationMap": null,
                 "chatType": 0
               },
-              "content": "[test]虽然没有决出胜负，但只要在一起玩就很开心！\n期待我们下一场友好对决。",
+              "content": "刚才的游戏结果……\n好像有点问题？",
               "content_l10n": {
                 "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
                 "textId": "Performance_11000003013_27624_content",
-                "value": "[test]虽然没有决出胜负，但只要在一起玩就很开心！\n期待我们下一场友好对决。",
+                "value": "刚才的游戏结果……\n好像有点问题？",
                 "duration": null,
                 "durationMap": null,
                 "chatType": 0
@@ -3031,11 +3154,11 @@
                 "durationMap": null,
                 "chatType": 0
               },
-              "content": "[test]好耶！喜欢做游戏！\n如果<style=PlayerName>{玩家昵称}</style>赢了我就送你一个小礼物！\n那么，玩<style=Highlight>{游戏名称}</style>怎么样？",
+              "content": "{A歪头}原来你想玩游戏，\n那等你赢了，\n我就把准备的小礼物送给你。",
               "content_l10n": {
                 "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
                 "textId": "Performance_11000003013_3206316965_content",
-                "value": "[test]好耶！喜欢做游戏！\n如果<style=PlayerName>{玩家昵称}</style>赢了我就送你一个小礼物！\n那么，玩<style=Highlight>{游戏名称}</style>怎么样？",
+                "value": "{A歪头}原来你想玩游戏，\n那等你赢了，\n我就把准备的小礼物送给你。",
                 "duration": null,
                 "durationMap": null,
                 "chatType": 0
@@ -3048,6 +3171,47 @@
               "phraseSelectionKey": "cfg:0",
               "phraseId": 0,
               "textGuid": 3206316965,
+              "frameStyleId": 0
+            },
+            {
+              "$type": "miHoYo.HYG.Performance.DialogCfg, Assembly-CSharp",
+              "textId": 0,
+              "pTimelineId": "",
+              "speakerKey": "PerformTrigger",
+              "speakerKeys": {
+                "$type": "System.Collections.Generic.List`1[[System.String, mscorlib]], mscorlib",
+                "$values": [
+                  "PerformTrigger"
+                ]
+              },
+              "voiceId": "",
+              "voidOverride": 0,
+              "fakeName": null,
+              "fakeName_l10n": {
+                "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
+                "textId": "Performance_11000003013_1595497634_fakeName",
+                "value": null,
+                "duration": null,
+                "durationMap": null,
+                "chatType": 0
+              },
+              "content": "那么，<style=PlayerName>{玩家昵称}</style>想玩什么游戏？",
+              "content_l10n": {
+                "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
+                "textId": "Performance_11000003013_1595497634_content",
+                "value": "那么，<style=PlayerName>{玩家昵称}</style>想玩什么游戏？",
+                "duration": null,
+                "durationMap": null,
+                "chatType": 0
+              },
+              "nextRule": 0,
+              "guardPeriod": 0.0,
+              "desc": null,
+              "voiceText": null,
+              "expressiveDesc": null,
+              "phraseSelectionKey": "cfg:0",
+              "phraseId": 0,
+              "textGuid": 1595497634,
               "frameStyleId": 0
             }
           ]
@@ -3092,11 +3256,11 @@
                 "durationMap": null,
                 "chatType": 0
               },
-              "content": "[test]只要是玩游戏，我随时奉陪的说。\n那么这次玩<style=Highlight>{游戏名称}</style>怎么样？",
+              "content": "{A歪头}还要玩游戏吗？我随时有空。\n<style=PlayerName>{玩家昵称}</style>，想玩什么游戏？",
               "content_l10n": {
                 "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
                 "textId": "Performance_11000003013_3206316966_content",
-                "value": "[test]只要是玩游戏，我随时奉陪的说。\n那么这次玩<style=Highlight>{游戏名称}</style>怎么样？",
+                "value": "{A歪头}还要玩游戏吗？我随时有空。\n<style=PlayerName>{玩家昵称}</style>，想玩什么游戏？",
                 "duration": null,
                 "durationMap": null,
                 "chatType": 0
@@ -3177,11 +3341,11 @@
               "choiceContent": {
                 "$type": "miHoYo.HYG.Performance.ChoiceContent, Assembly-CSharp",
                 "useContentSelector": false,
-                "content": "我突然有点事",
+                "content": "算了，先不玩了。",
                 "content_l10n": {
                   "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
                   "textId": "Performance_11000003013_3206316968_content",
-                  "value": "我突然有点事",
+                  "value": "算了，先不玩了。",
                   "duration": null,
                   "durationMap": null,
                   "chatType": 0
@@ -3259,7 +3423,7 @@
         "_branches": {
           "$type": "System.Int32[], mscorlib",
           "$values": [
-            92,
+            111,
             79,
             85
           ]
@@ -3414,11 +3578,11 @@
               "choiceContent": {
                 "$type": "miHoYo.HYG.Performance.ChoiceContent, Assembly-CSharp",
                 "useContentSelector": false,
-                "content": "我超级喜欢这个的",
+                "content": "谢谢，我喜欢这个。",
                 "content_l10n": {
                   "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
                   "textId": "Performance_11000003013_4149625262_content",
-                  "value": "我超级喜欢这个的",
+                  "value": "谢谢，我喜欢这个。",
                   "duration": null,
                   "durationMap": null,
                   "chatType": 0
@@ -3442,11 +3606,11 @@
               "choiceContent": {
                 "$type": "miHoYo.HYG.Performance.ChoiceContent, Assembly-CSharp",
                 "useContentSelector": false,
-                "content": "感谢感谢感谢",
+                "content": "这是？",
                 "content_l10n": {
                   "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
                   "textId": "Performance_11000003013_4149625263_content",
-                  "value": "感谢感谢感谢",
+                  "value": "这是？",
                   "duration": null,
                   "durationMap": null,
                   "chatType": 0
@@ -3470,11 +3634,11 @@
               "choiceContent": {
                 "$type": "miHoYo.HYG.Performance.ChoiceContent, Assembly-CSharp",
                 "useContentSelector": false,
-                "content": "听起来平平无奇呢",
+                "content": "我会收下的。",
                 "content_l10n": {
                   "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
                   "textId": "Performance_11000003013_4149625264_content",
-                  "value": "听起来平平无奇呢",
+                  "value": "我会收下的。",
                   "duration": null,
                   "durationMap": null,
                   "chatType": 0
@@ -3775,7 +3939,7 @@
           "$type": "System.Int32[], mscorlib",
           "$values": [
             76,
-            -1
+            76
           ]
         },
         "nodeId": 189,
@@ -3813,7 +3977,7 @@
         },
         "nodeId": 190,
         "index": 76,
-        "parentIndex": 75,
+        "parentIndex": 111,
         "Guid": "0e23bf75-057d-49e1-a9fe-90a33f7022f0"
       },
       {
@@ -3857,11 +4021,11 @@
                 "durationMap": null,
                 "chatType": 0
               },
-              "content": "[test]不用特意招待我\n我会自己看看的~\n当然也欢迎你来跟我聊天~",
+              "content": "其实，我很想参观一下你的家。\n我自己逛逛，可以吗？",
               "content_l10n": {
                 "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
                 "textId": "Performance_11000003013_4149625268_content",
-                "value": "[test]不用特意招待我\n我会自己看看的~\n当然也欢迎你来跟我聊天~",
+                "value": "其实，我很想参观一下你的家。\n我自己逛逛，可以吗？",
                 "duration": null,
                 "durationMap": null,
                 "chatType": 0
@@ -3944,11 +4108,11 @@
                 "durationMap": null,
                 "chatType": 0
               },
-              "content": "[test]啊，我突然想起来。\n今天还有一些事情，得回去了。",
+              "content": "{A歪头}在你家时，似乎时间过得飞快，\n看起来，我该回去了？",
               "content_l10n": {
                 "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
                 "textId": "Performance_11000003013_4149625269_content",
-                "value": "[test]啊，我突然想起来。\n今天还有一些事情，得回去了。",
+                "value": "{A歪头}在你家时，似乎时间过得飞快，\n看起来，我该回去了？",
                 "duration": null,
                 "durationMap": null,
                 "chatType": 0
@@ -4001,11 +4165,11 @@
               "choiceContent": {
                 "$type": "miHoYo.HYG.Performance.ChoiceContent, Assembly-CSharp",
                 "useContentSelector": false,
-                "content": "可以再留一会儿吗？",
+                "content": "再玩一会儿？",
                 "content_l10n": {
                   "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
                   "textId": "Performance_11000003013_4149625270_content",
-                  "value": "可以再留一会儿吗？",
+                  "value": "再玩一会儿？",
                   "duration": null,
                   "durationMap": null,
                   "chatType": 0
@@ -4029,11 +4193,11 @@
               "choiceContent": {
                 "$type": "miHoYo.HYG.Performance.ChoiceContent, Assembly-CSharp",
                 "useContentSelector": false,
-                "content": "好的",
+                "content": "嗯，那回头见。",
                 "content_l10n": {
                   "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
                   "textId": "Performance_11000003013_4149625271_content",
-                  "value": "好的",
+                  "value": "嗯，那回头见。",
                   "duration": null,
                   "durationMap": null,
                   "chatType": 0
@@ -4279,11 +4443,11 @@
                 "durationMap": null,
                 "chatType": 0
               },
-              "content": "[test]时间差不多啦~\n我得回家啦~",
+              "content": "{A笑眯眯}不知不觉，\n到了该回去的时间了。",
               "content_l10n": {
                 "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
                 "textId": "Performance_11000003013_4149625274_content",
-                "value": "[test]时间差不多啦~\n我得回家啦~",
+                "value": "{A笑眯眯}不知不觉，\n到了该回去的时间了。",
                 "duration": null,
                 "durationMap": null,
                 "chatType": 0
@@ -4336,11 +4500,11 @@
               "choiceContent": {
                 "$type": "miHoYo.HYG.Performance.ChoiceContent, Assembly-CSharp",
                 "useContentSelector": false,
-                "content": "今天开心吗",
+                "content": "我也很开心，下次见。",
                 "content_l10n": {
                   "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
                   "textId": "Performance_11000003013_4149625275_content",
-                  "value": "今天开心吗",
+                  "value": "我也很开心，下次见。",
                   "duration": null,
                   "durationMap": null,
                   "chatType": 0
@@ -4364,11 +4528,11 @@
               "choiceContent": {
                 "$type": "miHoYo.HYG.Performance.ChoiceContent, Assembly-CSharp",
                 "useContentSelector": false,
-                "content": "欢迎下次再来~",
+                "content": "欢迎你随时来，再见。",
                 "content_l10n": {
                   "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
                   "textId": "Performance_11000003013_4149625276_content",
-                  "value": "欢迎下次再来~",
+                  "value": "欢迎你随时来，再见。",
                   "duration": null,
                   "durationMap": null,
                   "chatType": 0
@@ -4592,7 +4756,7 @@
         "_output": 68,
         "nodeId": 212,
         "index": 92,
-        "parentIndex": 67,
+        "parentIndex": 111,
         "Guid": "00710aba-35d6-4a73-88d8-880723973b09"
       },
       {
@@ -5004,12 +5168,47 @@
         "index": 110,
         "parentIndex": 109,
         "Guid": "6dc8b2de-84d4-41ef-957b-139e61299e82"
+      },
+      {
+        "$type": "miHoYo.HYG.Performance.CfgBranch, Assembly-CSharp",
+        "condition": {
+          "$type": "miHoYo.HYG.DataSharing.ConfigVarArrayContains`1[[System.UInt32, mscorlib]], Assembly-CSharp",
+          "source": {
+            "$type": "miHoYo.HYG.DataSharing.ConfigVarFilterNpcGiftRecordItemCfgIds, Assembly-CSharp",
+            "_npcId": {
+              "$type": "miHoYo.HYG.DataSharing.ConfigVarGetPerformanceTriggerConfigId, Assembly-CSharp"
+            },
+            "_day1": {
+              "$type": "miHoYo.HYG.DataSharing.ConfigVarFixedUnmanaged`1[[System.Int32, mscorlib]], Assembly-CSharp",
+              "_value": 0
+            },
+            "_day2": {
+              "$type": "miHoYo.HYG.DataSharing.ConfigVarFixedUnmanaged`1[[System.Int32, mscorlib]], Assembly-CSharp",
+              "_value": 1
+            },
+            "_sourceIds": {
+              "$type": "System.Collections.Generic.List`1[[Proto.BagAdd_Reason, Assembly-Common]], mscorlib",
+              "$values": [
+                204
+              ]
+            }
+          },
+          "target": {
+            "$type": "miHoYo.HYG.DataSharing.ConfigVarGetWantReward, Assembly-CSharp"
+          }
+        },
+        "_successOut": 76,
+        "_failOut": 92,
+        "nodeId": 235,
+        "index": 111,
+        "parentIndex": 67,
+        "Guid": "038e18a4-5ae9-44fe-8015-2b08681577ca"
       }
     ]
   },
   "containers": null,
   "rootIndex": 67,
-  "nodesHash": 33158451,
+  "nodesHash": 1090348624,
   "editorData": {
     "$type": "miHoYo.HYG.JsonGraph.GraphEditorData, Assembly-CSharp",
     "danglingIndexes": {
@@ -5759,8 +5958,8 @@
         {
           "$type": "miHoYo.HYG.JsonGraph.NodeEditorData, Assembly-CSharp",
           "pos": {
-            "x": -2736.0,
-            "y": 3648.0
+            "x": -3040.0,
+            "y": 3680.0
           },
           "guid": "8dff6e35-9dc9-4a5d-b4ac-d220c8d12add",
           "comment": "判断Step",
@@ -5847,8 +6046,8 @@
         {
           "$type": "miHoYo.HYG.JsonGraph.NodeEditorData, Assembly-CSharp",
           "pos": {
-            "x": 3184.0,
-            "y": 3680.0
+            "x": 3104.0,
+            "y": 3696.0
           },
           "guid": "80988fbe-97c0-4a9b-b3a5-01b5bbb9e223",
           "comment": "",
@@ -5858,8 +6057,8 @@
         {
           "$type": "miHoYo.HYG.JsonGraph.NodeEditorData, Assembly-CSharp",
           "pos": {
-            "x": 3536.0,
-            "y": 3680.0
+            "x": 3440.0,
+            "y": 3712.0
           },
           "guid": "0e23bf75-057d-49e1-a9fe-90a33f7022f0",
           "comment": "",
@@ -5880,8 +6079,8 @@
         {
           "$type": "miHoYo.HYG.JsonGraph.NodeEditorData, Assembly-CSharp",
           "pos": {
-            "x": 3968.0,
-            "y": 3712.0
+            "x": 3776.0,
+            "y": 3728.0
           },
           "guid": "4ac60759-58ca-413f-b170-decb6a86f8a2",
           "comment": "51.表示自己随便看看",
@@ -6237,6 +6436,17 @@
           },
           "guid": "6dc8b2de-84d4-41ef-957b-139e61299e82",
           "comment": "",
+          "locked": false,
+          "collapse": false
+        },
+        {
+          "$type": "miHoYo.HYG.JsonGraph.NodeEditorData, Assembly-CSharp",
+          "pos": {
+            "x": -2400.0,
+            "y": 3728.0
+          },
+          "guid": "038e18a4-5ae9-44fe-8015-2b08681577ca",
+          "comment": null,
           "locked": false,
           "collapse": false
         }

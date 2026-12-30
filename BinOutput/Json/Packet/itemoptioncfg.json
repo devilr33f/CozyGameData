@@ -1130,7 +1130,17 @@
         "optionfunction": 13,
         "isNeedOpenStackDialog": false,
         "openUIIsSelectMinValueItem": false,
-        "showcondition": null
+        "showcondition": {
+          "$type": "miHoYo.HYG.DataSharing.ConfigVarCompareUInt32, Assembly-CSharp",
+          "_lhs": {
+            "$type": "miHoYo.HYG.DataSharing.ConfigVarGetCurrentSceneId, Assembly-CSharp"
+          },
+          "_operatorType": 0,
+          "_rhs": {
+            "$type": "miHoYo.HYG.DataSharing.ConfigVarFixedUInt32, Assembly-CSharp",
+            "_value": 2
+          }
+        }
       }
     ]
   },

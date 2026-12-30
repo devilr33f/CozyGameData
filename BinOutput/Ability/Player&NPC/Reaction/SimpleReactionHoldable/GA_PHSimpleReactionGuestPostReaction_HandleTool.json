@@ -79,7 +79,7 @@
     "configs": null,
     "noSharingKeys": null
   },
-  "nodesHash": 1759439894,
+  "nodesHash": -1744033001,
   "_nodes": {
     "$type": "System.Collections.Generic.List`1[[miHoYo.HYG.Scripting.Node, Assembly-CSharp]], mscorlib",
     "$values": [
@@ -905,6 +905,60 @@
           "Guid": 2539770548
         },
         "Guid": 86866104
+      },
+      {
+        "$type": "miHoYo.HYG.GameplayAbilities.EquipToolTaskNode, Assembly-CSharp",
+        "configID": {
+          "$type": "miHoYo.HYG.Scripting.InDataPortWithField`1[[System.UInt32, mscorlib]], Assembly-CSharp",
+          "_value": 0,
+          "_label": "",
+          "Guid": 3261540403
+        },
+        "isImmediate": {
+          "$type": "miHoYo.HYG.Scripting.InDataPortWithField`1[[System.Boolean, mscorlib]], Assembly-CSharp",
+          "_value": true,
+          "_label": "",
+          "Guid": 3628028023
+        },
+        "isPerformHoldable": {
+          "$type": "miHoYo.HYG.Scripting.InDataPortWithField`1[[System.Boolean, mscorlib]], Assembly-CSharp",
+          "_value": false,
+          "_label": "",
+          "Guid": 524880834
+        },
+        "shouldIgnoreAutoSwitch": {
+          "$type": "miHoYo.HYG.Scripting.InDataPortWithField`1[[System.Boolean, mscorlib]], Assembly-CSharp",
+          "_value": false,
+          "_label": "",
+          "Guid": 1587680730
+        },
+        "isTemporary": {
+          "$type": "miHoYo.HYG.Scripting.InDataPortWithField`1[[System.Boolean, mscorlib]], Assembly-CSharp",
+          "_value": false,
+          "_label": "",
+          "Guid": 382365974
+        },
+        "OnToolChange": {
+          "$type": "miHoYo.HYG.Scripting.OutExecPort, Assembly-CSharp",
+          "Guid": 1392643947
+        },
+        "OnToolFail": {
+          "$type": "miHoYo.HYG.Scripting.OutExecPort, Assembly-CSharp",
+          "Guid": 2514476082
+        },
+        "outExec": {
+          "$type": "miHoYo.HYG.Scripting.OutExecPort, Assembly-CSharp",
+          "Guid": 1481584416
+        },
+        "taskHandle": {
+          "$type": "miHoYo.HYG.Scripting.OutDataPort`1[[miHoYo.HYG.GameplayTasks.GameplayTaskHandle, Assembly-CSharp]], Assembly-CSharp",
+          "Guid": 115753367
+        },
+        "inExec": {
+          "$type": "miHoYo.HYG.Scripting.InExecPort, Assembly-CSharp",
+          "Guid": 2377560286
+        },
+        "Guid": 1924206792
       }
     ]
   },
@@ -1010,12 +1064,6 @@
       },
       {
         "$type": "miHoYo.HYG.FGraph.FasterGraphEdge, FGraphAsm",
-        "inputPort": 919460258,
-        "outputPort": 1921417883,
-        "castHint": null
-      },
-      {
-        "$type": "miHoYo.HYG.FGraph.FasterGraphEdge, FGraphAsm",
         "inputPort": 132966506,
         "outputPort": 62215835,
         "castHint": null
@@ -1090,18 +1138,6 @@
         "$type": "miHoYo.HYG.FGraph.FasterGraphEdge, FGraphAsm",
         "inputPort": 2277043125,
         "outputPort": 510762459,
-        "castHint": null
-      },
-      {
-        "$type": "miHoYo.HYG.FGraph.FasterGraphEdge, FGraphAsm",
-        "inputPort": 1853872950,
-        "outputPort": 127958201,
-        "castHint": null
-      },
-      {
-        "$type": "miHoYo.HYG.FGraph.FasterGraphEdge, FGraphAsm",
-        "inputPort": 1853872950,
-        "outputPort": 1116001151,
         "castHint": null
       },
       {
@@ -1271,6 +1307,36 @@
         "inputPort": 2713646548,
         "outputPort": 1995576901,
         "castHint": null
+      },
+      {
+        "$type": "miHoYo.HYG.FGraph.FasterGraphEdge, FGraphAsm",
+        "inputPort": 919460258,
+        "outputPort": 1921417883,
+        "castHint": null
+      },
+      {
+        "$type": "miHoYo.HYG.FGraph.FasterGraphEdge, FGraphAsm",
+        "inputPort": 2377560286,
+        "outputPort": 127958201,
+        "castHint": null
+      },
+      {
+        "$type": "miHoYo.HYG.FGraph.FasterGraphEdge, FGraphAsm",
+        "inputPort": 2377560286,
+        "outputPort": 1116001151,
+        "castHint": null
+      },
+      {
+        "$type": "miHoYo.HYG.FGraph.FasterGraphEdge, FGraphAsm",
+        "inputPort": 1853872950,
+        "outputPort": 1392643947,
+        "castHint": null
+      },
+      {
+        "$type": "miHoYo.HYG.FGraph.FasterGraphEdge, FGraphAsm",
+        "inputPort": 1853872950,
+        "outputPort": 2514476082,
+        "castHint": null
       }
     ]
   },
@@ -1392,8 +1458,8 @@
           "guid": 1182946877,
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
-            "x": 2149.0,
-            "y": -122.0
+            "x": 2215.0,
+            "y": -147.0
           },
           "comment": null,
           "commentHeight": 0.0,
@@ -1428,8 +1494,8 @@
           "guid": 866997142,
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
-            "x": 2127.0,
-            "y": -747.0
+            "x": 2286.0,
+            "y": -742.0
           },
           "comment": null,
           "commentHeight": 0.0,
@@ -1440,8 +1506,8 @@
           "guid": 2460506157,
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
-            "x": 831.0,
-            "y": -488.0
+            "x": 1553.0,
+            "y": -499.0
           },
           "comment": null,
           "commentHeight": 0.0,
@@ -1464,8 +1530,8 @@
           "guid": 2995732921,
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
-            "x": 2149.0,
-            "y": -222.0
+            "x": 2215.0,
+            "y": -247.0
           },
           "comment": null,
           "commentHeight": 0.0,
@@ -1536,8 +1602,8 @@
           "guid": 1824364925,
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
-            "x": 985.0,
-            "y": -570.0
+            "x": 1707.0,
+            "y": -581.0
           },
           "comment": null,
           "commentHeight": 0.0,
@@ -1548,8 +1614,8 @@
           "guid": 602238248,
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
-            "x": 1590.0,
-            "y": -747.0
+            "x": 1934.0,
+            "y": -742.0
           },
           "comment": null,
           "commentHeight": 0.0,
@@ -1584,8 +1650,8 @@
           "guid": 2810843512,
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
-            "x": 2149.0,
-            "y": -304.0
+            "x": 2215.0,
+            "y": -329.0
           },
           "comment": null,
           "commentHeight": 0.0,
@@ -1596,8 +1662,8 @@
           "guid": 3208857133,
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
-            "x": 2149.0,
-            "y": -428.0
+            "x": 2215.0,
+            "y": -453.0
           },
           "comment": null,
           "commentHeight": 0.0,
@@ -1684,6 +1750,18 @@
             "y": -747.0
           },
           "comment": null,
+          "commentHeight": 0.0,
+          "foldout": false
+        },
+        {
+          "$type": "miHoYo.HYG.FGraph.FasterNodeEditorData, FGraphAsm",
+          "guid": 1924206792,
+          "pos": {
+            "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
+            "x": 1553.0,
+            "y": -869.0
+          },
+          "comment": "",
           "commentHeight": 0.0,
           "foldout": false
         }

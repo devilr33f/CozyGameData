@@ -12,7 +12,7 @@
   "name_l10n": {
     "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
     "textId": "quest_chapter_2043_task_2043073_0_name",
-    "value": "挚友服的威慑力",
+    "value": "展示挚友服",
     "duration": null,
     "durationMap": null,
     "chatType": 0
@@ -21,7 +21,7 @@
   "desc_l10n": {
     "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
     "textId": "quest_chapter_2043_task_2043073_0_desc",
-    "value": "",
+    "value": "收到了哈佩诺赠送的挚友服！\n返回星球，穿着哈佩诺的挚友服，前往海边的站点逛一逛。",
     "duration": null,
     "durationMap": null,
     "chatType": 0

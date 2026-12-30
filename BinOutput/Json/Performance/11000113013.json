@@ -186,7 +186,7 @@
   },
   "selectItem_count": 0,
   "textNodeMaxIndex": 59,
-  "nodeMaxIndex": 234,
+  "nodeMaxIndex": 235,
   "testGMGroup": "",
   "desc": null,
   "NewNodesPlaceholder": {
@@ -3355,7 +3355,7 @@
         "_branches": {
           "$type": "System.Int32[], mscorlib",
           "$values": [
-            92,
+            111,
             79,
             85
           ]
@@ -3871,7 +3871,7 @@
           "$type": "System.Int32[], mscorlib",
           "$values": [
             76,
-            -1
+            76
           ]
         },
         "nodeId": 189,
@@ -3909,7 +3909,7 @@
         },
         "nodeId": 190,
         "index": 76,
-        "parentIndex": 75,
+        "parentIndex": 111,
         "Guid": "0e23bf75-057d-49e1-a9fe-90a33f7022f0"
       },
       {
@@ -4688,7 +4688,7 @@
         "_output": 68,
         "nodeId": 212,
         "index": 92,
-        "parentIndex": 67,
+        "parentIndex": 111,
         "Guid": "00710aba-35d6-4a73-88d8-880723973b09"
       },
       {
@@ -5100,12 +5100,47 @@
         "index": 110,
         "parentIndex": 109,
         "Guid": "6dc8b2de-84d4-41ef-957b-139e61299e82"
+      },
+      {
+        "$type": "miHoYo.HYG.Performance.CfgBranch, Assembly-CSharp",
+        "condition": {
+          "$type": "miHoYo.HYG.DataSharing.ConfigVarArrayContains`1[[System.UInt32, mscorlib]], Assembly-CSharp",
+          "source": {
+            "$type": "miHoYo.HYG.DataSharing.ConfigVarFilterNpcGiftRecordItemCfgIds, Assembly-CSharp",
+            "_npcId": {
+              "$type": "miHoYo.HYG.DataSharing.ConfigVarGetPerformanceTriggerConfigId, Assembly-CSharp"
+            },
+            "_day1": {
+              "$type": "miHoYo.HYG.DataSharing.ConfigVarFixedUnmanaged`1[[System.Int32, mscorlib]], Assembly-CSharp",
+              "_value": 0
+            },
+            "_day2": {
+              "$type": "miHoYo.HYG.DataSharing.ConfigVarFixedUnmanaged`1[[System.Int32, mscorlib]], Assembly-CSharp",
+              "_value": 1
+            },
+            "_sourceIds": {
+              "$type": "System.Collections.Generic.List`1[[Proto.BagAdd_Reason, Assembly-Common]], mscorlib",
+              "$values": [
+                204
+              ]
+            }
+          },
+          "target": {
+            "$type": "miHoYo.HYG.DataSharing.ConfigVarGetWantReward, Assembly-CSharp"
+          }
+        },
+        "_successOut": 76,
+        "_failOut": 92,
+        "nodeId": 235,
+        "index": 111,
+        "parentIndex": 67,
+        "Guid": "038e18a4-5ae9-44fe-8015-2b08681577ca"
       }
     ]
   },
   "containers": null,
   "rootIndex": 67,
-  "nodesHash": 33158451,
+  "nodesHash": 1090348624,
   "editorData": {
     "$type": "miHoYo.HYG.JsonGraph.GraphEditorData, Assembly-CSharp",
     "danglingIndexes": {
@@ -5855,8 +5890,8 @@
         {
           "$type": "miHoYo.HYG.JsonGraph.NodeEditorData, Assembly-CSharp",
           "pos": {
-            "x": -2736.0,
-            "y": 3648.0
+            "x": -3040.0,
+            "y": 3680.0
           },
           "guid": "8dff6e35-9dc9-4a5d-b4ac-d220c8d12add",
           "comment": "判断Step",
@@ -5943,8 +5978,8 @@
         {
           "$type": "miHoYo.HYG.JsonGraph.NodeEditorData, Assembly-CSharp",
           "pos": {
-            "x": 3184.0,
-            "y": 3680.0
+            "x": 3104.0,
+            "y": 3696.0
           },
           "guid": "80988fbe-97c0-4a9b-b3a5-01b5bbb9e223",
           "comment": "",
@@ -5954,8 +5989,8 @@
         {
           "$type": "miHoYo.HYG.JsonGraph.NodeEditorData, Assembly-CSharp",
           "pos": {
-            "x": 3536.0,
-            "y": 3680.0
+            "x": 3440.0,
+            "y": 3712.0
           },
           "guid": "0e23bf75-057d-49e1-a9fe-90a33f7022f0",
           "comment": "",
@@ -5976,8 +6011,8 @@
         {
           "$type": "miHoYo.HYG.JsonGraph.NodeEditorData, Assembly-CSharp",
           "pos": {
-            "x": 3968.0,
-            "y": 3712.0
+            "x": 3776.0,
+            "y": 3728.0
           },
           "guid": "4ac60759-58ca-413f-b170-decb6a86f8a2",
           "comment": "51.表示自己随便看看",
@@ -6333,6 +6368,17 @@
           },
           "guid": "6dc8b2de-84d4-41ef-957b-139e61299e82",
           "comment": "",
+          "locked": false,
+          "collapse": false
+        },
+        {
+          "$type": "miHoYo.HYG.JsonGraph.NodeEditorData, Assembly-CSharp",
+          "pos": {
+            "x": -2400.0,
+            "y": 3728.0
+          },
+          "guid": "038e18a4-5ae9-44fe-8015-2b08681577ca",
+          "comment": null,
           "locked": false,
           "collapse": false
         }

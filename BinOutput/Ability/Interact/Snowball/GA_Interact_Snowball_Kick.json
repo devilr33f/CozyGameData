@@ -5,7 +5,7 @@
   "_allowToolIdleLayerToContinue": true,
   "_stopHandler": {
     "$type": "miHoYo.HYG.GameplayAbilities.LifeStateAbilityStopHandler, Assembly-CSharp",
-    "_stopPolicy": 255,
+    "_stopPolicy": 0,
     "_eventTrigger": {
       "$type": "miHoYo.HYG.GameplayTags.GameplayTag, Assembly-CSharp",
       "TagId": 0
@@ -727,7 +727,7 @@
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
             "x": -1868.0,
-            "y": 279.2
+            "y": 279.0
           },
           "comment": null,
           "commentHeight": 0.0,
@@ -738,8 +738,8 @@
           "guid": 3129586579,
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
-            "x": -303.2,
-            "y": 647.2
+            "x": -303.0,
+            "y": 647.0
           },
           "comment": null,
           "commentHeight": 0.0,
@@ -750,8 +750,8 @@
           "guid": 1356413845,
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
-            "x": -939.2,
-            "y": 133.599991
+            "x": -939.0,
+            "y": 134.0
           },
           "comment": null,
           "commentHeight": 0.0,
@@ -762,8 +762,8 @@
           "guid": 671526053,
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
-            "x": 124.8,
-            "y": 13.6000023
+            "x": 125.0,
+            "y": 14.0
           },
           "comment": null,
           "commentHeight": 0.0,
@@ -775,7 +775,7 @@
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
             "x": -912.0,
-            "y": 214.4
+            "y": 214.0
           },
           "comment": null,
           "commentHeight": 0.0,
@@ -786,8 +786,8 @@
           "guid": 2298807291,
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
-            "x": -792.8,
-            "y": 599.2
+            "x": -793.0,
+            "y": 599.0
           },
           "comment": "",
           "commentHeight": 0.0,
@@ -798,8 +798,8 @@
           "guid": 3124184773,
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
-            "x": -1417.6,
-            "y": 279.2
+            "x": -1418.0,
+            "y": 279.0
           },
           "comment": null,
           "commentHeight": 0.0,
@@ -810,8 +810,8 @@
           "guid": 896578344,
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
-            "x": -1059.2,
-            "y": -33.6
+            "x": -1059.0,
+            "y": -34.0
           },
           "comment": "",
           "commentHeight": 0.0,
@@ -822,8 +822,8 @@
           "guid": 1315152418,
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
-            "x": 76.8,
-            "y": -517.6
+            "x": 77.0,
+            "y": -518.0
           },
           "comment": "",
           "commentHeight": 0.0,
@@ -834,8 +834,8 @@
           "guid": 3983409773,
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
-            "x": -541.6,
-            "y": -458.4
+            "x": -542.0,
+            "y": -458.0
           },
           "comment": null,
           "commentHeight": 0.0,
@@ -846,8 +846,8 @@
           "guid": 2342271040,
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
-            "x": -541.6,
-            "y": -381.599976
+            "x": -542.0,
+            "y": -382.0
           },
           "comment": null,
           "commentHeight": 0.0,
@@ -859,7 +859,7 @@
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
             "x": -212.0,
-            "y": -458.4
+            "y": -458.0
           },
           "comment": null,
           "commentHeight": 0.0,

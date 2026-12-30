@@ -130,7 +130,7 @@
   },
   "selectItem_count": 0,
   "textNodeMaxIndex": 27,
-  "nodeMaxIndex": 115,
+  "nodeMaxIndex": 116,
   "testGMGroup": "",
   "desc": null,
   "NewNodesPlaceholder": {
@@ -1730,7 +1730,8 @@
             0,
             1,
             8,
-            9
+            9,
+            2
           ]
         },
         "_defaultOut": 39,
@@ -1740,7 +1741,8 @@
             58,
             56,
             55,
-            64
+            64,
+            74
           ]
         },
         "nodeId": 63,
@@ -1975,7 +1977,7 @@
         "_output": 47,
         "nodeId": 73,
         "index": 39,
-        "parentIndex": 34,
+        "parentIndex": 74,
         "Guid": "fbc286c4-8b1c-48da-be5a-c4bb38f2d46c"
       },
       {
@@ -3399,12 +3401,45 @@
         "index": 73,
         "parentIndex": -1,
         "Guid": "1f2bcfef-df50-44ff-b501-70cf58fe4755"
+      },
+      {
+        "$type": "miHoYo.HYG.Performance.CfgPerformAction, Assembly-CSharp",
+        "action": {
+          "$type": "miHoYo.HYG.Performance.ClientUpdateNpcAffairStep, Assembly-CSharp",
+          "affairId": 13,
+          "stepIdVar": null,
+          "fixedStepId": 3
+        },
+        "infos": {
+          "$type": "System.Collections.Generic.List`1[[miHoYo.HYG.Performance.StringInOdinList, Assembly-CSharp]], mscorlib",
+          "$values": [
+            {
+              "$type": "miHoYo.HYG.Performance.StringInOdinList, Assembly-CSharp",
+              "content": "成功"
+            },
+            {
+              "$type": "miHoYo.HYG.Performance.StringInOdinList, Assembly-CSharp",
+              "content": "失败"
+            }
+          ]
+        },
+        "_branches": {
+          "$type": "System.Int32[], mscorlib",
+          "$values": [
+            39,
+            -1
+          ]
+        },
+        "nodeId": 116,
+        "index": 74,
+        "parentIndex": 34,
+        "Guid": "3b24f19e-29e8-4e24-8c58-529f39afe22e"
       }
     ]
   },
   "containers": null,
   "rootIndex": 73,
-  "nodesHash": 617802871,
+  "nodesHash": -1946397648,
   "editorData": {
     "$type": "miHoYo.HYG.JsonGraph.GraphEditorData, Assembly-CSharp",
     "danglingIndexes": {
@@ -4230,6 +4265,17 @@
           },
           "guid": "1f2bcfef-df50-44ff-b501-70cf58fe4755",
           "comment": null,
+          "locked": false,
+          "collapse": false
+        },
+        {
+          "$type": "miHoYo.HYG.JsonGraph.NodeEditorData, Assembly-CSharp",
+          "pos": {
+            "x": -1600.0,
+            "y": 3424.0
+          },
+          "guid": "3b24f19e-29e8-4e24-8c58-529f39afe22e",
+          "comment": "流转到3",
           "locked": false,
           "collapse": false
         }

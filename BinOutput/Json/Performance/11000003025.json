@@ -216,7 +216,7 @@
   },
   "selectItem_count": 0,
   "textNodeMaxIndex": 20,
-  "nodeMaxIndex": 61,
+  "nodeMaxIndex": 64,
   "testGMGroup": "",
   "desc": null,
   "NewNodesPlaceholder": {
@@ -280,7 +280,7 @@
         "_output": 1,
         "nodeId": 1,
         "index": 0,
-        "parentIndex": 20,
+        "parentIndex": 44,
         "Guid": "6424a13e-7e50-41a0-95a1-a533f9702b19"
       },
       {
@@ -1260,7 +1260,7 @@
         "_output": 25,
         "nodeId": 16,
         "index": 14,
-        "parentIndex": 19,
+        "parentIndex": 45,
         "Guid": "4d5901bd-80a4-41a2-9600-f14d8dfe4a73"
       },
       {
@@ -1382,7 +1382,7 @@
         },
         "banPT": false,
         "positionInfo": null,
-        "_output": -1,
+        "_output": 46,
         "nodeId": 18,
         "index": 16,
         "parentIndex": 15,
@@ -1605,7 +1605,7 @@
         "_branches": {
           "$type": "System.Int32[], mscorlib",
           "$values": [
-            0
+            44
           ]
         },
         "nodeId": 22,
@@ -2236,12 +2236,80 @@
         "index": 43,
         "parentIndex": 42,
         "Guid": "eefee6df-b950-4f7b-9266-d269d0fd9de8"
+      },
+      {
+        "$type": "miHoYo.HYG.Performance.CfgBranch, Assembly-CSharp",
+        "condition": {
+          "$type": "miHoYo.HYG.DataSharing.ConfigVarComparePlayerHasItem, Assembly-CSharp",
+          "_itemConfigId": {
+            "$type": "miHoYo.HYG.DataSharing.ConfigVarGetNpcAffairStepCustomData, Assembly-CSharp",
+            "_key": 29
+          },
+          "_compareValue": {
+            "$type": "miHoYo.HYG.DataSharing.ConfigVarFixedUnmanaged`1[[System.Int64, mscorlib]], Assembly-CSharp",
+            "_value": 1
+          },
+          "_operatorType": 5
+        },
+        "_successOut": 45,
+        "_failOut": 0,
+        "nodeId": 62,
+        "index": 44,
+        "parentIndex": 20,
+        "Guid": "73438926-6ea8-46f8-a5dd-2c2709db718c"
+      },
+      {
+        "$type": "miHoYo.HYG.Performance.CfgPerformAction, Assembly-CSharp",
+        "action": {
+          "$type": "miHoYo.HYG.Performance.ClientUpdateNpcAffairStep, Assembly-CSharp",
+          "affairId": 25,
+          "stepIdVar": null,
+          "fixedStepId": 2
+        },
+        "infos": {
+          "$type": "System.Collections.Generic.List`1[[miHoYo.HYG.Performance.StringInOdinList, Assembly-CSharp]], mscorlib",
+          "$values": [
+            {
+              "$type": "miHoYo.HYG.Performance.StringInOdinList, Assembly-CSharp",
+              "content": "成功"
+            },
+            {
+              "$type": "miHoYo.HYG.Performance.StringInOdinList, Assembly-CSharp",
+              "content": "失败"
+            }
+          ]
+        },
+        "_branches": {
+          "$type": "System.Int32[], mscorlib",
+          "$values": [
+            14,
+            -1
+          ]
+        },
+        "nodeId": 63,
+        "index": 45,
+        "parentIndex": 44,
+        "Guid": "f8cbb7ce-9fef-4b32-91ad-22f2431f0fcf"
+      },
+      {
+        "$type": "miHoYo.HYG.Performance.CfgPerformJumper, Assembly-CSharp",
+        "useStaticId": true,
+        "useConfigVarId": false,
+        "performId": 1000000001,
+        "configVarId": null,
+        "speakerKey": null,
+        "topicIndex": 0,
+        "_output": -1,
+        "nodeId": 64,
+        "index": 46,
+        "parentIndex": 16,
+        "Guid": "6e9aa7f2-6496-4d94-ab97-f26aa215af8e"
       }
     ]
   },
   "containers": null,
   "rootIndex": 19,
-  "nodesHash": -1040218207,
+  "nodesHash": 1979912781,
   "editorData": {
     "$type": "miHoYo.HYG.JsonGraph.GraphEditorData, Assembly-CSharp",
     "danglingIndexes": {
@@ -2287,8 +2355,8 @@
         {
           "$type": "miHoYo.HYG.JsonGraph.NodeEditorData, Assembly-CSharp",
           "pos": {
-            "x": 1696.0,
-            "y": -1280.0
+            "x": 1824.0,
+            "y": -1504.0
           },
           "guid": "e83c44f2-7547-4267-bd3b-ef2211906d13",
           "comment": "",
@@ -2298,8 +2366,8 @@
         {
           "$type": "miHoYo.HYG.JsonGraph.NodeEditorData, Assembly-CSharp",
           "pos": {
-            "x": 2448.0,
-            "y": -1248.0
+            "x": 2576.0,
+            "y": -1472.0
           },
           "guid": "0825e975-d500-4dbd-b27d-0d35279e3a4e",
           "comment": "",
@@ -2309,8 +2377,8 @@
         {
           "$type": "miHoYo.HYG.JsonGraph.NodeEditorData, Assembly-CSharp",
           "pos": {
-            "x": 2432.0,
-            "y": -896.0
+            "x": 2560.0,
+            "y": -1120.0
           },
           "guid": "ace86fb2-99c0-4a2d-8729-a403a0e442a8",
           "comment": "",
@@ -2430,8 +2498,8 @@
         {
           "$type": "miHoYo.HYG.JsonGraph.NodeEditorData, Assembly-CSharp",
           "pos": {
-            "x": 1152.0,
-            "y": 1280.0
+            "x": 1136.0,
+            "y": 1360.0
           },
           "guid": "a1cb3325-d943-448d-9acf-2b2affa66b44",
           "comment": "18",
@@ -2474,8 +2542,8 @@
         {
           "$type": "miHoYo.HYG.JsonGraph.NodeEditorData, Assembly-CSharp",
           "pos": {
-            "x": -880.0,
-            "y": -1264.0
+            "x": -1200.0,
+            "y": -1296.0
           },
           "guid": "01aa5c5a-a6f4-4d65-afb3-50781ce6da86",
           "comment": "",
@@ -2485,8 +2553,8 @@
         {
           "$type": "miHoYo.HYG.JsonGraph.NodeEditorData, Assembly-CSharp",
           "pos": {
-            "x": 3152.0,
-            "y": -880.0
+            "x": 3280.0,
+            "y": -1088.0
           },
           "guid": "94ca6fee-9906-4836-95f1-7715b20b34b4",
           "comment": null,
@@ -2496,8 +2564,8 @@
         {
           "$type": "miHoYo.HYG.JsonGraph.NodeEditorData, Assembly-CSharp",
           "pos": {
-            "x": 3168.0,
-            "y": -1232.0
+            "x": 3296.0,
+            "y": -1440.0
           },
           "guid": "c6740067-3ee3-469c-8b0e-0798619e3d38",
           "comment": "",
@@ -2732,6 +2800,39 @@
           },
           "guid": "eefee6df-b950-4f7b-9266-d269d0fd9de8",
           "comment": "销毁礼物盒子",
+          "locked": false,
+          "collapse": false
+        },
+        {
+          "$type": "miHoYo.HYG.JsonGraph.NodeEditorData, Assembly-CSharp",
+          "pos": {
+            "x": -1152.0,
+            "y": -848.0
+          },
+          "guid": "73438926-6ea8-46f8-a5dd-2c2709db718c",
+          "comment": null,
+          "locked": false,
+          "collapse": false
+        },
+        {
+          "$type": "miHoYo.HYG.JsonGraph.NodeEditorData, Assembly-CSharp",
+          "pos": {
+            "x": -512.0,
+            "y": -832.0
+          },
+          "guid": "f8cbb7ce-9fef-4b32-91ad-22f2431f0fcf",
+          "comment": "",
+          "locked": false,
+          "collapse": false
+        },
+        {
+          "$type": "miHoYo.HYG.JsonGraph.NodeEditorData, Assembly-CSharp",
+          "pos": {
+            "x": 1904.0,
+            "y": 1312.0
+          },
+          "guid": "6e9aa7f2-6496-4d94-ab97-f26aa215af8e",
+          "comment": null,
           "locked": false,
           "collapse": false
         }

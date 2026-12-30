@@ -7,7 +7,7 @@ Game data of the **Petit Planet** client (`live_1.0`), exported automatically by
 
 No licence is granted for the game data: it belongs to its owners. No game binaries, textures, audio, or personal data are included — structured text/JSON game configuration data only.
 
-This snapshot: **`6985807-d1911420-r1882322`** (client build 6985807, data revision 1911420, resource revision 1882322).
+This snapshot: **`6985807-d1928364-r1925359`** (client build 6985807, data revision 1928364, resource revision 1925359).
 
 ## Updates
 
@@ -15,7 +15,7 @@ Starcove's pipeline checks the game's launcher and dispatch servers every 30 min
 
 ### Version key
 
-`<build>-d<dataRevision>-r<resRevision>`, for example `6985807-d1911420-r1882322`:
+`<build>-d<dataRevision>-r<resRevision>`, for example `6985807-d1928364-r1925359`:
 
 | Part | What it is |
 |---|---|
@@ -30,40 +30,40 @@ A new revision on either track is a new key. The silence track is not part of th
 | Field | This snapshot | What it is |
 |---|---|---|
 | `build` | 6985807 | client build |
-| `dataBranch`, `dataRevision`, `dataSuffix` | `live_1.0`, 1911420, `1b20e4969f` | design-data track: branch, revision, suffix |
-| `resBranch`, `resRevision`, `resSuffix` | `live_1.0`, 1882322, `904e8b4ec1` | resource track: branch, revision, suffix |
-| `silenceBranch`, `silenceRevision`, `silenceSuffix` | `live_1.0`, 1911420, `1b20e4969f` | silence track: branch, revision, suffix |
+| `dataBranch`, `dataRevision`, `dataSuffix` | `live_1.0`, 1928364, `5a4d04f42a` | design-data track: branch, revision, suffix |
+| `resBranch`, `resRevision`, `resSuffix` | `live_1.0`, 1925359, `f08780a7dc` | resource track: branch, revision, suffix |
+| `silenceBranch`, `silenceRevision`, `silenceSuffix` | `live_1.0`, 1925359, `f08780a7dc` | silence track: branch, revision, suffix |
 | `counts.excel.tables` | 724 | files in `ExcelBinOutput/` |
-| `counts.excel.rows` | 79,837 | rows in those files |
+| `counts.excel.rows` | 79,839 | rows in those files |
 | `counts.textMap.<LANG>` | table below | strings per language |
-| `counts.binOutput.files` | 29,416 | files in `BinOutput/` |
-| `counts.binOutput.bytes` | 576,610,739 (577 MB) | size of those files |
+| `counts.binOutput.files` | 29,423 | files in `BinOutput/` |
+| `counts.binOutput.bytes` | 576,769,747 (577 MB) | size of those files |
 
 | Language | File | Strings |
 |---|---|---|
-| `CHS` | `TextMap/TextMapCHS.json` | 129,178 |
-| `CHT` | `TextMap/TextMapCHT.json` | 117,511 |
-| `DE` | `TextMap/TextMapDE.json` | 117,492 |
-| `EN` | `TextMap/TextMapEN.json` | 129,028 |
-| `ES` | `TextMap/TextMapES.json` | 117,580 |
-| `FR` | `TextMap/TextMapFR.json` | 118,189 |
-| `ID` | `TextMap/TextMapID.json` | 118,194 |
-| `IT` | `TextMap/TextMapIT.json` | 117,562 |
-| `JP` | `TextMap/TextMapJP.json` | 129,044 |
-| `KR` | `TextMap/TextMapKR.json` | 117,499 |
-| `PT` | `TextMap/TextMapPT.json` | 117,510 |
-| `RU` | `TextMap/TextMapRU.json` | 118,193 |
-| `TH` | `TextMap/TextMapTH.json` | 118,250 |
-| `TR` | `TextMap/TextMapTR.json` | 117,507 |
-| `VI` | `TextMap/TextMapVI.json` | 117,524 |
+| `CHS` | `TextMap/TextMapCHS.json` | 129,192 |
+| `CHT` | `TextMap/TextMapCHT.json` | 117,525 |
+| `DE` | `TextMap/TextMapDE.json` | 117,506 |
+| `EN` | `TextMap/TextMapEN.json` | 129,042 |
+| `ES` | `TextMap/TextMapES.json` | 117,594 |
+| `FR` | `TextMap/TextMapFR.json` | 118,203 |
+| `ID` | `TextMap/TextMapID.json` | 118,208 |
+| `IT` | `TextMap/TextMapIT.json` | 117,576 |
+| `JP` | `TextMap/TextMapJP.json` | 129,058 |
+| `KR` | `TextMap/TextMapKR.json` | 117,513 |
+| `PT` | `TextMap/TextMapPT.json` | 117,524 |
+| `RU` | `TextMap/TextMapRU.json` | 118,207 |
+| `TH` | `TextMap/TextMapTH.json` | 118,264 |
+| `TR` | `TextMap/TextMapTR.json` | 117,521 |
+| `VI` | `TextMap/TextMapVI.json` | 117,538 |
 
 ## Layout
 
 | Path | Contents |
 |---|---|
-| `ExcelBinOutput/<Class>.json` | 724 non-empty ExcelData tables (79,837 rows), one JSON array of row objects per client class |
+| `ExcelBinOutput/<Class>.json` | 724 non-empty ExcelData tables (79,839 rows), one JSON array of row objects per client class |
 | `TextMap/TextMap<LANG>.json` | the text of one language, keyed by TextMap hash; 15 languages: `CHS`, `CHT`, `DE`, `EN`, `ES`, `FR`, `ID`, `IT`, `JP`, `KR`, `PT`, `RU`, `TH`, `TR`, `VI` |
-| `BinOutput/<path>` | 29,416 JSON, SRT and TXT configs from the client's data bundle, at their client path without the leading `Data/`; lip-sync data (`PerformLipData/`) is left out |
+| `BinOutput/<path>` | 29,423 JSON, SRT and TXT configs from the client's data bundle, at their client path without the leading `Data/`; lip-sync data (`PerformLipData/`) is left out |
 | `version.json` | build, revisions and counts of this snapshot (above) |
 
 ### ExcelBinOutput
@@ -95,7 +95,7 @@ cd CozyGameData
 git sparse-checkout set ExcelBinOutput TextMap
 ```
 
-- Most of a full checkout is `BinOutput/`: 577 MB in 29,416 files. The sparse checkout above leaves it out.
+- Most of a full checkout is `BinOutput/`: 577 MB in 29,423 files. The sparse checkout above leaves it out.
 - On Windows, a clone in a deep folder can pass the 260-character path limit in `BinOutput/`. Clone into a short path, run `git config --global core.longpaths true` before cloning, or leave `BinOutput/` out.
 - The text of a table row, in Python:
 

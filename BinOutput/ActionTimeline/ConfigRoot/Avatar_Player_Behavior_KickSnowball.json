@@ -12,6 +12,7 @@
     "type": 0,
     "avatarType": 1,
     "configID": [],
+    "isRabbitAnim": false,
     "skeletonTag": {
       "TagId": 0
     }
@@ -65,7 +66,12 @@
         "checkSit": false,
         "sitMaskOption": 0
       },
+      "useMultiDynamicMask": false,
+      "multiDynamicMask": {
+        "entries": null
+      },
       "meshSpaceBlend": false,
+      "meshSpaceRotationOverrides": [],
       "disableMDB": false,
       "mdbLerpTime": 0.3,
       "hairOnlyMDB": false,
@@ -120,6 +126,7 @@
       "useLeftHandIK": false,
       "leftHandIKBoneName": "root_daojv",
       "leftHandIKLerpTime": 0.3,
+      "leftHandIKFadeOutTime": 0.0,
       "leftHandIKPositionOnly": true,
       "leftHandIKHasBakedOffset": false,
       "leftHandIKLocalPosition": {
@@ -136,6 +143,7 @@
       "useRightHandIK": false,
       "rightHandIKBoneName": "root_daojv_L",
       "rightHandIKLerpTime": 0.3,
+      "rightHandIKFadeOutTime": 0.0,
       "rightHandIKPositionOnly": true,
       "rightHandIKHasBakedOffset": false,
       "rightHandIKLocalPosition": {
@@ -155,11 +163,9 @@
           "content": {
             "isClip": true,
             "clipPicker": {
-              "assetChanged": {},
               "assetPath": "Avatar/Animancer/Clips/Ani_Avatar_Player_Behavior_KickSnowball.anim"
             },
             "mixerPicker": {
-              "assetChanged": {},
               "assetPath": null
             },
             "length": 1.33333337,
@@ -196,11 +202,9 @@
           "content": {
             "isClip": true,
             "clipPicker": {
-              "assetChanged": {},
               "assetPath": "Avatar/Animancer/Clips/Ani_Avatar_Player_Face_Behavior_KickSnowball.anim"
             },
             "mixerPicker": {
-              "assetChanged": {},
               "assetPath": null
             },
             "length": 1.33333337,
@@ -268,6 +272,19 @@
           "name": "Default",
           "start": 0.25,
           "duration": 0.5
+        }
+      ]
+    },
+    {
+      "$type": "miHoYo.HYG.DOAnimation.DOForceMoveExitTrackConfig, Assembly-CSharp",
+      "clips": [
+        {
+          "$type": "miHoYo.HYG.DOAnimation.DOForceMoveExitClipConfig, Assembly-CSharp",
+          "transitionDuration": 0.2,
+          "isInertia": true,
+          "name": "Default",
+          "start": 0.683333337,
+          "duration": 1.0
         }
       ]
     }

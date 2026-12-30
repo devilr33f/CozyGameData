@@ -1,0 +1,818 @@
+{
+  "$type": "miHoYo.HYG.Performance.PerformanceGraph, Assembly-CSharp",
+  "id": 10000002511,
+  "maxVoiceIdIndex": 1,
+  "maxTextMapIdIndex": 3,
+  "name": "服饰空保底",
+  "kmPageId": 0,
+  "kmEncId": "mhk08o0jdoew",
+  "sheetName": "活动玩法",
+  "editRootPos": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+  },
+  "editRootRot": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "SkipActorStandby": false,
+  "overrideGraphCfg": true,
+  "graphCfgId": 0,
+  "UseCustomGraphCfg": false,
+  "graphCfg": null,
+  "UseFakeAvatar": false,
+  "ManualHideBlackScreen": false,
+  "PostFinishBlackScreenDelay": 0.0,
+  "UseStagingDummy": false,
+  "StagingDummySceneId": 0,
+  "AppendEntityDataPath": null,
+  "DeferLoadingMaskClose": false,
+  "castDic": {
+    "$type": "System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Int32, mscorlib]], mscorlib"
+  },
+  "editorEntityCast": {
+    "$type": "System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.UInt64, mscorlib]], mscorlib"
+  },
+  "decoratedCastKeys": {
+    "$type": "System.Collections.Generic.List`1[[System.String, mscorlib]], mscorlib",
+    "$values": []
+  },
+  "paramDic": {
+    "$type": "System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Int32, mscorlib]], mscorlib"
+  },
+  "effectDic": {
+    "$type": "System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[miHoYo.HYG.Performance.DialogEffectCfg, Assembly-CSharp]], mscorlib"
+  },
+  "performRoot": {
+    "$type": "miHoYo.HYG.StaticPosition, Assembly-CSharp",
+    "xPos": 0.0,
+    "yPos": 0.0,
+    "zPos": 0.0,
+    "yAngle": 0.0,
+    "galaxyPositionInfo": null
+  },
+  "blackboardConfigs": {
+    "$type": "miHoYo.HYG.DataSharing.BlackboardConfigPicker, Assembly-CSharp",
+    "paraKeys": null,
+    "configs": null,
+    "noSharingKeys": null
+  },
+  "castDic_edit": {
+    "$type": "System.Collections.Generic.List`1[[miHoYo.HYG.Performance.StringIntPair, Assembly-CSharp]], mscorlib",
+    "$values": []
+  },
+  "editorEntityCast_edit": {
+    "$type": "System.Collections.Generic.List`1[[miHoYo.HYG.Performance.EditorGuidPair, Assembly-CSharp]], mscorlib",
+    "$values": []
+  },
+  "decoratedCastKeys_edit": {
+    "$type": "System.Collections.Generic.List`1[[System.String, mscorlib]], mscorlib",
+    "$values": []
+  },
+  "EnablePreviewActor": false,
+  "previewCastDic_edit": {
+    "$type": "System.Collections.Generic.List`1[[miHoYo.HYG.Performance.PreviewCastPair, Assembly-CSharp]], mscorlib",
+    "$values": []
+  },
+  "timbreDatas_edit": {
+    "$type": "System.Collections.Generic.List`1[[miHoYo.HYG.Performance.TimbreDataPair, Assembly-CSharp]], mscorlib",
+    "$values": []
+  },
+  "paramDic_edit": {
+    "$type": "System.Collections.Generic.List`1[[miHoYo.HYG.Performance.StringIntPair, Assembly-CSharp]], mscorlib",
+    "$values": []
+  },
+  "effectDic_edit": {
+    "$type": "System.Collections.Generic.List`1[[miHoYo.HYG.Performance.StringEffectPair, Assembly-CSharp]], mscorlib",
+    "$values": []
+  },
+  "kmInfo_edit": {
+    "$type": "System.Collections.Generic.List`1[[miHoYo.HYG.Performance.DynamicKMInfoPair, Assembly-CSharp]], mscorlib",
+    "$values": []
+  },
+  "selectItem_count": 0,
+  "textNodeMaxIndex": 4,
+  "nodeMaxIndex": 16,
+  "testGMGroup": "",
+  "desc": null,
+  "NewNodesPlaceholder": {
+    "$type": "miHoYo.HYG.Performance.CfgPerformanceNode[], Assembly-CSharp",
+    "$values": [
+      {
+        "$type": "miHoYo.HYG.Performance.CfgBranch, Assembly-CSharp",
+        "condition": {
+          "$type": "miHoYo.HYG.DataSharing.ConfigVarCompareInt32, Assembly-CSharp",
+          "_lhs": {
+            "$type": "miHoYo.HYG.DataSharing.ConfigVarGetCfgValue`3[[System.Int32, mscorlib],[miHoYo.HYG.ExcelData.BNpcCfg, Assembly-Common],[System.UInt32, mscorlib]], Assembly-CSharp",
+            "mainKey": {
+              "$type": "miHoYo.HYG.DataSharing.ConfigVarGetPerformanceTriggerConfigId, Assembly-CSharp"
+            },
+            "key": "identitytype"
+          },
+          "_operatorType": 0,
+          "_rhs": {
+            "$type": "miHoYo.HYG.DataSharing.ConfigVarFixedUnmanaged`1[[System.Int32, mscorlib]], Assembly-CSharp",
+            "_value": 2
+          }
+        },
+        "_successOut": 1,
+        "_failOut": 3,
+        "nodeId": 1,
+        "index": 0,
+        "parentIndex": -1,
+        "Guid": "5d8c40f6-325b-44ef-bbee-e072f8317f70"
+      },
+      {
+        "$type": "miHoYo.HYG.Performance.CfgBranch, Assembly-CSharp",
+        "condition": {
+          "$type": "miHoYo.HYG.DataSharing.ConfigVarCheckArrayLength, Assembly-CSharp",
+          "_array": {
+            "$type": "miHoYo.HYG.DataSharing.ConfigVarFilterUInt32ArrayByCondition, Assembly-CSharp",
+            "_source": {
+              "$type": "miHoYo.HYG.DataSharing.ConfigVarFilterNpcWarehouseItemCfgIds, Assembly-CSharp",
+              "_npcId": {
+                "$type": "miHoYo.HYG.DataSharing.ConfigVarGetPerformanceTriggerConfigId, Assembly-CSharp"
+              },
+              "_day1": {
+                "$type": "miHoYo.HYG.DataSharing.ConfigVarFixedUnmanaged`1[[System.Int32, mscorlib]], Assembly-CSharp",
+                "_value": 0
+              },
+              "_day2": {
+                "$type": "miHoYo.HYG.DataSharing.ConfigVarFixedUnmanaged`1[[System.Int32, mscorlib]], Assembly-CSharp",
+                "_value": -1
+              },
+              "_dataSource": 0,
+              "_ownerType": 2,
+              "_sourceIds": {
+                "$type": "System.Collections.Generic.List`1[[Proto.BagAdd_Reason, Assembly-Common]], mscorlib",
+                "$values": [
+                  101
+                ]
+              }
+            },
+            "_condition": {
+              "$type": "miHoYo.HYG.DataSharing.ConfigVarConfigHasTag, Assembly-CSharp",
+              "_configId": {
+                "$type": "miHoYo.HYG.DataSharing.ConfigVarGetOwnerConfigIdEntity, Assembly-CSharp"
+              },
+              "_exactMatch": null,
+              "_tag": {
+                "$type": "miHoYo.HYG.GameplayTags.GameplayTag, Assembly-CSharp",
+                "TagId": 40001
+              }
+            }
+          },
+          "operatorType": 4,
+          "value": 0
+        },
+        "_successOut": 2,
+        "_failOut": 9,
+        "nodeId": 2,
+        "index": 1,
+        "parentIndex": 0,
+        "Guid": "ec307c2d-41f7-482b-998b-763174d4b24f"
+      },
+      {
+        "$type": "miHoYo.HYG.Performance.CfgDialogGroup, Assembly-CSharp",
+        "desc": null,
+        "textMaxIndex": 0,
+        "textGroupId": "10000002511_1",
+        "useFixedDialogGroup": false,
+        "fixedDialogGroupId": 0,
+        "dialogs": {
+          "$type": "System.Collections.Generic.List`1[[miHoYo.HYG.Performance.DialogCfg, Assembly-CSharp]], mscorlib",
+          "$values": [
+            {
+              "$type": "miHoYo.HYG.Performance.DialogCfg, Assembly-CSharp",
+              "textId": 0,
+              "pTimelineId": "",
+              "speakerKey": "Player",
+              "speakerKeys": {
+                "$type": "System.Collections.Generic.List`1[[System.String, mscorlib]], mscorlib",
+                "$values": [
+                  "Player"
+                ]
+              },
+              "voiceId": "",
+              "voidOverride": 0,
+              "fakeName": null,
+              "fakeName_l10n": {
+                "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
+                "textId": "Performance_10000002511_1930386592_fakeName",
+                "value": null,
+                "duration": null,
+                "durationMap": null,
+                "chatType": 0
+              },
+              "content": "为<style=Highlight>友邻</style>推荐穿搭会打开友邻的背包。\n还未给{居民昵称}通过<style=Highlight>日常送礼</style>送过<style=Highlight>友邻款式</style>的服饰。",
+              "content_l10n": {
+                "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
+                "textId": "Performance_10000002511_1930386592_content",
+                "value": "为<style=Highlight>友邻</style>推荐穿搭会打开友邻的背包。\n还未给{居民昵称}通过<style=Highlight>日常送礼</style>送过<style=Highlight>友邻款式</style>的服饰。",
+                "duration": null,
+                "durationMap": null,
+                "chatType": 0
+              },
+              "nextRule": 0,
+              "guardPeriod": 0.0,
+              "desc": null,
+              "voiceText": null,
+              "expressiveDesc": null,
+              "phraseSelectionKey": "cfg:0",
+              "phraseId": 0,
+              "textGuid": 1930386592,
+              "frameStyleId": 0
+            }
+          ]
+        },
+        "banPT": false,
+        "positionInfo": null,
+        "_output": 11,
+        "nodeId": 3,
+        "index": 2,
+        "parentIndex": 1,
+        "Guid": "29f4c29f-f00c-4113-b44c-5f16f9b55149"
+      },
+      {
+        "$type": "miHoYo.HYG.Performance.CfgBranch, Assembly-CSharp",
+        "condition": {
+          "$type": "miHoYo.HYG.DataSharing.ConfigVarLessThanOrEqualToInt32, Assembly-CSharp",
+          "_lhs": {
+            "$type": "miHoYo.HYG.DataSharing.ConfigVarGetItemCountByTag, Assembly-CSharp",
+            "_tag": {
+              "$type": "miHoYo.HYG.DataSharing.ConfigVarFixedUnmanaged`1[[miHoYo.HYG.GameplayTags.GameplayTag, Assembly-CSharp]], Assembly-CSharp",
+              "_value": {
+                "$type": "miHoYo.HYG.GameplayTags.GameplayTag, Assembly-CSharp",
+                "TagId": 590454286
+              }
+            }
+          },
+          "_rhs": {
+            "$type": "miHoYo.HYG.DataSharing.ConfigVarFixedUnmanaged`1[[System.Int32, mscorlib]], Assembly-CSharp",
+            "_value": 0
+          }
+        },
+        "_successOut": 4,
+        "_failOut": 9,
+        "nodeId": 5,
+        "index": 3,
+        "parentIndex": 0,
+        "Guid": "25c13a1a-622c-4d76-8238-cdd983d60876"
+      },
+      {
+        "$type": "miHoYo.HYG.Performance.CfgDialogGroup, Assembly-CSharp",
+        "desc": null,
+        "textMaxIndex": 0,
+        "textGroupId": "10000002511_2",
+        "useFixedDialogGroup": false,
+        "fixedDialogGroupId": 0,
+        "dialogs": {
+          "$type": "System.Collections.Generic.List`1[[miHoYo.HYG.Performance.DialogCfg, Assembly-CSharp]], mscorlib",
+          "$values": [
+            {
+              "$type": "miHoYo.HYG.Performance.DialogCfg, Assembly-CSharp",
+              "textId": 0,
+              "pTimelineId": "",
+              "speakerKey": "Player",
+              "speakerKeys": {
+                "$type": "System.Collections.Generic.List`1[[System.String, mscorlib]], mscorlib",
+                "$values": [
+                  "Player"
+                ]
+              },
+              "voiceId": "",
+              "voidOverride": 0,
+              "fakeName": null,
+              "fakeName_l10n": {
+                "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
+                "textId": "Performance_10000002511_1930386593_fakeName",
+                "value": null,
+                "duration": null,
+                "durationMap": null,
+                "chatType": 0
+              },
+              "content": "为<style=Highlight>协理员</style>推荐穿搭时，会打开我的背包。\n<style=Highlight>我的背包</style>中没有合适尺码的<style=Highlight>友邻款式</style>服饰可临时分享给{居民昵称}。",
+              "content_l10n": {
+                "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
+                "textId": "Performance_10000002511_1930386593_content",
+                "value": "为<style=Highlight>协理员</style>推荐穿搭时，会打开我的背包。\n<style=Highlight>我的背包</style>中没有合适尺码的<style=Highlight>友邻款式</style>服饰可临时分享给{居民昵称}。",
+                "duration": null,
+                "durationMap": null,
+                "chatType": 0
+              },
+              "nextRule": 0,
+              "guardPeriod": 0.0,
+              "desc": null,
+              "voiceText": null,
+              "expressiveDesc": null,
+              "phraseSelectionKey": "cfg:0",
+              "phraseId": 0,
+              "textGuid": 1930386593,
+              "frameStyleId": 0
+            }
+          ]
+        },
+        "banPT": false,
+        "positionInfo": null,
+        "_output": 10,
+        "nodeId": 6,
+        "index": 4,
+        "parentIndex": 3,
+        "Guid": "abadacd7-0c8b-4ca8-9ed0-31103d4141a6"
+      },
+      {
+        "$type": "miHoYo.HYG.Performance.CfgChoiceGroup, Assembly-CSharp",
+        "showFavorTitle": false,
+        "showFavorLockTips": false,
+        "isShowOnlineBuyLimitInfo": false,
+        "hideDialogContent": false,
+        "optionPanelStyle": 0,
+        "dynamicType": 0,
+        "selectTimes": null,
+        "selectTagCounts": null,
+        "parentTagNew": {
+          "$type": "miHoYo.HYG.GameplayTags.GameplayTag, Assembly-CSharp",
+          "TagId": 0
+        },
+        "avoidTagsNew": {
+          "$type": "System.Collections.Generic.List`1[[miHoYo.HYG.GameplayTags.GameplayTag, Assembly-CSharp]], mscorlib",
+          "$values": []
+        },
+        "additionTagsNew": {
+          "$type": "System.Collections.Generic.List`1[[miHoYo.HYG.GameplayTags.GameplayTag, Assembly-CSharp]], mscorlib",
+          "$values": []
+        },
+        "infos": {
+          "$type": "System.Collections.Generic.List`1[[miHoYo.HYG.Performance.CfgChoiceInfo, Assembly-CSharp]], mscorlib",
+          "$values": [
+            {
+              "$type": "miHoYo.HYG.Performance.CfgChoiceInfo, Assembly-CSharp",
+              "condition": null,
+              "isSubordinateOption": false,
+              "style": 3,
+              "newIconId": 4,
+              "choiceContent": {
+                "$type": "miHoYo.HYG.Performance.ChoiceContent, Assembly-CSharp",
+                "useContentSelector": false,
+                "content": "继续推荐穿搭。",
+                "content_l10n": {
+                  "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
+                  "textId": "Performance_10000002511_1930386595_content",
+                  "value": "继续推荐穿搭。",
+                  "duration": null,
+                  "durationMap": null,
+                  "chatType": 0
+                },
+                "contentSelector": {
+                  "$type": "System.Collections.Generic.List`1[[miHoYo.HYG.StringSelectorItem, Assembly-CSharp]], mscorlib",
+                  "$values": []
+                },
+                "desc": null,
+                "textId": 0,
+                "textGuid": 1930386595
+              },
+              "choiceId": 1
+            },
+            {
+              "$type": "miHoYo.HYG.Performance.CfgChoiceInfo, Assembly-CSharp",
+              "condition": null,
+              "isSubordinateOption": false,
+              "style": 3,
+              "newIconId": 5,
+              "choiceContent": {
+                "$type": "miHoYo.HYG.Performance.ChoiceContent, Assembly-CSharp",
+                "useContentSelector": false,
+                "content": "下次再推荐。",
+                "content_l10n": {
+                  "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
+                  "textId": "Performance_10000002511_1930386596_content",
+                  "value": "下次再推荐。",
+                  "duration": null,
+                  "durationMap": null,
+                  "chatType": 0
+                },
+                "contentSelector": {
+                  "$type": "System.Collections.Generic.List`1[[miHoYo.HYG.StringSelectorItem, Assembly-CSharp]], mscorlib",
+                  "$values": []
+                },
+                "desc": null,
+                "textId": 0,
+                "textGuid": 1930386596
+              },
+              "choiceId": 2
+            }
+          ]
+        },
+        "textGroupId": "10000002511_3",
+        "textMaxIndex": 0,
+        "choiceMaxIndex": 2,
+        "_dynamicOut": -1,
+        "_branches": {
+          "$type": "System.Int32[], mscorlib",
+          "$values": [
+            9,
+            12
+          ]
+        },
+        "nodeId": 7,
+        "index": 5,
+        "parentIndex": 11,
+        "Guid": "0b27b6c0-7fdf-421d-a5d6-c8c6ab4b5193"
+      },
+      {
+        "$type": "miHoYo.HYG.Performance.CfgDialogGroup, Assembly-CSharp",
+        "desc": null,
+        "textMaxIndex": 0,
+        "textGroupId": "10000002511_4",
+        "useFixedDialogGroup": false,
+        "fixedDialogGroupId": 0,
+        "dialogs": {
+          "$type": "System.Collections.Generic.List`1[[miHoYo.HYG.Performance.DialogCfg, Assembly-CSharp]], mscorlib",
+          "$values": [
+            {
+              "$type": "miHoYo.HYG.Performance.DialogCfg, Assembly-CSharp",
+              "textId": 0,
+              "pTimelineId": "",
+              "speakerKey": "Player",
+              "speakerKeys": {
+                "$type": "System.Collections.Generic.List`1[[System.String, mscorlib]], mscorlib",
+                "$values": [
+                  "Player"
+                ]
+              },
+              "voiceId": "",
+              "voidOverride": 0,
+              "fakeName": null,
+              "fakeName_l10n": {
+                "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
+                "textId": "Performance_10000002511_1930386594_fakeName",
+                "value": null,
+                "duration": null,
+                "durationMap": null,
+                "chatType": 0
+              },
+              "content": "当前可以使用左下角的<style=Highlight>便捷换装</style>换下服饰，或在背包内点击服饰为{居民昵称}穿上服饰，修改{居民昵称}的少量穿搭。要推荐穿搭吗？",
+              "content_l10n": {
+                "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
+                "textId": "Performance_10000002511_1930386594_content",
+                "value": "当前可以使用左下角的<style=Highlight>便捷换装</style>换下服饰，或在背包内点击服饰为{居民昵称}穿上服饰，修改{居民昵称}的少量穿搭。要推荐穿搭吗？",
+                "duration": null,
+                "durationMap": null,
+                "chatType": 0
+              },
+              "nextRule": 0,
+              "guardPeriod": 0.0,
+              "desc": null,
+              "voiceText": null,
+              "expressiveDesc": null,
+              "phraseSelectionKey": "cfg:0",
+              "phraseId": 0,
+              "textGuid": 1930386594,
+              "frameStyleId": 0
+            }
+          ]
+        },
+        "banPT": false,
+        "positionInfo": null,
+        "_output": 5,
+        "nodeId": 8,
+        "index": 6,
+        "parentIndex": 11,
+        "Guid": "2ba4daa1-1a63-4125-b784-221ac35133e6"
+      },
+      {
+        "$type": "miHoYo.HYG.Performance.CfgPerformJumper, Assembly-CSharp",
+        "useStaticId": true,
+        "useConfigVarId": false,
+        "performId": 1000000001,
+        "configVarId": null,
+        "speakerKey": null,
+        "topicIndex": 0,
+        "_output": -1,
+        "nodeId": 9,
+        "index": 7,
+        "parentIndex": 12,
+        "Guid": "bca80bc8-8678-4ae5-8b0d-5bb5b2332c13"
+      },
+      {
+        "$type": "miHoYo.HYG.Performance.CfgPerformJumper, Assembly-CSharp",
+        "useStaticId": true,
+        "useConfigVarId": false,
+        "performId": 1000002011,
+        "configVarId": null,
+        "speakerKey": null,
+        "topicIndex": 0,
+        "_output": -1,
+        "nodeId": 10,
+        "index": 8,
+        "parentIndex": 9,
+        "Guid": "9c33871e-b297-4c85-89db-1bc974450a27"
+      },
+      {
+        "$type": "miHoYo.HYG.Performance.CfgPerformWatcher, Assembly-CSharp",
+        "key": {
+          "$type": "miHoYo.HYG.WatcherKey, Assembly-CSharp",
+          "key": 25,
+          "name": "NpcEvent_通用Int记忆值001",
+          "valueType": 1,
+          "temp": true
+        },
+        "configVarValue": {
+          "$type": "miHoYo.HYG.DataSharing.ConfigVarFixedUnmanaged`1[[System.Int32, mscorlib]], Assembly-CSharp",
+          "_value": 999
+        },
+        "_output": 8,
+        "_failedOut": -1,
+        "nodeId": 11,
+        "index": 9,
+        "parentIndex": 5,
+        "Guid": "bb5fdd8d-fa41-4a95-8399-8d801a35c8ad"
+      },
+      {
+        "$type": "miHoYo.HYG.Performance.CfgBranch, Assembly-CSharp",
+        "condition": {
+          "$type": "miHoYo.HYG.DataSharing.ConfigVarCheckArrayLength, Assembly-CSharp",
+          "_array": {
+            "$type": "miHoYo.HYG.DataSharing.ConfigVarFilterUInt32ArrayByCondition, Assembly-CSharp",
+            "_source": {
+              "$type": "miHoYo.HYG.DataSharing.ConfigVarFilterNpcWarehouseItemCfgIds, Assembly-CSharp",
+              "_npcId": {
+                "$type": "miHoYo.HYG.DataSharing.ConfigVarGetPerformanceTriggerConfigId, Assembly-CSharp"
+              },
+              "_day1": {
+                "$type": "miHoYo.HYG.DataSharing.ConfigVarFixedUnmanaged`1[[System.Int32, mscorlib]], Assembly-CSharp",
+                "_value": 0
+              },
+              "_day2": {
+                "$type": "miHoYo.HYG.DataSharing.ConfigVarFixedUnmanaged`1[[System.Int32, mscorlib]], Assembly-CSharp",
+                "_value": -1
+              },
+              "_dataSource": 0,
+              "_ownerType": 1,
+              "_sourceIds": {
+                "$type": "System.Collections.Generic.List`1[[Proto.BagAdd_Reason, Assembly-Common]], mscorlib",
+                "$values": []
+              }
+            },
+            "_condition": {
+              "$type": "miHoYo.HYG.DataSharing.ConfigVarConfigHasTag, Assembly-CSharp",
+              "_configId": {
+                "$type": "miHoYo.HYG.DataSharing.ConfigVarGetOwnerConfigIdEntity, Assembly-CSharp"
+              },
+              "_exactMatch": null,
+              "_tag": {
+                "$type": "miHoYo.HYG.GameplayTags.GameplayTag, Assembly-CSharp",
+                "TagId": 40001
+              }
+            }
+          },
+          "operatorType": 4,
+          "value": 0
+        },
+        "_successOut": 5,
+        "_failOut": 6,
+        "nodeId": 12,
+        "index": 10,
+        "parentIndex": 4,
+        "Guid": "702fcda6-fac0-4f68-8cea-d58605e5d099"
+      },
+      {
+        "$type": "miHoYo.HYG.Performance.CfgBranch, Assembly-CSharp",
+        "condition": {
+          "$type": "miHoYo.HYG.DataSharing.ConfigVarCheckArrayLength, Assembly-CSharp",
+          "_array": {
+            "$type": "miHoYo.HYG.DataSharing.ConfigVarFilterUInt32ArrayByCondition, Assembly-CSharp",
+            "_source": {
+              "$type": "miHoYo.HYG.DataSharing.ConfigVarFilterNpcWarehouseItemCfgIds, Assembly-CSharp",
+              "_npcId": {
+                "$type": "miHoYo.HYG.DataSharing.ConfigVarGetPerformanceTriggerConfigId, Assembly-CSharp"
+              },
+              "_day1": {
+                "$type": "miHoYo.HYG.DataSharing.ConfigVarFixedUnmanaged`1[[System.Int32, mscorlib]], Assembly-CSharp",
+                "_value": 0
+              },
+              "_day2": {
+                "$type": "miHoYo.HYG.DataSharing.ConfigVarFixedUnmanaged`1[[System.Int32, mscorlib]], Assembly-CSharp",
+                "_value": -1
+              },
+              "_dataSource": 0,
+              "_ownerType": 2,
+              "_sourceIds": {
+                "$type": "System.Collections.Generic.List`1[[Proto.BagAdd_Reason, Assembly-Common]], mscorlib",
+                "$values": []
+              }
+            },
+            "_condition": {
+              "$type": "miHoYo.HYG.DataSharing.ConfigVarConfigHasTag, Assembly-CSharp",
+              "_configId": {
+                "$type": "miHoYo.HYG.DataSharing.ConfigVarGetOwnerConfigIdEntity, Assembly-CSharp"
+              },
+              "_exactMatch": null,
+              "_tag": {
+                "$type": "miHoYo.HYG.GameplayTags.GameplayTag, Assembly-CSharp",
+                "TagId": 40001
+              }
+            }
+          },
+          "operatorType": 4,
+          "value": 0
+        },
+        "_successOut": 5,
+        "_failOut": 6,
+        "nodeId": 13,
+        "index": 11,
+        "parentIndex": 2,
+        "Guid": "e9a2ed18-81e3-4ebc-a951-bfa11d52cce5"
+      },
+      {
+        "$type": "miHoYo.HYG.Performance.CfgBranch, Assembly-CSharp",
+        "condition": {
+          "$type": "miHoYo.HYG.DataSharing.ConfigVarCompareInt32, Assembly-CSharp",
+          "_lhs": {
+            "$type": "miHoYo.HYG.DataSharing.ConfigVarGetCfgValue`3[[System.Int32, mscorlib],[miHoYo.HYG.ExcelData.BNpcCfg, Assembly-Common],[System.UInt32, mscorlib]], Assembly-CSharp",
+            "mainKey": {
+              "$type": "miHoYo.HYG.DataSharing.ConfigVarGetPerformanceTriggerConfigId, Assembly-CSharp"
+            },
+            "key": "identitytype"
+          },
+          "_operatorType": 0,
+          "_rhs": {
+            "$type": "miHoYo.HYG.DataSharing.ConfigVarFixedUnmanaged`1[[System.Int32, mscorlib]], Assembly-CSharp",
+            "_value": 2
+          }
+        },
+        "_successOut": 7,
+        "_failOut": -1,
+        "nodeId": 14,
+        "index": 12,
+        "parentIndex": 5,
+        "Guid": "cb1168a3-5e94-4b3c-9c03-cbdb7a1601f3"
+      }
+    ]
+  },
+  "containers": null,
+  "rootIndex": 0,
+  "nodesHash": 552252444,
+  "editorData": {
+    "$type": "miHoYo.HYG.JsonGraph.GraphEditorData, Assembly-CSharp",
+    "danglingIndexes": {
+      "$type": "System.Int32[], mscorlib",
+      "$values": []
+    },
+    "nodeInfos": {
+      "$type": "System.Collections.Generic.List`1[[miHoYo.HYG.JsonGraph.NodeEditorData, Assembly-CSharp]], mscorlib",
+      "$values": [
+        {
+          "$type": "miHoYo.HYG.JsonGraph.NodeEditorData, Assembly-CSharp",
+          "pos": {
+            "x": -2080.0,
+            "y": 16.0
+          },
+          "guid": "5d8c40f6-325b-44ef-bbee-e072f8317f70",
+          "comment": "判断是否是居民npc（=2）",
+          "locked": false,
+          "collapse": false
+        },
+        {
+          "$type": "miHoYo.HYG.JsonGraph.NodeEditorData, Assembly-CSharp",
+          "pos": {
+            "x": -1536.0,
+            "y": -480.0
+          },
+          "guid": "ec307c2d-41f7-482b-998b-763174d4b24f",
+          "comment": "",
+          "locked": false,
+          "collapse": false
+        },
+        {
+          "$type": "miHoYo.HYG.JsonGraph.NodeEditorData, Assembly-CSharp",
+          "pos": {
+            "x": -1072.0,
+            "y": -336.0
+          },
+          "guid": "29f4c29f-f00c-4113-b44c-5f16f9b55149",
+          "comment": "",
+          "locked": false,
+          "collapse": false
+        },
+        {
+          "$type": "miHoYo.HYG.JsonGraph.NodeEditorData, Assembly-CSharp",
+          "pos": {
+            "x": -1504.0,
+            "y": 352.0
+          },
+          "guid": "25c13a1a-622c-4d76-8238-cdd983d60876",
+          "comment": "",
+          "locked": false,
+          "collapse": false
+        },
+        {
+          "$type": "miHoYo.HYG.JsonGraph.NodeEditorData, Assembly-CSharp",
+          "pos": {
+            "x": -896.0,
+            "y": 368.0
+          },
+          "guid": "abadacd7-0c8b-4ca8-9ed0-31103d4141a6",
+          "comment": "",
+          "locked": false,
+          "collapse": false
+        },
+        {
+          "$type": "miHoYo.HYG.JsonGraph.NodeEditorData, Assembly-CSharp",
+          "pos": {
+            "x": 1216.0,
+            "y": -336.0
+          },
+          "guid": "0b27b6c0-7fdf-421d-a5d6-c8c6ab4b5193",
+          "comment": "",
+          "locked": false,
+          "collapse": false
+        },
+        {
+          "$type": "miHoYo.HYG.JsonGraph.NodeEditorData, Assembly-CSharp",
+          "pos": {
+            "x": 496.0,
+            "y": 256.0
+          },
+          "guid": "2ba4daa1-1a63-4125-b784-221ac35133e6",
+          "comment": "",
+          "locked": false,
+          "collapse": false
+        },
+        {
+          "$type": "miHoYo.HYG.JsonGraph.NodeEditorData, Assembly-CSharp",
+          "pos": {
+            "x": 2528.0,
+            "y": 176.0
+          },
+          "guid": "bca80bc8-8678-4ae5-8b0d-5bb5b2332c13",
+          "comment": "跳转到默认选项组",
+          "locked": false,
+          "collapse": false
+        },
+        {
+          "$type": "miHoYo.HYG.JsonGraph.NodeEditorData, Assembly-CSharp",
+          "pos": {
+            "x": 2528.0,
+            "y": -224.0
+          },
+          "guid": "9c33871e-b297-4c85-89db-1bc974450a27",
+          "comment": "拉起换装",
+          "locked": false,
+          "collapse": false
+        },
+        {
+          "$type": "miHoYo.HYG.JsonGraph.NodeEditorData, Assembly-CSharp",
+          "pos": {
+            "x": 1920.0,
+            "y": -288.0
+          },
+          "guid": "bb5fdd8d-fa41-4a95-8399-8d801a35c8ad",
+          "comment": null,
+          "locked": false,
+          "collapse": false
+        },
+        {
+          "$type": "miHoYo.HYG.JsonGraph.NodeEditorData, Assembly-CSharp",
+          "pos": {
+            "x": -96.0,
+            "y": 272.0
+          },
+          "guid": "702fcda6-fac0-4f68-8cea-d58605e5d099",
+          "comment": "",
+          "locked": false,
+          "collapse": false
+        },
+        {
+          "$type": "miHoYo.HYG.JsonGraph.NodeEditorData, Assembly-CSharp",
+          "pos": {
+            "x": -384.0,
+            "y": -464.0
+          },
+          "guid": "e9a2ed18-81e3-4ebc-a951-bfa11d52cce5",
+          "comment": "",
+          "locked": false,
+          "collapse": false
+        },
+        {
+          "$type": "miHoYo.HYG.JsonGraph.NodeEditorData, Assembly-CSharp",
+          "pos": {
+            "x": 1984.0,
+            "y": 176.0
+          },
+          "guid": "cb1168a3-5e94-4b3c-9c03-cbdb7a1601f3",
+          "comment": "判断是否是居民npc（=2）",
+          "locked": false,
+          "collapse": false
+        }
+      ]
+    },
+    "comment": null
+  },
+  "path": "Assets/MoleRes/Rel/SRes/Data/Json/Performance/10000002511.json",
+  "errors": null,
+  "nodeErrors": null
+}

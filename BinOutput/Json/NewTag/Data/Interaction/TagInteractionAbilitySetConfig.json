@@ -1529,7 +1529,7 @@
         "_policySetting": {
           "_fastRunStatePolicy": 0,
           "_collisionPolicy": 0,
-          "_movementPolicy": 1,
+          "_movementPolicy": 2,
           "_interactorAlignmentPolicy": 2,
           "_takeAuthorityPolicy": 2,
           "_takeSlotPolicy": 1,
