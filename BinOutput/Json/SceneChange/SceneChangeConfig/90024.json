@@ -1,0 +1,15 @@
+{
+  "$type": "miHoYo.HYG.SceneChange.MainCampEntityAppendData, Assembly-CSharp",
+  "guid": 52,
+  "lockEntity": false,
+  "areaIdList": [
+    4
+  ],
+  "galaxyToAppendFileMap": {
+    "1": "append_entity_10000032_T_2043031_ShaShaHair",
+    "2": "append_entity_10000032_T_2043031_ShaShaHair"
+  },
+  "id": 90024,
+  "desc": "哈佩诺个人线-修修补补的diff替代",
+  "sceneId": 2
+}
